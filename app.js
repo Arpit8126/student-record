@@ -1619,15 +1619,12 @@
             </div>
           </div>
 
-          <!-- Option 3: Show for all days from Monday to Friday -->
-          <div class="mobile-mode-card ${mode === 'all' ? 'active' : ''}" onclick="window.setMobileTtAllDays()">
+          <!-- Option 3: Full Week Schedule -->
+          <div class="mobile-mode-card ${mode === 'all' ? 'active' : ''}" onclick="window.setMobileTtAllDays()" style="cursor: pointer;">
             <div class="mobile-mode-header">
               <div class="mobile-mode-radio"></div>
               <span><i class="fa-solid fa-layer-group" style="color: var(--primary);"></i> Full Week Schedule</span>
             </div>
-            <button class="mobile-all-days-btn ${mode === 'all' ? 'active' : ''}" onclick="event.stopPropagation(); window.setMobileTtAllDays();">
-              <i class="fa-solid fa-calendar-week"></i> Show for all days from Monday to Friday
-            </button>
           </div>
         </div>
 
