@@ -1,0 +1,4564 @@
+{
+  "LAB 330": {
+    "Monday": [
+      {
+        "time": "10:00-11:00",
+        "section": "1DS",
+        "subject": "Software Lab Using Python-I",
+        "faculty": "A1: Mr. Koushik Choudhury"
+      }
+    ],
+    "Tuesday": [],
+    "Wednesday": [],
+    "Thursday": [],
+    "Friday": []
+  },
+  "121": {
+    "Monday": [
+      {
+        "time": "12:00-01:00",
+        "section": "1DS",
+        "subject": "Data Science -I",
+        "faculty": "Dr. Masood Ahmad"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "1DS",
+        "subject": "Problem Solving using Computer-I",
+        "faculty": "Mr Santosh Kumar Swarnkar"
+      },
+      {
+        "time": "04:00-05:00",
+        "section": "1DS",
+        "subject": "Mathematics-I",
+        "faculty": "Dr. Pooja Verma, Dr Swagata Nandy"
+      }
+    ],
+    "Tuesday": [
+      {
+        "time": "12:00-01:00",
+        "section": "1DS",
+        "subject": "Mathematics-I",
+        "faculty": "Dr. Pooja Verma, Dr Swagata Nandy"
+      },
+      {
+        "time": "04:00-05:00",
+        "section": "1DS",
+        "subject": "Digital Marketing Lab",
+        "faculty": "Mr Ayush Raghav"
+      }
+    ],
+    "Wednesday": [
+      {
+        "time": "10:00-11:00",
+        "section": "1DS",
+        "subject": "Introduction to Digital Marketing",
+        "faculty": "Mr Ayush Raghav"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "1DS",
+        "subject": "Mathematics-I",
+        "faculty": "Dr. Pooja Verma, Dr Swagata Nandy"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "1DS",
+        "subject": "Data Science -I",
+        "faculty": "Dr. Masood Ahmad"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "1DS",
+        "subject": "Problem Solving using Computer-I",
+        "faculty": "Mr Santosh Kumar Swarnkar"
+      }
+    ],
+    "Thursday": [
+      {
+        "time": "10:00-11:00",
+        "section": "1DS",
+        "subject": "Human Value and Envrionment Ethics",
+        "faculty": "Ethics: Ms Tenzin Minkyi, Env: Dr Avinash Kumar Pandey"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "1DS",
+        "subject": "Introduction to Digital Marketing",
+        "faculty": "Mr Ayush Raghav"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "1DS",
+        "subject": "Problem Solving using Computer-I",
+        "faculty": "Mr Santosh Kumar Swarnkar"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "1DS",
+        "subject": "Digital Marketing Lab",
+        "faculty": "Mr Ayush Raghav"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "1DS",
+        "subject": "Mathematics-I",
+        "faculty": "Dr. Pooja Verma, Dr Swagata Nandy"
+      }
+    ],
+    "Friday": [
+      {
+        "time": "12:00-01:00",
+        "section": "1DS",
+        "subject": "Data Science -I",
+        "faculty": "Dr. Masood Ahmad"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "1DS",
+        "subject": "Problem Solving using Computer-I",
+        "faculty": "Mr Santosh Kumar Swarnkar"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "1DS",
+        "subject": "Human Value and Envrionment Ethics",
+        "faculty": "Ethics: Ms Tenzin Minkyi, Env: Dr Avinash Kumar Pandey"
+      }
+    ]
+  },
+  "337": {
+    "Monday": [
+      {
+        "time": "03:00-04:00",
+        "section": "1DS",
+        "subject": "Language Skill-I",
+        "faculty": "Dr Abdul Kayoom"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "1B",
+        "subject": "Language Skill-I",
+        "faculty": "B1: Dr. Vivek Mehrotra, B2:  Dr Anand Pal Singh"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "1C",
+        "subject": "Language Skill-I",
+        "faculty": "C1: Dr. Vivek Mehrotra , C2:  Dr Anand Pal Singh"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "1E",
+        "subject": "Language Skill-I",
+        "faculty": "E1: Dr. Vivek Mehrotra , E2: Dr Abdul Kayoom"
+      }
+    ],
+    "Tuesday": [
+      {
+        "time": "03:00-04:00",
+        "section": "1DS",
+        "subject": "Language Skill-I",
+        "faculty": "Dr Abdul Kayoom"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "1AIMLA",
+        "subject": "Language Skill-I",
+        "faculty": "A1:Dr. Vivek Mehrotra, A2:Dr Abdul Kayoom"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "1A",
+        "subject": "Language Skill-I",
+        "faculty": "A1: Dr. Vivek Mehrotra, A2: Dr Anand Pal Singh"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "1D",
+        "subject": "Language Skill-I",
+        "faculty": "D1: Dr. Vivek Mehrotra, D2:  Dr Anand Pal Singh"
+      }
+    ],
+    "Wednesday": [
+      {
+        "time": "12:00-01:00",
+        "section": "1DMA",
+        "subject": "Language Skill-I",
+        "faculty": "A1:Dr. Vivek Mehrotra,,A2:Dr Abdul Kayoom"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "1B",
+        "subject": "Language Skill-I",
+        "faculty": "B1: Dr. Vivek Mehrotra, B2:  Dr Anand Pal Singh"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "1C",
+        "subject": "Language Skill-I",
+        "faculty": "C1: Dr. Vivek Mehrotra , C2:  Dr Anand Pal Singh"
+      }
+    ],
+    "Thursday": [
+      {
+        "time": "03:00-04:00",
+        "section": "1AIMLA",
+        "subject": "Language Skill-I",
+        "faculty": "A1:Dr. Vivek Mehrotra, A2:Dr Abdul Kayoom"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "1A",
+        "subject": "Language Skill-I",
+        "faculty": "A1: Dr. Vivek Mehrotra, A2: Dr Anand Pal Singh"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "1E",
+        "subject": "Language Skill-I",
+        "faculty": "E1: Dr. Vivek Mehrotra , E2: Dr Abdul Kayoom"
+      }
+    ],
+    "Friday": [
+      {
+        "time": "11:00-12:00",
+        "section": "1DMA",
+        "subject": "Language Skill-I",
+        "faculty": "A1:Dr. Vivek Mehrotra,,A2:Dr Abdul Kayoom"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "1D",
+        "subject": "Language Skill-I",
+        "faculty": "D1: Dr. Vivek Mehrotra, D2:  Dr Anand Pal Singh"
+      }
+    ]
+  },
+  "221": {
+    "Monday": [
+      {
+        "time": "03:00-04:00",
+        "section": "1DS",
+        "subject": "Language Skill-I",
+        "faculty": "Dr Abdul Kayoom"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "1B",
+        "subject": "Language Skill-I",
+        "faculty": "B1: Dr. Vivek Mehrotra, B2:  Dr Anand Pal Singh"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "1C",
+        "subject": "Language Skill-I",
+        "faculty": "C1: Dr. Vivek Mehrotra , C2:  Dr Anand Pal Singh"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "1E",
+        "subject": "Language Skill-I",
+        "faculty": "E1: Dr. Vivek Mehrotra , E2: Dr Abdul Kayoom"
+      }
+    ],
+    "Tuesday": [
+      {
+        "time": "03:00-04:00",
+        "section": "1DS",
+        "subject": "Language Skill-I",
+        "faculty": "Dr Abdul Kayoom"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "1A",
+        "subject": "Language Skill-I",
+        "faculty": "A1: Dr. Vivek Mehrotra, A2: Dr Anand Pal Singh"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "1D",
+        "subject": "Language Skill-I",
+        "faculty": "D1: Dr. Vivek Mehrotra, D2:  Dr Anand Pal Singh"
+      }
+    ],
+    "Wednesday": [
+      {
+        "time": "10:00-11:00",
+        "section": "1B",
+        "subject": "Language Skill-I",
+        "faculty": "B1: Dr. Vivek Mehrotra, B2:  Dr Anand Pal Singh"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "1C",
+        "subject": "Language Skill-I",
+        "faculty": "C1: Dr. Vivek Mehrotra , C2:  Dr Anand Pal Singh"
+      }
+    ],
+    "Thursday": [
+      {
+        "time": "12:00-01:00",
+        "section": "1A",
+        "subject": "Language Skill-I",
+        "faculty": "A1: Dr. Vivek Mehrotra, A2: Dr Anand Pal Singh"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "1E",
+        "subject": "Language Skill-I",
+        "faculty": "E1: Dr. Vivek Mehrotra , E2: Dr Abdul Kayoom"
+      }
+    ],
+    "Friday": [
+      {
+        "time": "10:00-11:00",
+        "section": "1D",
+        "subject": "Language Skill-I",
+        "faculty": "D1: Dr. Vivek Mehrotra, D2:  Dr Anand Pal Singh"
+      }
+    ]
+  },
+  "LAB 334": {
+    "Monday": [
+      {
+        "time": "02:00-03:00",
+        "section": "2A",
+        "subject": "Programming in Java Lab",
+        "faculty": "A1: Dr. Mayank Agrawal, A2: Dr Arun Singh Yadav"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "2E",
+        "subject": "Operating Systems Lab",
+        "faculty": "E1: Mr Narendra Mohan, E2: Mr Narendra Mohan"
+      }
+    ],
+    "Tuesday": [
+      {
+        "time": "10:00-11:00",
+        "section": "1DS",
+        "subject": "BCAC 0821",
+        "faculty": "Assigned Faculty"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "1E",
+        "subject": "Software Lab Using Python-I",
+        "faculty": "E1:Dr. Anuj Kumar,E2: Dr. Puneet Sharma"
+      },
+      {
+        "time": "08:00-09:00",
+        "section": "2C",
+        "subject": "Programming in Java Lab",
+        "faculty": "C1: Dr. Mayank Agrawal , C2: Mr. Jayati Krishna Goswami"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "2E",
+        "subject": "Programming in Java Lab",
+        "faculty": "E1: Dr. Vinod Jain , E2: Dr. Masood Ahmad"
+      }
+    ],
+    "Wednesday": [
+      {
+        "time": "08:00-09:00",
+        "section": "2A",
+        "subject": "Programming in Java Lab",
+        "faculty": "A1: Dr. Mayank Agrawal, A2: Dr Arun Singh Yadav"
+      }
+    ],
+    "Thursday": [
+      {
+        "time": "10:00-11:00",
+        "section": "1C",
+        "subject": "Software Lab Using Python-I",
+        "faculty": "C1:Mr. Santosh Kumar Swarnkar , C2: Mr. Koushik Choudhury"
+      },
+      {
+        "time": "08:00-09:00",
+        "section": "2C",
+        "subject": "Operating Systems Lab",
+        "faculty": "C1: Ms Surbhi Agrawal, C2: Ms Surbhi Agrawal"
+      }
+    ],
+    "Friday": [
+      {
+        "time": "10:00-11:00",
+        "section": "1AIMLA",
+        "subject": "Software Lab Using Python-I",
+        "faculty": "A1:Mr. Sanjiv Agrawal,A2: Mr. Shivank Chauhan"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "1C",
+        "subject": "Software Lab Using Python-I",
+        "faculty": "C1:Mr. Santosh Kumar Swarnkar , C2: Mr. Koushik Choudhury"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "1C",
+        "subject": "Software Lab Using Python-I",
+        "faculty": "C1:Mr. Santosh Kumar Swarnkar , C2: Mr. Koushik Choudhury"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "2A",
+        "subject": "Programming in Java Lab",
+        "faculty": "A1: Dr. Mayank Agrawal, A2: Dr Arun Singh Yadav"
+      },
+      {
+        "time": "08:00-09:00",
+        "section": "2C",
+        "subject": "Programming in Java Lab",
+        "faculty": "C1: Dr. Mayank Agrawal , C2: Mr. Jayati Krishna Goswami"
+      }
+    ]
+  },
+  "LAB 222A": {
+    "Monday": [
+      {
+        "time": "10:00-11:00",
+        "section": "1A",
+        "subject": "Software Lab Using Python-I",
+        "faculty": "A1:Dr. Anuj Kumar  , A2: Ms Chestha Bharadwaj"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "1B",
+        "subject": "Software Lab Using Python-I",
+        "faculty": "B1:Mr. Sanjiv Agrawal, B2: Mr. Shivank Chauhan"
+      }
+    ],
+    "Tuesday": [
+      {
+        "time": "02:00-03:00",
+        "section": "1A",
+        "subject": "Software Lab Using Python-I",
+        "faculty": "A1:Dr. Anuj Kumar  , A2: Ms Chestha Bharadwaj"
+      }
+    ],
+    "Wednesday": [],
+    "Thursday": [
+      {
+        "time": "08:00-09:00",
+        "section": "2DMA",
+        "subject": "Operating Systems Lab",
+        "faculty": "A1:Ms Roshni Patoa,A2:Cheshthaa bharadwaj"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "1E",
+        "subject": "Software Lab Using Python-I",
+        "faculty": "E1:Dr. Anuj Kumar,E2: Dr. Puneet Sharma"
+      }
+    ],
+    "Friday": [
+      {
+        "time": "10:00-11:00",
+        "section": "1DS",
+        "subject": "Software Lab Using Python-I",
+        "faculty": "A1: Mr. Koushik Choudhury"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "2D",
+        "subject": "Operating Systems Lab",
+        "faculty": "D1: Ms Roshni Patoa D2: Ms Roshni Patoa"
+      },
+      {
+        "time": "08:00-09:00",
+        "section": "2F",
+        "subject": "Programming in Java Lab",
+        "faculty": "F1: Mr. Aman Deep Singh,, F2: Mr. jayati Krishna Goswami"
+      }
+    ]
+  },
+  "LAB 222B": {
+    "Monday": [
+      {
+        "time": "10:00-11:00",
+        "section": "1A",
+        "subject": "Software Lab Using Python-I",
+        "faculty": "A1:Dr. Anuj Kumar  , A2: Ms Chestha Bharadwaj"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "1B",
+        "subject": "Software Lab Using Python-I",
+        "faculty": "B1:Mr. Sanjiv Agrawal, B2: Mr. Shivank Chauhan"
+      },
+      {
+        "time": "08:00-09:00",
+        "section": "2F",
+        "subject": "Programming in Java Lab",
+        "faculty": "F1: Mr. Aman Deep Singh,, F2: Mr. jayati Krishna Goswami"
+      }
+    ],
+    "Tuesday": [
+      {
+        "time": "02:00-03:00",
+        "section": "1A",
+        "subject": "Software Lab Using Python-I",
+        "faculty": "A1:Dr. Anuj Kumar  , A2: Ms Chestha Bharadwaj"
+      }
+    ],
+    "Wednesday": [],
+    "Thursday": [
+      {
+        "time": "08:00-09:00",
+        "section": "2DMA",
+        "subject": "Operating Systems Lab",
+        "faculty": "A1:Ms Roshni Patoa,A2:Cheshthaa bharadwaj"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "1E",
+        "subject": "Software Lab Using Python-I",
+        "faculty": "E1:Dr. Anuj Kumar,E2: Dr. Puneet Sharma"
+      }
+    ],
+    "Friday": [
+      {
+        "time": "10:00-11:00",
+        "section": "1DS",
+        "subject": "Software Lab Using Python-I",
+        "faculty": "A1: Mr. Koushik Choudhury"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "2D",
+        "subject": "Programming in Java Lab",
+        "faculty": "D1: Mr. Aman Deep Singh, D2: Dr. Masood Ahmad"
+      },
+      {
+        "time": "08:00-09:00",
+        "section": "2F",
+        "subject": "Programming in Java Lab",
+        "faculty": "F1: Mr. Aman Deep Singh,, F2: Mr. jayati Krishna Goswami"
+      }
+    ]
+  },
+  "326": {
+    "Monday": [
+      {
+        "time": "08:00-09:00",
+        "section": "2DS",
+        "subject": "IoT & Robotics",
+        "faculty": "Mr Priyansh Goyal"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "2DS",
+        "subject": "Technical Writing",
+        "faculty": "Dr Abdul Kayoom"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "2DS",
+        "subject": "Social Responsibility and Community Engagement",
+        "faculty": "Dr. Preeti verma"
+      },
+      {
+        "time": "01:00-02:00",
+        "section": "2DS",
+        "subject": "Predictive Modelling and Data Science-II",
+        "faculty": "Mr. DP Yadav"
+      }
+    ],
+    "Tuesday": [
+      {
+        "time": "09:00-10:00",
+        "section": "2DS",
+        "subject": "IoT & Robotics",
+        "faculty": "Mr Priyansh Goyal"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "2DS",
+        "subject": "Basic Competitive Programming",
+        "faculty": "Mr Paresh Sharma"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "2DS",
+        "subject": "Operating Systems",
+        "faculty": "Dr Anil Kumar"
+      },
+      {
+        "time": "01:00-02:00",
+        "section": "2DS",
+        "subject": "Verbal Ability",
+        "faculty": "Mr. QUAZI ZIAUDDIN"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "2DS",
+        "subject": "Quantitative Aptitude",
+        "faculty": "Mr. Ayush Gupta"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "2DS",
+        "subject": "Social Responsibility and Community Engagement",
+        "faculty": "Dr. Preeti verma"
+      }
+    ],
+    "Wednesday": [
+      {
+        "time": "09:00-10:00",
+        "section": "2DS",
+        "subject": "IoT & Robotics",
+        "faculty": "Mr Priyansh Goyal"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "2DS",
+        "subject": "Technical Writing",
+        "faculty": "Dr Abdul Kayoom"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "2DS",
+        "subject": "Operating Systems",
+        "faculty": "Dr Anil Kumar"
+      },
+      {
+        "time": "01:00-02:00",
+        "section": "2DS",
+        "subject": "Basic Competitive Programming",
+        "faculty": "Mr Paresh Sharma"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "2DS",
+        "subject": "Predictive Modelling and Data Science-II Lab",
+        "faculty": "A1:Mr. DP Yadav.A2: Mr. DP Yadav"
+      }
+    ],
+    "Thursday": [
+      {
+        "time": "10:00-11:00",
+        "section": "2DS",
+        "subject": "Predictive Modelling and Data Science-II",
+        "faculty": "Mr. DP Yadav"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "2DS",
+        "subject": "Basic Competitive Programming",
+        "faculty": "Mr Paresh Sharma"
+      },
+      {
+        "time": "01:00-02:00",
+        "section": "2DS",
+        "subject": "Operating Systems",
+        "faculty": "Dr Anil Kumar"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "2DS",
+        "subject": "Predictive Modelling and Data Science-II Lab",
+        "faculty": "A1:Mr. DP Yadav.A2: Mr. DP Yadav"
+      }
+    ],
+    "Friday": [
+      {
+        "time": "08:00-09:00",
+        "section": "2DS",
+        "subject": "Group Discussion & Pesonal Interview",
+        "faculty": "Ms anjali mehra"
+      },
+      {
+        "time": "09:00-10:00",
+        "section": "2DS",
+        "subject": "Quantitative Aptitude",
+        "faculty": "Mr. Ayush Gupta"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "2DS",
+        "subject": "Predictive Modelling and Data Science-II",
+        "faculty": "Mr. DP Yadav"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "2DS",
+        "subject": "Basic Competitive Programming",
+        "faculty": "Mr Paresh Sharma"
+      },
+      {
+        "time": "01:00-02:00",
+        "section": "2DS",
+        "subject": "Operating Systems",
+        "faculty": "Dr Anil Kumar"
+      }
+    ]
+  },
+  "LAB 335": {
+    "Monday": [
+      {
+        "time": "10:00-11:00",
+        "section": "2E",
+        "subject": "Programming in Java Lab",
+        "faculty": "E1: Dr. Vinod Jain , E2: Dr. Masood Ahmad"
+      }
+    ],
+    "Tuesday": [
+      {
+        "time": "12:00-01:00",
+        "section": "1E",
+        "subject": "Software Lab Using Python-I",
+        "faculty": "E1:Dr. Anuj Kumar,E2: Dr. Puneet Sharma"
+      },
+      {
+        "time": "08:00-09:00",
+        "section": "2C",
+        "subject": "Programming in Java Lab",
+        "faculty": "C1: Dr. Mayank Agrawal , C2: Mr. Jayati Krishna Goswami"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "2E",
+        "subject": "Programming in Java Lab",
+        "faculty": "E1: Dr. Vinod Jain , E2: Dr. Masood Ahmad"
+      }
+    ],
+    "Wednesday": [
+      {
+        "time": "02:00-03:00",
+        "section": "2DS",
+        "subject": "Operating Systems Lab",
+        "faculty": "A1: Ms Roshni Patoa , A2: Mr Ashish Kumar"
+      }
+    ],
+    "Thursday": [
+      {
+        "time": "02:00-03:00",
+        "section": "2DS",
+        "subject": "Operating Systems Lab",
+        "faculty": "A1: Ms Roshni Patoa , A2: Mr Ashish Kumar"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "1C",
+        "subject": "Software Lab Using Python-I",
+        "faculty": "C1:Mr. Santosh Kumar Swarnkar , C2: Mr. Koushik Choudhury"
+      },
+      {
+        "time": "08:00-09:00",
+        "section": "2C",
+        "subject": "Programming in Java Lab",
+        "faculty": "C1: Dr. Mayank Agrawal , C2: Mr. Jayati Krishna Goswami"
+      }
+    ],
+    "Friday": [
+      {
+        "time": "10:00-11:00",
+        "section": "1AIMLA",
+        "subject": "Software Lab Using Python-I",
+        "faculty": "A1:Mr. Sanjiv Agrawal,A2: Mr. Shivank Chauhan"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "2A",
+        "subject": "Programming in Java Lab",
+        "faculty": "A1: Dr. Mayank Agrawal, A2: Dr Arun Singh Yadav"
+      },
+      {
+        "time": "08:00-09:00",
+        "section": "2C",
+        "subject": "Operating Systems Lab",
+        "faculty": "C1: Ms Surbhi Agrawal, C2: Ms Surbhi Agrawal"
+      }
+    ]
+  },
+  "327": {
+    "Monday": [
+      {
+        "time": "10:00-11:00",
+        "section": "3DS",
+        "subject": "Technical Skills-III (Data structure)",
+        "faculty": "Mr. Paresh Sharma"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "3DS",
+        "subject": "Data communication and Computer network",
+        "faculty": "Mr. Sachin Sharma"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3DS",
+        "subject": "Soft Computing",
+        "faculty": "Dr. Arun Singh Yadav"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "3DS",
+        "subject": "Quantitative Aptitude",
+        "faculty": "Mr. Jay Prakash"
+      }
+    ],
+    "Tuesday": [
+      {
+        "time": "11:00-12:00",
+        "section": "3DS",
+        "subject": "Data communication and Computer network",
+        "faculty": "Mr. Sachin Sharma"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3DS",
+        "subject": "Group Discussion & Personal Interview (GDPI)",
+        "faculty": "Ms. Priya"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "3DS",
+        "subject": "Soft Computing",
+        "faculty": "Dr. Arun Singh Yadav"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "3DS",
+        "subject": "Technical Skills-I (Java & OOPs concept)",
+        "faculty": "Dr. Mayank Agrawal"
+      },
+      {
+        "time": "04:00-05:00",
+        "section": "3DS",
+        "subject": "Data Visualisation",
+        "faculty": "Mr. Koushik Choudhury"
+      }
+    ],
+    "Wednesday": [
+      {
+        "time": "10:00-11:00",
+        "section": "3DS",
+        "subject": "Verbal Ability",
+        "faculty": "Mr. Pavan Senger"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "3DS",
+        "subject": "Data Visualisation",
+        "faculty": "Mr. Koushik Choudhury"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3DS",
+        "subject": "Technical Skills-III (Data structure)",
+        "faculty": "Mr. Paresh Sharma"
+      }
+    ],
+    "Thursday": [
+      {
+        "time": "10:00-11:00",
+        "section": "3DS",
+        "subject": "Data communication and Computer network",
+        "faculty": "Mr. Sachin Sharma"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "3DS",
+        "subject": "Technical Skills-II (DBMS & SQL concept)",
+        "faculty": "Dr. Puneet Sharma / Mr. Aman Deep Singh"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3DS",
+        "subject": "Soft Computing",
+        "faculty": "Dr. Arun Singh Yadav"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "3DS",
+        "subject": "Technical Skills-I (Java & OOPs concept)",
+        "faculty": "Dr. Mayank Agrawal"
+      }
+    ],
+    "Friday": [
+      {
+        "time": "10:00-11:00",
+        "section": "3DS",
+        "subject": "Quantitative Aptitude",
+        "faculty": "Mr. Jay Prakash"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "3DS",
+        "subject": "Data communication and Computer network",
+        "faculty": "Mr. Sachin Sharma"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3DS",
+        "subject": "Soft Computing",
+        "faculty": "Dr. Arun Singh Yadav"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "3DS",
+        "subject": "Verbal Ability",
+        "faculty": "Mr. Pavan Senger"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "3DS",
+        "subject": "Technical Skills-II (DBMS & SQL concept)",
+        "faculty": "Dr. Puneet Sharma / Mr. Aman Deep Singh"
+      },
+      {
+        "time": "04:00-05:00",
+        "section": "3DS",
+        "subject": "Advisor Time / Mentoring",
+        "faculty": "Mr. Koushik Chaudhary"
+      }
+    ]
+  },
+  "328": {
+    "Monday": [
+      {
+        "time": "04:00-05:00",
+        "section": "3DS",
+        "subject": "Data Visualisation Lab",
+        "faculty": "Mr. Koushik Choudhury"
+      },
+      {
+        "time": "05:00-06:00",
+        "section": "3DS",
+        "subject": "Data Visualisation Lab",
+        "faculty": "Mr. Koushik Choudhury"
+      }
+    ],
+    "Tuesday": [
+      {
+        "time": "10:00-11:00",
+        "section": "3B",
+        "subject": "Lab on Computer network",
+        "faculty": "B1:Dr Anuj Mangal,B2: Mr Satish Kr Maurya"
+      }
+    ],
+    "Wednesday": [
+      {
+        "time": "02:00-03:00",
+        "section": "3DS",
+        "subject": "Data Visualisation Lab",
+        "faculty": "Mr. Koushik Choudhury"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "3DS",
+        "subject": "Data Visualisation Lab",
+        "faculty": "Mr. Koushik Choudhury"
+      }
+    ],
+    "Thursday": [],
+    "Friday": []
+  },
+  "322": {
+    "Monday": [
+      {
+        "time": "02:00-03:00",
+        "section": "2DMB",
+        "subject": "Operating Systems Lab",
+        "faculty": "B1:Ms Surbhi Agrawal, B2:Ms Roshni Patoa"
+      },
+      {
+        "time": "04:00-05:00",
+        "section": "3DS",
+        "subject": "Lab on Computer network",
+        "faculty": "Mr. Sachin Sharma / Mr. Satish Kr Maurya"
+      },
+      {
+        "time": "05:00-06:00",
+        "section": "3DS",
+        "subject": "Lab on Computer network",
+        "faculty": "Mr. Sachin Sharma / Mr. Satish Kr Maurya"
+      }
+    ],
+    "Tuesday": [],
+    "Wednesday": [],
+    "Thursday": [],
+    "Friday": []
+  },
+  "522": {
+    "Monday": [],
+    "Tuesday": [],
+    "Wednesday": [],
+    "Thursday": [],
+    "Friday": []
+  },
+  "LAB 322": {
+    "Monday": [
+      {
+        "time": "10:00-11:00",
+        "section": "1AIMLA",
+        "subject": "Software Lab Using Python-I",
+        "faculty": "A1:Mr. Sanjiv Agrawal,A2: Mr. Shivank Chauhan"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "1D",
+        "subject": "Software Lab Using Python-I",
+        "faculty": "D1:Mr. Kriti Bansal,D2:Mr Anil Kumar"
+      }
+    ],
+    "Tuesday": [
+      {
+        "time": "10:00-11:00",
+        "section": "1AIMLA",
+        "subject": "Software Lab Using Python-I",
+        "faculty": "A1:Mr. Sanjiv Agrawal,A2: Mr. Shivank Chauhan"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "2B",
+        "subject": "Programming in Java Lab",
+        "faculty": "B1 : Dr. Vinod Jain , B2: Mr Sachin Sharma"
+      },
+      {
+        "time": "08:00-09:00",
+        "section": "2D",
+        "subject": "Programming in Java Lab",
+        "faculty": "D1: Mr. Aman Deep Singh, D2: Dr. Masood Ahmad"
+      }
+    ],
+    "Wednesday": [
+      {
+        "time": "10:00-11:00",
+        "section": "2D",
+        "subject": "Programming in Java Lab",
+        "faculty": "D1: Mr. Aman Deep Singh, D2: Dr. Masood Ahmad"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "2F",
+        "subject": "Programming in Java Lab",
+        "faculty": "F1: Mr. Aman Deep Singh,, F2: Mr. jayati Krishna Goswami"
+      }
+    ],
+    "Thursday": [
+      {
+        "time": "02:00-03:00",
+        "section": "1DMA",
+        "subject": "Software Lab using Python",
+        "faculty": "A1:Mr. Kriti Bansal, A2:Mr Anil Kumar"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "2B",
+        "subject": "Operating Systems Lab",
+        "faculty": "B1:Mr Ashish Kumar  , B2:  Mr Ashish Kumar"
+      }
+    ],
+    "Friday": [
+      {
+        "time": "02:00-03:00",
+        "section": "2B",
+        "subject": "Programming in Java Lab",
+        "faculty": "B1 : Dr. Vinod Jain , B2: Mr Sachin Sharma"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "2E",
+        "subject": "Programming in Java Lab",
+        "faculty": "E1: Dr. Vinod Jain , E2: Dr. Masood Ahmad"
+      }
+    ]
+  },
+  "330": {
+    "Monday": [
+      {
+        "time": "12:00-01:00",
+        "section": "1AIMLA",
+        "subject": "Problem Solving using Computer-I",
+        "faculty": "Mr. SANJIV Agrawal"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "1AIMLA",
+        "subject": "Mathematics-I",
+        "faculty": "Dr. Swagata Nandy"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "1AIMLA",
+        "subject": "Introduction to Digital Marketing",
+        "faculty": "Mr Ayush Raghav"
+      }
+    ],
+    "Tuesday": [
+      {
+        "time": "03:00-04:00",
+        "section": "1AIMLA",
+        "subject": "Introduction to AI and Analytics",
+        "faculty": "Mr D.P. Yadav"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "1E",
+        "subject": "Problem Solving using Computer-I",
+        "faculty": "Dr. Anuj Kumar"
+      }
+    ],
+    "Wednesday": [
+      {
+        "time": "10:00-11:00",
+        "section": "1AIMLA",
+        "subject": "Problem Solving using Computer-I",
+        "faculty": "Mr. SANJIV Agrawal"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "1AIMLA",
+        "subject": "Human Value and Envrionment Ethics",
+        "faculty": "Ethics: Ms Tenzin Minkyi, Env: Dr Yogendra Kumar Sharma"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "1AIMLA",
+        "subject": "Introduction to AI and Analytics",
+        "faculty": "Mr D.P. Yadav"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "1AIMLA",
+        "subject": "Mathematics-I",
+        "faculty": "Dr. Swagata Nandy"
+      }
+    ],
+    "Thursday": [
+      {
+        "time": "10:00-11:00",
+        "section": "1AIMLA",
+        "subject": "Introduction to Digital Marketing",
+        "faculty": "Mr Ayush Raghav"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "1AIMLA",
+        "subject": "Human Value and Envrionment Ethics",
+        "faculty": "Ethics: Ms Tenzin Minkyi, Env: Dr Yogendra Kumar Sharma"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "1AIMLA",
+        "subject": "Problem Solving using Computer-I",
+        "faculty": "Mr. SANJIV Agrawal"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "1AIMLA",
+        "subject": "Mathematics-I",
+        "faculty": "Dr. Swagata Nandy"
+      },
+      {
+        "time": "04:00-05:00",
+        "section": "1AIMLA",
+        "subject": "Digital Marketing Lab",
+        "faculty": "Mr Ayush Raghav"
+      }
+    ],
+    "Friday": [
+      {
+        "time": "12:00-01:00",
+        "section": "1AIMLA",
+        "subject": "Introduction to AI and Analytics",
+        "faculty": "Mr D.P. Yadav"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "1AIMLA",
+        "subject": "Mathematics-I",
+        "faculty": "Dr. Swagata Nandy"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "1AIMLA",
+        "subject": "Problem Solving using Computer-I",
+        "faculty": "Mr. SANJIV Agrawal"
+      },
+      {
+        "time": "04:00-05:00",
+        "section": "1AIMLA",
+        "subject": "Digital Marketing Lab",
+        "faculty": "Mr Ayush Raghav"
+      }
+    ]
+  },
+  "LAB 336": {
+    "Monday": [
+      {
+        "time": "10:00-11:00",
+        "section": "1AIMLA",
+        "subject": "BCAC 0841",
+        "faculty": "Assigned Faculty"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "1D",
+        "subject": "Software Lab Using Python-I",
+        "faculty": "D1:Mr. Kriti Bansal,D2:Mr Anil Kumar"
+      },
+      {
+        "time": "08:00-09:00",
+        "section": "2F",
+        "subject": "Operating Systems Lab",
+        "faculty": "F1: Mr Ashish Kumar , F2: Mr Ashish Kumar"
+      }
+    ],
+    "Tuesday": [
+      {
+        "time": "10:00-11:00",
+        "section": "1AIMLA",
+        "subject": "BCAC 0841",
+        "faculty": "Assigned Faculty"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "2B",
+        "subject": "Operating Systems Lab",
+        "faculty": "B1:Mr Ashish Kumar  , B2:  Mr Ashish Kumar"
+      },
+      {
+        "time": "08:00-09:00",
+        "section": "2D",
+        "subject": "Operating Systems Lab",
+        "faculty": "D1: Ms Roshni Patoa D2: Ms Roshni Patoa"
+      }
+    ],
+    "Wednesday": [
+      {
+        "time": "12:00-01:00",
+        "section": "1B",
+        "subject": "Software Lab Using Python-I",
+        "faculty": "B1:Mr. Sanjiv Agrawal, B2: Mr. Shivank Chauhan"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "2D",
+        "subject": "Programming in Java Lab",
+        "faculty": "D1: Mr. Aman Deep Singh, D2: Dr. Masood Ahmad"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "2F",
+        "subject": "Operating Systems Lab",
+        "faculty": "F1: Mr Ashish Kumar , F2: Mr Ashish Kumar"
+      }
+    ],
+    "Thursday": [
+      {
+        "time": "02:00-03:00",
+        "section": "1DMA",
+        "subject": "Software Lab using Python",
+        "faculty": "A1:Mr. Kriti Bansal, A2:Mr Anil Kumar"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "2B",
+        "subject": "Programming in Java Lab",
+        "faculty": "B1 : Dr. Vinod Jain , B2: Mr Sachin Sharma"
+      }
+    ],
+    "Friday": [
+      {
+        "time": "02:00-03:00",
+        "section": "2B",
+        "subject": "Programming in Java Lab",
+        "faculty": "B1 : Dr. Vinod Jain , B2: Mr Sachin Sharma"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "2E",
+        "subject": "Operating Systems Lab",
+        "faculty": "E1: Mr Narendra Mohan, E2: Mr Narendra Mohan"
+      }
+    ]
+  },
+  "234": {
+    "Monday": [],
+    "Tuesday": [
+      {
+        "time": "02:00-03:00",
+        "section": "1AIMLA",
+        "subject": "Language Skill-I",
+        "faculty": "A1:Dr. Vivek Mehrotra, A2:Dr Abdul Kayoom"
+      }
+    ],
+    "Wednesday": [
+      {
+        "time": "12:00-01:00",
+        "section": "1DMA",
+        "subject": "Language Skill-I",
+        "faculty": "A1:Dr. Vivek Mehrotra,,A2:Dr Abdul Kayoom"
+      }
+    ],
+    "Thursday": [
+      {
+        "time": "03:00-04:00",
+        "section": "1AIMLA",
+        "subject": "Language Skill-I",
+        "faculty": "A1:Dr. Vivek Mehrotra, A2:Dr Abdul Kayoom"
+      }
+    ],
+    "Friday": [
+      {
+        "time": "11:00-12:00",
+        "section": "1DMA",
+        "subject": "Language Skill-I",
+        "faculty": "A1:Dr. Vivek Mehrotra,,A2:Dr Abdul Kayoom"
+      }
+    ]
+  },
+  "324": {
+    "Monday": [
+      {
+        "time": "10:00-11:00",
+        "section": "1DMA",
+        "subject": "Mathematics-I",
+        "faculty": "Dr. Pooja Verma"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "1DMA",
+        "subject": "Introduction to Digital Marketing",
+        "faculty": "Mr Ayush Raghav"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "1DMA",
+        "subject": "Human Value and Envrionment Ethics",
+        "faculty": "Ethics: Ms Tenzin Minkyi, Env: Dr Yogendra Kumar Sharma"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "1DMA",
+        "subject": "Problem Solving using Computer-I",
+        "faculty": "Ms Kriti Bansal"
+      }
+    ],
+    "Tuesday": [
+      {
+        "time": "10:00-11:00",
+        "section": "1DMA",
+        "subject": "Human Value and Envrionment Ethics",
+        "faculty": "Ethics: Ms Tenzin Minkyi, Env: Dr Yogendra Kumar Sharma"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "1DMA",
+        "subject": "Problem Solving using Computer-I",
+        "faculty": "Ms Kriti Bansal"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "1DMA",
+        "subject": "Digital Marketing and transformation Lab",
+        "faculty": "Mr Ayush Raghav"
+      }
+    ],
+    "Wednesday": [
+      {
+        "time": "10:00-11:00",
+        "section": "1DMA",
+        "subject": "Mathematics-I",
+        "faculty": "Dr. Pooja Verma"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "1DMA",
+        "subject": "Problem Solving using Computer-I",
+        "faculty": "Ms Kriti Bansal"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "1E",
+        "subject": "Human Value and Envrionment Ethics",
+        "faculty": "Ethics: Ms Tenzin Minkyi, Env: Dr Yogendra Kumar Sharma"
+      }
+    ],
+    "Thursday": [
+      {
+        "time": "10:00-11:00",
+        "section": "1DMA",
+        "subject": "Introduction to Digital Marketing",
+        "faculty": "Mr Ayush Raghav"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "1DMA",
+        "subject": "Mathematics-I",
+        "faculty": "Dr. Pooja Verma"
+      }
+    ],
+    "Friday": [
+      {
+        "time": "10:00-11:00",
+        "section": "1DMA",
+        "subject": "Mathematics-I",
+        "faculty": "Dr. Pooja Verma"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "1DMA",
+        "subject": "Digital Marketing and transformation Lab",
+        "faculty": "Mr Ayush Raghav"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "1DMA",
+        "subject": "Problem Solving using Computer-I",
+        "faculty": "Ms Kriti Bansal"
+      }
+    ]
+  },
+  "LAB 328": {
+    "Monday": [],
+    "Tuesday": [
+      {
+        "time": "02:00-03:00",
+        "section": "1DMA",
+        "subject": "Software Lab using Python",
+        "faculty": "A1:Mr. Kriti Bansal, A2:Mr Anil Kumar"
+      }
+    ],
+    "Wednesday": [
+      {
+        "time": "12:00-01:00",
+        "section": "1B",
+        "subject": "Software Lab Using Python-I",
+        "faculty": "B1:Mr. Sanjiv Agrawal, B2: Mr. Shivank Chauhan"
+      }
+    ],
+    "Thursday": [
+      {
+        "time": "10:00-11:00",
+        "section": "1D",
+        "subject": "Software Lab Using Python-I",
+        "faculty": "D1:Mr. Kriti Bansal,D2:Mr Anil Kumar"
+      }
+    ],
+    "Friday": []
+  },
+  "LAB 522": {
+    "Monday": [],
+    "Tuesday": [
+      {
+        "time": "02:00-03:00",
+        "section": "1DMA",
+        "subject": "Software Lab using Python",
+        "faculty": "A1:Mr. Kriti Bansal, A2:Mr Anil Kumar"
+      }
+    ],
+    "Wednesday": [],
+    "Thursday": [
+      {
+        "time": "10:00-11:00",
+        "section": "1D",
+        "subject": "Software Lab Using Python-I",
+        "faculty": "D1:Mr. Kriti Bansal,D2:Mr Anil Kumar"
+      }
+    ],
+    "Friday": []
+  },
+  "229": {
+    "Monday": [
+      {
+        "time": "08:00-09:00",
+        "section": "2DMA",
+        "subject": "Operating Systems",
+        "faculty": "Ms Roshni Patoa"
+      },
+      {
+        "time": "09:00-10:00",
+        "section": "2DMA",
+        "subject": "Social Media Marketing",
+        "faculty": "Mr. Harsh Bansal"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "2DMA",
+        "subject": "Basic Competitive Programming",
+        "faculty": "Mr Anil Kumar"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "2DMA",
+        "subject": "Social Responsibility and Community Engagement",
+        "faculty": "Dr. Jyoti sharma"
+      },
+      {
+        "time": "01:00-02:00",
+        "section": "2DMA",
+        "subject": "Technical Writing",
+        "faculty": "Dr Hamid Raza"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "2DMA",
+        "subject": "Digital Finance & Cryptocurrency",
+        "faculty": "Manish Gupta"
+      }
+    ],
+    "Tuesday": [
+      {
+        "time": "08:00-09:00",
+        "section": "2DMA",
+        "subject": "Social Media Marketing Lab",
+        "faculty": "Mr. Harsh Bansal"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "2DMA",
+        "subject": "Basic Competitive Programming",
+        "faculty": "Mr Anil Kumar"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "2DMA",
+        "subject": "Social Media Marketing",
+        "faculty": "Mr. Harsh Bansal"
+      },
+      {
+        "time": "01:00-02:00",
+        "section": "2DMA",
+        "subject": "Technical Writing",
+        "faculty": "Dr Hamid Raza"
+      }
+    ],
+    "Wednesday": [
+      {
+        "time": "08:00-09:00",
+        "section": "2DMA",
+        "subject": "Social Media Marketing",
+        "faculty": "Mr. Harsh Bansal"
+      },
+      {
+        "time": "09:00-10:00",
+        "section": "2DMA",
+        "subject": "Quantitative Aptitude",
+        "faculty": "2    0    0"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "2DMA",
+        "subject": "Social Responsibility and Community Engagement",
+        "faculty": "Dr. Jyoti sharma"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "2DMA",
+        "subject": "Operating Systems",
+        "faculty": "Ms Roshni Patoa"
+      },
+      {
+        "time": "01:00-02:00",
+        "section": "2DMA",
+        "subject": "Digital Finance & Cryptocurrency",
+        "faculty": "Manish Gupta"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "2DMA",
+        "subject": "Basic Competitive Programming",
+        "faculty": "Mr Anil Kumar"
+      }
+    ],
+    "Thursday": [
+      {
+        "time": "10:00-11:00",
+        "section": "2DMA",
+        "subject": "Operating Systems",
+        "faculty": "Ms Roshni Patoa"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "2DMA",
+        "subject": "Digital Finance & Cryptocurrency",
+        "faculty": "Manish Gupta"
+      },
+      {
+        "time": "01:00-02:00",
+        "section": "2DMA",
+        "subject": "Group Discussion & Pesonal Interview",
+        "faculty": "Ms. SRIJATA CHAKRABARTY"
+      }
+    ],
+    "Friday": [
+      {
+        "time": "09:00-10:00",
+        "section": "2DMA",
+        "subject": "Social Media Marketing Lab",
+        "faculty": "Mr. Harsh Bansal"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "2DMA",
+        "subject": "Basic Competitive Programming",
+        "faculty": "Mr Anil Kumar"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "2DMA",
+        "subject": "Operating Systems",
+        "faculty": "Ms Roshni Patoa"
+      },
+      {
+        "time": "01:00-02:00",
+        "section": "2DMA",
+        "subject": "Verbal Ability",
+        "faculty": "Mr. QUAZI ZIAUDDIN"
+      }
+    ]
+  },
+  "233": {
+    "Monday": [
+      {
+        "time": "08:00-09:00",
+        "section": "2A",
+        "subject": "Basic Competitive Programming",
+        "faculty": "Ms Divya kumari"
+      },
+      {
+        "time": "09:00-10:00",
+        "section": "2A",
+        "subject": "Operating Systems",
+        "faculty": "Mr Narendra Mohan"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "2A",
+        "subject": "Programming in Java",
+        "faculty": "Dr. Mayank Agrawal"
+      },
+      {
+        "time": "01:00-02:00",
+        "section": "2A",
+        "subject": "Quantitative Aptitude",
+        "faculty": "2    0    0"
+      }
+    ],
+    "Tuesday": [
+      {
+        "time": "03:00-04:00",
+        "section": "2DMA",
+        "subject": "BEDO0001",
+        "faculty": "Assigned Faculty"
+      },
+      {
+        "time": "08:00-09:00",
+        "section": "2A",
+        "subject": "IoT & Robotics",
+        "faculty": "Mr Priyansh Goyal"
+      },
+      {
+        "time": "09:00-10:00",
+        "section": "2A",
+        "subject": "Basic Competitive Programming",
+        "faculty": "Ms Divya kumari"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "2A",
+        "subject": "Technical Writing",
+        "faculty": "Dr Hamid Raza"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "2A",
+        "subject": "Operating Systems",
+        "faculty": "Mr Narendra Mohan"
+      },
+      {
+        "time": "01:00-02:00",
+        "section": "2A",
+        "subject": "Programming in Java",
+        "faculty": "Dr. Mayank Agrawal"
+      }
+    ],
+    "Wednesday": [
+      {
+        "time": "03:00-04:00",
+        "section": "2DMA",
+        "subject": "BEDO0001",
+        "faculty": "Assigned Faculty"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "2DMB",
+        "subject": "BEDO0001",
+        "faculty": "Assigned Faculty"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "2A",
+        "subject": "Basic Competitive Programming",
+        "faculty": "Ms Divya kumari"
+      },
+      {
+        "time": "01:00-02:00",
+        "section": "2A",
+        "subject": "Operating Systems",
+        "faculty": "Mr Narendra Mohan"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "2A",
+        "subject": "IoT & Robotics",
+        "faculty": "Mr Priyansh Goyal"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "2A",
+        "subject": "Social Responsibility and Community Engagement",
+        "faculty": "Dr. Devki nandan sharma"
+      }
+    ],
+    "Thursday": [
+      {
+        "time": "09:00-10:00",
+        "section": "2A",
+        "subject": "Operating Systems",
+        "faculty": "Mr Narendra Mohan"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "2A",
+        "subject": "Quantitative Aptitude",
+        "faculty": "2    0    0"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "2A",
+        "subject": "Technical Writing",
+        "faculty": "Dr Hamid Raza"
+      },
+      {
+        "time": "01:00-02:00",
+        "section": "2A",
+        "subject": "Programming in Java",
+        "faculty": "Dr. Mayank Agrawal"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "2A",
+        "subject": "Social Responsibility and Community Engagement",
+        "faculty": "Dr. Devki nandan sharma"
+      }
+    ],
+    "Friday": [
+      {
+        "time": "09:00-10:00",
+        "section": "2A",
+        "subject": "Group Discussion & Pesonal Interview",
+        "faculty": "Ms anjali mehra"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "2A",
+        "subject": "Verbal Ability",
+        "faculty": "Mr. QUAZI ZIAUDDIN"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "2A",
+        "subject": "IoT & Robotics",
+        "faculty": "Mr Priyansh Goyal"
+      },
+      {
+        "time": "01:00-02:00",
+        "section": "2A",
+        "subject": "Basic Competitive Programming",
+        "faculty": "Ms Divya kumari"
+      }
+    ]
+  },
+  "331": {
+    "Monday": [
+      {
+        "time": "08:00-09:00",
+        "section": "2DMB",
+        "subject": "Social Media Marketing",
+        "faculty": "Mr. Harsh Bansal"
+      },
+      {
+        "time": "09:00-10:00",
+        "section": "2DMB",
+        "subject": "Operating Systems",
+        "faculty": "Ms Surbhi Agrawal"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "2DMB",
+        "subject": "Verbal Ability",
+        "faculty": "Mr. QUAZI ZIAUDDIN"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "2DMB",
+        "subject": "Digital Finance & Cryptocurrency",
+        "faculty": "Manish Gupta"
+      }
+    ],
+    "Tuesday": [
+      {
+        "time": "08:00-09:00",
+        "section": "2DMB",
+        "subject": "Basic Competitive Programming",
+        "faculty": "Ms Divya Kumari"
+      },
+      {
+        "time": "09:00-10:00",
+        "section": "2DMB",
+        "subject": "Operating Systems",
+        "faculty": "Ms Surbhi Agrawal"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "2DMB",
+        "subject": "Social Media Marketing",
+        "faculty": "Mr. Harsh Bansal"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "2DMB",
+        "subject": "Digital Finance & Cryptocurrency",
+        "faculty": "Manish Gupta"
+      },
+      {
+        "time": "01:00-02:00",
+        "section": "2DMB",
+        "subject": "Quantitative Aptitude",
+        "faculty": "Mr. Ayush Gupta"
+      }
+    ],
+    "Wednesday": [
+      {
+        "time": "08:00-09:00",
+        "section": "2DMB",
+        "subject": "Operating Systems",
+        "faculty": "Ms Surbhi Agrawal"
+      },
+      {
+        "time": "09:00-10:00",
+        "section": "2DMB",
+        "subject": "Basic Competitive Programming",
+        "faculty": "Ms Divya Kumari"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "2DMB",
+        "subject": "Social Media Marketing",
+        "faculty": "Mr. Harsh Bansal"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "2DMB",
+        "subject": "Digital Finance & Cryptocurrency",
+        "faculty": "Manish Gupta"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "2DMB",
+        "subject": "Social Responsibility and Community Engagement",
+        "faculty": "Dr. Hem kumar"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "2DMB",
+        "subject": "Technical Writing",
+        "faculty": "Dr Abdul Kayoom"
+      }
+    ],
+    "Thursday": [
+      {
+        "time": "09:00-10:00",
+        "section": "2DMB",
+        "subject": "Quantitative Aptitude",
+        "faculty": "Mr. Ayush Gupta"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "2DMB",
+        "subject": "Social Media Marketing Lab",
+        "faculty": "Mr. Harsh Bansal"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "2DMB",
+        "subject": "Group Discussion & Pesonal Interview",
+        "faculty": "Ms. SRIJATA CHAKRABARTY"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "2DMB",
+        "subject": "Social Responsibility and Community Engagement",
+        "faculty": "Dr. Hem kumar"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "2DMB",
+        "subject": "Basic Competitive Programming",
+        "faculty": "Ms Divya Kumari"
+      }
+    ],
+    "Friday": [
+      {
+        "time": "08:00-09:00",
+        "section": "2DMB",
+        "subject": "Social Media Marketing Lab",
+        "faculty": "Mr. Harsh Bansal"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "2DMB",
+        "subject": "Basic Competitive Programming",
+        "faculty": "Ms Divya Kumari"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "2DMB",
+        "subject": "Technical Writing",
+        "faculty": "Dr Abdul Kayoom"
+      },
+      {
+        "time": "01:00-02:00",
+        "section": "2DMB",
+        "subject": "Operating Systems",
+        "faculty": "Ms Surbhi Agrawal"
+      }
+    ]
+  },
+  "336": {
+    "Monday": [
+      {
+        "time": "02:00-03:00",
+        "section": "2DMB",
+        "subject": "Operating Systems Lab",
+        "faculty": "B1:Ms Surbhi Agrawal, B2:Ms Roshni Patoa"
+      }
+    ],
+    "Tuesday": [],
+    "Wednesday": [],
+    "Thursday": [],
+    "Friday": []
+  },
+  "124": {
+    "Monday": [
+      {
+        "time": "12:00-01:00",
+        "section": "1A",
+        "subject": "Mathematics-I",
+        "faculty": "Dr. Vaishali Varshney"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "1A",
+        "subject": "Problem Solving using Computer-I",
+        "faculty": "Dr. Anuj Kumar"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "1D",
+        "subject": "Problem Solving using Computer-I",
+        "faculty": "Mr. Kriti Bansal"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "1D",
+        "subject": "Mathematics-I",
+        "faculty": "Dr. Vaishali Varshney"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "1E",
+        "subject": "Mathematics-I",
+        "faculty": "Dr. Swagata Nandy"
+      }
+    ],
+    "Tuesday": [
+      {
+        "time": "10:00-11:00",
+        "section": "1A",
+        "subject": "Introduction to Digital Marketing",
+        "faculty": "Mr Ayush Raghav"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "1D",
+        "subject": "BCAK 8005",
+        "faculty": "Assigned Faculty"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "1D",
+        "subject": "Introduction to Digital Marketing",
+        "faculty": "Mr Harsh Bansal"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "1D",
+        "subject": "Human Value and Envrionment Ethics",
+        "faculty": "Ethics: Ms Tenzin Minkyi, Env: Dr Avinash  Kumar Pandey"
+      }
+    ],
+    "Wednesday": [
+      {
+        "time": "10:00-11:00",
+        "section": "1A",
+        "subject": "Human Value and Envrionment Ethics",
+        "faculty": "Ethics: Ms Tenzin Minkyi, Env: Dr Avinash Kumar Pandey"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "1A",
+        "subject": "Mathematics-I",
+        "faculty": "Dr. Vaishali Varshney"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "1A",
+        "subject": "Problem Solving using Computer-I",
+        "faculty": "Dr. Anuj Kumar"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "1A",
+        "subject": "Introduction to Digital Marketing",
+        "faculty": "Mr Ayush Raghav"
+      }
+    ],
+    "Thursday": [
+      {
+        "time": "10:00-11:00",
+        "section": "1A",
+        "subject": "Problem Solving using Computer-I",
+        "faculty": "Dr. Anuj Kumar"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "1A",
+        "subject": "Mathematics-I",
+        "faculty": "Dr. Vaishali Varshney"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "1A",
+        "subject": "Digital Marketing Lab",
+        "faculty": "Mr Ayush Raghav"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "1D",
+        "subject": "Problem Solving using Computer-I",
+        "faculty": "Mr. Kriti Bansal"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "1D",
+        "subject": "Mathematics-I",
+        "faculty": "Dr. Vaishali Varshney"
+      }
+    ],
+    "Friday": [
+      {
+        "time": "10:00-11:00",
+        "section": "1A",
+        "subject": "Problem Solving using Computer-I",
+        "faculty": "Dr. Anuj Kumar"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "1A",
+        "subject": "Mathematics-I",
+        "faculty": "Dr. Vaishali Varshney"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "1A",
+        "subject": "Digital Marketing Lab",
+        "faculty": "Mr Ayush Raghav"
+      }
+    ]
+  },
+  "125": {
+    "Monday": [
+      {
+        "time": "11:00-12:00",
+        "section": "1B",
+        "subject": "Mathematics-I",
+        "faculty": "Dr. Vaishali Varshney"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "1B",
+        "subject": "Introduction to Digital Marketing",
+        "faculty": "Mr Harsh Bansal"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "1E",
+        "subject": "Human Value and Envrionment Ethics",
+        "faculty": "Ethics: Ms Tenzin Minkyi, Env: Dr Yogendra Kumar Sharma"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "1E",
+        "subject": "Introduction to Digital Marketing",
+        "faculty": "Mr Ayush Raghav"
+      }
+    ],
+    "Tuesday": [
+      {
+        "time": "10:00-11:00",
+        "section": "1B",
+        "subject": "Human Value and Envrionment Ethics",
+        "faculty": "Ethics: Ms Tenzin Minkyi, Env: Dr Yogendra Kumar  Sharma"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "1B",
+        "subject": "Problem Solving using Computer-I",
+        "faculty": "Mr. SANJIV Agrawal"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "1B",
+        "subject": "Mathematics-I",
+        "faculty": "Dr. Vaishali Varshney"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "1D",
+        "subject": "Mathematics-I",
+        "faculty": "Dr. Vaishali Varshney"
+      }
+    ],
+    "Wednesday": [
+      {
+        "time": "11:00-12:00",
+        "section": "1B",
+        "subject": "Human Value and Envrionment Ethics",
+        "faculty": "Ethics: Ms Tenzin Minkyi, Env: Dr Yogendra Kumar  Sharma"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "1B",
+        "subject": "Digital Marketing Lab",
+        "faculty": "Mr Harsh Bansal"
+      },
+      {
+        "time": "04:00-05:00",
+        "section": "1B",
+        "subject": "Problem Solving using Computer-I",
+        "faculty": "Mr. SANJIV Agrawal"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "1D",
+        "subject": "Problem Solving using Computer-I",
+        "faculty": "Mr. Kriti Bansal"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "1D",
+        "subject": "Introduction to Digital Marketing",
+        "faculty": "Mr Harsh Bansal"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "1D",
+        "subject": "Mathematics-I",
+        "faculty": "Dr. Vaishali Varshney"
+      }
+    ],
+    "Thursday": [
+      {
+        "time": "10:00-11:00",
+        "section": "1B",
+        "subject": "Problem Solving using Computer-I",
+        "faculty": "Mr. SANJIV Agrawal"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "1B",
+        "subject": "Mathematics-I",
+        "faculty": "Dr. Vaishali Varshney"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "1B",
+        "subject": "Introduction to Digital Marketing",
+        "faculty": "Mr Harsh Bansal"
+      }
+    ],
+    "Friday": [
+      {
+        "time": "11:00-12:00",
+        "section": "1A",
+        "subject": "Human Value and Envrionment Ethics",
+        "faculty": "Ethics: Ms Tenzin Minkyi, Env: Dr Avinash Kumar Pandey"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "1B",
+        "subject": "Mathematics-I",
+        "faculty": "Dr. Vaishali Varshney"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "1B",
+        "subject": "Problem Solving using Computer-I",
+        "faculty": "Mr. SANJIV Agrawal"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "1B",
+        "subject": "Digital Marketing Lab",
+        "faculty": "Mr Harsh Bansal"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "1D",
+        "subject": "BCAK 8005",
+        "faculty": "Assigned Faculty"
+      }
+    ]
+  },
+  "126": {
+    "Monday": [
+      {
+        "time": "10:00-11:00",
+        "section": "1C",
+        "subject": "Mathematics-I",
+        "faculty": "Dr Vaishali Varshney"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "1C",
+        "subject": "Introduction to Digital Marketing",
+        "faculty": "Mr Ayush Raghav"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "1C",
+        "subject": "Problem Solving using Computer-I",
+        "faculty": "Mr. Santosh Kumar Swarnkar"
+      }
+    ],
+    "Tuesday": [
+      {
+        "time": "10:00-11:00",
+        "section": "1C",
+        "subject": "Mathematics-I",
+        "faculty": "Dr Vaishali Varshney"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "1C",
+        "subject": "Human Value and Envrionment Ethics",
+        "faculty": "Ethics: Ms Tenzin Minkyi, Env: Dr Yogendra  Kumar Sharma"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "1C",
+        "subject": "Problem Solving using Computer-I",
+        "faculty": "Mr. Santosh Kumar Swarnkar"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "1C",
+        "subject": "Introduction to Digital Marketing",
+        "faculty": "Mr Ayush Raghav"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "1E",
+        "subject": "Mathematics-I",
+        "faculty": "Dr. Swagata Nandy"
+      }
+    ],
+    "Wednesday": [
+      {
+        "time": "10:00-11:00",
+        "section": "1C",
+        "subject": "Digital Marketing Lab",
+        "faculty": "Mr Ayush Raghav"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "1C",
+        "subject": "Problem Solving using Computer-I",
+        "faculty": "Mr. Santosh Kumar Swarnkar"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "1C",
+        "subject": "Mathematics-I",
+        "faculty": "Dr Vaishali Varshney"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "1E",
+        "subject": "Introduction to Digital Marketing",
+        "faculty": "Mr Ayush Raghav"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "1E",
+        "subject": "BCAK 8005",
+        "faculty": "Assigned Faculty"
+      }
+    ],
+    "Thursday": [
+      {
+        "time": "02:00-03:00",
+        "section": "1C",
+        "subject": "Problem Solving using Computer-I",
+        "faculty": "Mr. Santosh Kumar Swarnkar"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "1C",
+        "subject": "Human Value and Envrionment Ethics",
+        "faculty": "Ethics: Ms Tenzin Minkyi, Env: Dr Yogendra  Kumar Sharma"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "1E",
+        "subject": "Mathematics-I",
+        "faculty": "Dr. Swagata Nandy"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "1E",
+        "subject": "Problem Solving using Computer-I",
+        "faculty": "Dr. Anuj Kumar"
+      }
+    ],
+    "Friday": [
+      {
+        "time": "10:00-11:00",
+        "section": "1C",
+        "subject": "Digital Marketing Lab",
+        "faculty": "Mr Ayush Raghav"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "1C",
+        "subject": "Mathematics-I",
+        "faculty": "Dr Vaishali Varshney"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "1D",
+        "subject": "Problem Solving using Computer-I",
+        "faculty": "Mr. Kriti Bansal"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "1E",
+        "subject": "Mathematics-I",
+        "faculty": "Dr. Swagata Nandy"
+      }
+    ]
+  },
+  "528": {
+    "Monday": [
+      {
+        "time": "11:00-12:00",
+        "section": "1D",
+        "subject": "Human Value and Envrionment Ethics",
+        "faculty": "Ethics: Ms Tenzin Minkyi, Env: Dr Avinash  Kumar Pandey"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "3H",
+        "subject": "Soft Computing",
+        "faculty": "Dr Arun Singh Yadav"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3H",
+        "subject": "Mobile App Development-I",
+        "faculty": "Ms Sweta Gupta(GLA126244)"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "3H",
+        "subject": "Data communication and Computer network",
+        "faculty": "Mr Satish Kr Maurya"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "3H",
+        "subject": "Group Discussion & Pesonal Interview",
+        "faculty": "Ms anjali mehra"
+      }
+    ],
+    "Tuesday": [
+      {
+        "time": "10:00-11:00",
+        "section": "3H",
+        "subject": "Quantitative Aptitude",
+        "faculty": "Mr Mohit Malik"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "3H",
+        "subject": "Technical Skills-I  (Java & Oops concept)",
+        "faculty": "Dr Vinod Jain"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3H",
+        "subject": "Technical Skills-II  (DBMS & SQL concept)",
+        "faculty": "Mr Nitish Bharadwaj"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "3H",
+        "subject": "mobile App Development-I Lab",
+        "faculty": "Ms Sweta Gupta(GLA126244)"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "3H",
+        "subject": "Soft Computing",
+        "faculty": "Dr Arun Singh Yadav"
+      },
+      {
+        "time": "04:00-05:00",
+        "section": "3H",
+        "subject": "Data communication and Computer network",
+        "faculty": "Mr Satish Kr Maurya"
+      }
+    ],
+    "Wednesday": [
+      {
+        "time": "10:00-11:00",
+        "section": "3H",
+        "subject": "Data communication and Computer network",
+        "faculty": "Mr Satish Kr Maurya"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "3H",
+        "subject": "Technical Skills-I  (Java & Oops concept)",
+        "faculty": "Dr Vinod Jain"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3H",
+        "subject": "Quantitative Aptitude",
+        "faculty": "Mr Mohit Malik"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "3H",
+        "subject": "Mobile App Development-I",
+        "faculty": "Ms Sweta Gupta(GLA126244)"
+      }
+    ],
+    "Thursday": [
+      {
+        "time": "10:00-11:00",
+        "section": "3H",
+        "subject": "Soft Computing",
+        "faculty": "Dr Arun Singh Yadav"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3H",
+        "subject": "Technical Skills-III  (Data structure)",
+        "faculty": "Mr Paresh"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "3H",
+        "subject": "Verbal Ability",
+        "faculty": "Mr Pavan Senger"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "3H",
+        "subject": "Mobile App Development-I",
+        "faculty": "Ms Sweta Gupta(GLA126244)"
+      }
+    ],
+    "Friday": [
+      {
+        "time": "10:00-11:00",
+        "section": "3H",
+        "subject": "Verbal Ability",
+        "faculty": "Mr Pavan Senger"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "3H",
+        "subject": "Soft Computing",
+        "faculty": "Dr Arun Singh Yadav"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3H",
+        "subject": "Technical Skills-II  (DBMS & SQL concept)",
+        "faculty": "Mr Nitish Bharadwaj"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "3H",
+        "subject": "Data communication and Computer network",
+        "faculty": "Mr Satish Kr Maurya"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "3H",
+        "subject": "Technical Skills-III  (Data structure)",
+        "faculty": "Mr Paresh"
+      },
+      {
+        "time": "04:00-05:00",
+        "section": "3H",
+        "subject": "Advisor Time / Mentoring",
+        "faculty": "Mr. Satish Kr. Maurya"
+      }
+    ]
+  },
+  "224": {
+    "Monday": [
+      {
+        "time": "10:00-11:00",
+        "section": "2F",
+        "subject": "Digital Finance & Cryptocurrency",
+        "faculty": "Mr. Manish GUPTA (CSED)"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "2F",
+        "subject": "Programming in Java",
+        "faculty": "Mr Aman Deep Singh"
+      },
+      {
+        "time": "01:00-02:00",
+        "section": "2F",
+        "subject": "Technical Writing",
+        "faculty": "Dr Abdul Kayoom"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "2F",
+        "subject": "Operating Systems",
+        "faculty": "Mr Ashish Kumar"
+      }
+    ],
+    "Tuesday": [
+      {
+        "time": "08:00-09:00",
+        "section": "2F",
+        "subject": "Basic Competitive Programming",
+        "faculty": "Ms Surbhi Agrawal"
+      },
+      {
+        "time": "09:00-10:00",
+        "section": "2F",
+        "subject": "Quantitative Aptitude",
+        "faculty": "2    0    0"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "2F",
+        "subject": "Operating Systems",
+        "faculty": "Mr Ashish Kumar"
+      },
+      {
+        "time": "01:00-02:00",
+        "section": "2F",
+        "subject": "Technical Writing",
+        "faculty": "Dr Abdul Kayoom"
+      }
+    ],
+    "Wednesday": [
+      {
+        "time": "10:00-11:00",
+        "section": "1E",
+        "subject": "Problem Solving using Computer-I",
+        "faculty": "Dr. Anuj Kumar"
+      },
+      {
+        "time": "08:00-09:00",
+        "section": "2F",
+        "subject": "Quantitative Aptitude",
+        "faculty": "2    0    0"
+      },
+      {
+        "time": "09:00-10:00",
+        "section": "2F",
+        "subject": "Basic Competitive Programming",
+        "faculty": "Ms Surbhi Agrawal"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "2F",
+        "subject": "Group Discussion & Pesonal Interview",
+        "faculty": "Ms. SRIJATA CHAKRABARTY"
+      }
+    ],
+    "Thursday": [
+      {
+        "time": "08:00-09:00",
+        "section": "2F",
+        "subject": "Programming in Java",
+        "faculty": "Mr Aman Deep Singh"
+      },
+      {
+        "time": "09:00-10:00",
+        "section": "2F",
+        "subject": "Operating Systems",
+        "faculty": "Mr Ashish Kumar"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "2F",
+        "subject": "Social Responsibility and Community Engagement",
+        "faculty": "Dr. Rajesh kumar singh"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "2F",
+        "subject": "Verbal Ability",
+        "faculty": "Mr. QUAZI ZIAUDDIN"
+      },
+      {
+        "time": "01:00-02:00",
+        "section": "2F",
+        "subject": "Digital Finance & Cryptocurrency",
+        "faculty": "Mr. Manish GUPTA (CSED)"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "2F",
+        "subject": "Basic Competitive Programming",
+        "faculty": "Ms Surbhi Agrawal"
+      }
+    ],
+    "Friday": [
+      {
+        "time": "12:00-01:00",
+        "section": "1E",
+        "subject": "Problem Solving using Computer-I",
+        "faculty": "Dr. Anuj Kumar"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "2F",
+        "subject": "Social Responsibility and Community Engagement",
+        "faculty": "Dr. Rajesh kumar singh"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "2F",
+        "subject": "Operating Systems",
+        "faculty": "Mr Ashish Kumar"
+      },
+      {
+        "time": "01:00-02:00",
+        "section": "2F",
+        "subject": "Digital Finance & Cryptocurrency",
+        "faculty": "Mr. Manish GUPTA (CSED)"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "2F",
+        "subject": "Basic Competitive Programming",
+        "faculty": "Ms Surbhi Agrawal"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "2F",
+        "subject": "Programming in Java",
+        "faculty": "Mr Aman Deep Singh"
+      }
+    ]
+  },
+  "232": {
+    "Monday": [
+      {
+        "time": "12:00-01:00",
+        "section": "2B",
+        "subject": "Social Responsibility and Community Engagement",
+        "faculty": "Dr. Jyoti shrma"
+      },
+      {
+        "time": "08:00-09:00",
+        "section": "2E",
+        "subject": "Quantitative Aptitude",
+        "faculty": "2    0    0"
+      },
+      {
+        "time": "09:00-10:00",
+        "section": "2E",
+        "subject": "Basic Competitive Programming",
+        "faculty": "Ms Divya kumari"
+      },
+      {
+        "time": "01:00-02:00",
+        "section": "2E",
+        "subject": "Digital Finance & Cryptocurrency",
+        "faculty": "Mr. Manish GUPTA (CSED)"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "2E",
+        "subject": "Verbal Ability",
+        "faculty": "Mr. QUAZI ZIAUDDIN"
+      }
+    ],
+    "Tuesday": [
+      {
+        "time": "08:00-09:00",
+        "section": "2E",
+        "subject": "Group Discussion & Pesonal Interview",
+        "faculty": "Ms Priya"
+      },
+      {
+        "time": "09:00-10:00",
+        "section": "2E",
+        "subject": "Operating Systems",
+        "faculty": "Mr Narendra Mohan"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "2E",
+        "subject": "Social Responsibility and Community Engagement",
+        "faculty": "Dr. Preeti verma"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "2E",
+        "subject": "Technical Writing",
+        "faculty": "Dr Hamid Raza"
+      },
+      {
+        "time": "01:00-02:00",
+        "section": "2E",
+        "subject": "Programming in Java",
+        "faculty": "Dr. Vinod Jain"
+      }
+    ],
+    "Wednesday": [
+      {
+        "time": "10:00-11:00",
+        "section": "2E",
+        "subject": "Basic Competitive Programming",
+        "faculty": "Ms Divya kumari"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "2E",
+        "subject": "Operating Systems",
+        "faculty": "Mr Narendra Mohan"
+      },
+      {
+        "time": "01:00-02:00",
+        "section": "2E",
+        "subject": "Technical Writing",
+        "faculty": "Dr Hamid Raza"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "2E",
+        "subject": "Programming in Java",
+        "faculty": "Dr. Vinod Jain"
+      }
+    ],
+    "Thursday": [
+      {
+        "time": "08:00-09:00",
+        "section": "2E",
+        "subject": "Quantitative Aptitude",
+        "faculty": "2    0    0"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "2E",
+        "subject": "Digital Finance & Cryptocurrency",
+        "faculty": "Mr. Manish GUPTA (CSED)"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "2E",
+        "subject": "Basic Competitive Programming",
+        "faculty": "Ms Divya kumari"
+      },
+      {
+        "time": "01:00-02:00",
+        "section": "2E",
+        "subject": "Operating Systems",
+        "faculty": "Mr Narendra Mohan"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "2E",
+        "subject": "Programming in Java",
+        "faculty": "Dr. Vinod Jain"
+      }
+    ],
+    "Friday": [
+      {
+        "time": "10:00-11:00",
+        "section": "1E",
+        "subject": "BCAK 8005",
+        "faculty": "Assigned Faculty"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "2B",
+        "subject": "Social Responsibility and Community Engagement",
+        "faculty": "Dr. Jyoti shrma"
+      },
+      {
+        "time": "09:00-10:00",
+        "section": "2E",
+        "subject": "Operating Systems",
+        "faculty": "Mr Narendra Mohan"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "2E",
+        "subject": "Social Responsibility and Community Engagement",
+        "faculty": "Dr. Preeti verma"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "2E",
+        "subject": "Digital Finance & Cryptocurrency",
+        "faculty": "Mr. Manish GUPTA (CSED)"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "2E",
+        "subject": "Basic Competitive Programming",
+        "faculty": "Ms Divya kumari"
+      }
+    ]
+  },
+  "335": {
+    "Monday": [
+      {
+        "time": "02:00-03:00",
+        "section": "2A",
+        "subject": "Operating Systems Lab",
+        "faculty": "A1: Mr Narendra Mohan  A2: Mr Narendra Mohan"
+      }
+    ],
+    "Tuesday": [],
+    "Wednesday": [
+      {
+        "time": "08:00-09:00",
+        "section": "2A",
+        "subject": "Operating Systems Lab",
+        "faculty": "A1: Mr Narendra Mohan  A2: Mr Narendra Mohan"
+      }
+    ],
+    "Thursday": [],
+    "Friday": []
+  },
+  "225": {
+    "Monday": [
+      {
+        "time": "08:00-09:00",
+        "section": "2B",
+        "subject": "Group Discussion & Pesonal Interview",
+        "faculty": "Ms Priya"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "2B",
+        "subject": "Operating Systems",
+        "faculty": "Mr Ashish Kumar"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "2B",
+        "subject": "Technical Writing",
+        "faculty": "Dr Abdul Kayoom"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "2B",
+        "subject": "Programming in Java",
+        "faculty": "Dr. Vinod Jain"
+      }
+    ],
+    "Tuesday": [
+      {
+        "time": "08:00-09:00",
+        "section": "2B",
+        "subject": "Operating Systems",
+        "faculty": "Mr Ashish Kumar"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "2B",
+        "subject": "Basic Competitive Programming",
+        "faculty": "Ms Divya kumari"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "2B",
+        "subject": "Technical Writing",
+        "faculty": "Dr Abdul Kayoom"
+      },
+      {
+        "time": "01:00-02:00",
+        "section": "2B",
+        "subject": "IoT & Robotics",
+        "faculty": "Mr Priyansh Goyal"
+      }
+    ],
+    "Wednesday": [
+      {
+        "time": "08:00-09:00",
+        "section": "2B",
+        "subject": "IoT & Robotics",
+        "faculty": "Mr Priyansh Goyal"
+      },
+      {
+        "time": "09:00-10:00",
+        "section": "2B",
+        "subject": "Quantitative Aptitude",
+        "faculty": "Mr. Ayush Gupta"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "2B",
+        "subject": "Operating Systems",
+        "faculty": "Mr Ashish Kumar"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "2B",
+        "subject": "Verbal Ability",
+        "faculty": "Mr. QUAZI ZIAUDDIN"
+      },
+      {
+        "time": "01:00-02:00",
+        "section": "2B",
+        "subject": "Programming in Java",
+        "faculty": "Dr. Vinod Jain"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "2B",
+        "subject": "Basic Competitive Programming",
+        "faculty": "Ms Divya kumari"
+      }
+    ],
+    "Thursday": [
+      {
+        "time": "08:00-09:00",
+        "section": "2B",
+        "subject": "Quantitative Aptitude",
+        "faculty": "Mr. Ayush Gupta"
+      },
+      {
+        "time": "09:00-10:00",
+        "section": "2B",
+        "subject": "IoT & Robotics",
+        "faculty": "Mr Priyansh Goyal"
+      },
+      {
+        "time": "01:00-02:00",
+        "section": "2B",
+        "subject": "Basic Competitive Programming",
+        "faculty": "Ms Divya kumari"
+      }
+    ],
+    "Friday": [
+      {
+        "time": "08:00-09:00",
+        "section": "2B",
+        "subject": "Basic Competitive Programming",
+        "faculty": "Ms Divya kumari"
+      },
+      {
+        "time": "09:00-10:00",
+        "section": "2B",
+        "subject": "Operating Systems",
+        "faculty": "Mr Ashish Kumar"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "2B",
+        "subject": "Programming in Java",
+        "faculty": "Dr. Vinod Jain"
+      }
+    ]
+  },
+  "226": {
+    "Monday": [
+      {
+        "time": "08:00-09:00",
+        "section": "2C",
+        "subject": "Operating Systems",
+        "faculty": "Ms Surbhi Agrawal"
+      },
+      {
+        "time": "09:00-10:00",
+        "section": "2C",
+        "subject": "IoT & Robotics",
+        "faculty": "Mr Priyansh Goyal"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "2C",
+        "subject": "Basic Competitive Programming",
+        "faculty": "Ms Divya kumari"
+      },
+      {
+        "time": "01:00-02:00",
+        "section": "2C",
+        "subject": "Programming in Java",
+        "faculty": "Dr. mayank Agrawal"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "2C",
+        "subject": "Quantitative Aptitude",
+        "faculty": "Mr. Ayush Gupta"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "2C",
+        "subject": "Social Responsibility and Community Engagement",
+        "faculty": "Dr. Jyoti shrma"
+      }
+    ],
+    "Tuesday": [
+      {
+        "time": "10:00-11:00",
+        "section": "2C",
+        "subject": "Technical Writing",
+        "faculty": "Dr Abdul Kayoom"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "2C",
+        "subject": "Programming in Java",
+        "faculty": "Dr. mayank Agrawal"
+      },
+      {
+        "time": "01:00-02:00",
+        "section": "2C",
+        "subject": "Basic Competitive Programming",
+        "faculty": "Ms Divya kumari"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "2C",
+        "subject": "Operating Systems",
+        "faculty": "Ms Surbhi Agrawal"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "2C",
+        "subject": "IoT & Robotics",
+        "faculty": "Mr Priyansh Goyal"
+      }
+    ],
+    "Wednesday": [
+      {
+        "time": "08:00-09:00",
+        "section": "2C",
+        "subject": "Basic Competitive Programming",
+        "faculty": "Ms Divya kumari"
+      },
+      {
+        "time": "09:00-10:00",
+        "section": "2C",
+        "subject": "Group Discussion & Pesonal Interview",
+        "faculty": "Ms Priya"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "2C",
+        "subject": "Programming in Java",
+        "faculty": "Dr. mayank Agrawal"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "2C",
+        "subject": "Social Responsibility and Community Engagement",
+        "faculty": "Dr. Jyoti shrma"
+      },
+      {
+        "time": "01:00-02:00",
+        "section": "2C",
+        "subject": "Operating Systems",
+        "faculty": "Ms Surbhi Agrawal"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "2C",
+        "subject": "Verbal Ability",
+        "faculty": "Mr. QUAZI ZIAUDDIN"
+      }
+    ],
+    "Thursday": [
+      {
+        "time": "10:00-11:00",
+        "section": "2C",
+        "subject": "IoT & Robotics",
+        "faculty": "Mr Priyansh Goyal"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "2C",
+        "subject": "Quantitative Aptitude",
+        "faculty": "Mr. Ayush Gupta"
+      },
+      {
+        "time": "01:00-02:00",
+        "section": "2C",
+        "subject": "Technical Writing",
+        "faculty": "Dr Abdul Kayoom"
+      }
+    ],
+    "Friday": [
+      {
+        "time": "11:00-12:00",
+        "section": "2C",
+        "subject": "Operating Systems",
+        "faculty": "Ms Surbhi Agrawal"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "2C",
+        "subject": "Basic Competitive Programming",
+        "faculty": "Ms Divya kumari"
+      }
+    ]
+  },
+  "228": {
+    "Monday": [
+      {
+        "time": "08:00-09:00",
+        "section": "2D",
+        "subject": "Programming in Java",
+        "faculty": "Mr Aman Deep Singh"
+      },
+      {
+        "time": "09:00-10:00",
+        "section": "2D",
+        "subject": "Operating Systems",
+        "faculty": "Ms Roshni Patoa"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "2D",
+        "subject": "Social Responsibility and Community Engagement",
+        "faculty": "Dr. Hem kumar"
+      },
+      {
+        "time": "01:00-02:00",
+        "section": "2D",
+        "subject": "Basic Competitive Programming",
+        "faculty": "Ms Divya kumari"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "2D",
+        "subject": "Technical Writing",
+        "faculty": "Dr Hamid Raza"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "2D",
+        "subject": "IoT & Robotics",
+        "faculty": "Mr Priyansh Goyal"
+      }
+    ],
+    "Tuesday": [
+      {
+        "time": "10:00-11:00",
+        "section": "2D",
+        "subject": "IoT & Robotics",
+        "faculty": "Mr Priyansh Goyal"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "2D",
+        "subject": "Quantitative Aptitude",
+        "faculty": "2    0    0"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "2D",
+        "subject": "Social Responsibility and Community Engagement",
+        "faculty": "Dr. Hem kumar"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "2D",
+        "subject": "Programming in Java",
+        "faculty": "Mr Aman Deep Singh"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "2D",
+        "subject": "Operating Systems",
+        "faculty": "Ms Roshni Patoa"
+      }
+    ],
+    "Wednesday": [
+      {
+        "time": "08:00-09:00",
+        "section": "2D",
+        "subject": "Programming in Java",
+        "faculty": "Mr Aman Deep Singh"
+      },
+      {
+        "time": "09:00-10:00",
+        "section": "2D",
+        "subject": "Operating Systems",
+        "faculty": "Ms Roshni Patoa"
+      },
+      {
+        "time": "01:00-02:00",
+        "section": "2D",
+        "subject": "Basic Competitive Programming",
+        "faculty": "Ms Divya kumari"
+      }
+    ],
+    "Thursday": [
+      {
+        "time": "09:00-10:00",
+        "section": "2D",
+        "subject": "Basic Competitive Programming",
+        "faculty": "Ms Divya kumari"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "2D",
+        "subject": "IoT & Robotics",
+        "faculty": "Mr Priyansh Goyal"
+      },
+      {
+        "time": "01:00-02:00",
+        "section": "2D",
+        "subject": "Verbal Ability",
+        "faculty": "Mr. QUAZI ZIAUDDIN"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "2D",
+        "subject": "Technical Writing",
+        "faculty": "Dr Hamid Raza"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "2D",
+        "subject": "Group Discussion & Pesonal Interview",
+        "faculty": "Ms. SRIJATA CHAKRABARTY"
+      }
+    ],
+    "Friday": [
+      {
+        "time": "09:00-10:00",
+        "section": "2D",
+        "subject": "Operating Systems",
+        "faculty": "Ms Roshni Patoa"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "2D",
+        "subject": "Quantitative Aptitude",
+        "faculty": "2    0    0"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "2D",
+        "subject": "Basic Competitive Programming",
+        "faculty": "Ms Divya kumari"
+      }
+    ]
+  },
+  "426": {
+    "Monday": [
+      {
+        "time": "10:00-11:00",
+        "section": "3A",
+        "subject": "Soft Computing",
+        "faculty": "Mr Jayati Krishna Goswami"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "3A",
+        "subject": "Data communication and Computer network",
+        "faculty": "Mr Navin Agrawal"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3A",
+        "subject": "Technical Skills-I  (Java & Oops concept)",
+        "faculty": "Mr Shivank Chauhan"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "3A",
+        "subject": "Technical Skills-III  (Data structure)",
+        "faculty": "Mr Paresh"
+      },
+      {
+        "time": "04:00-05:00",
+        "section": "3A",
+        "subject": "mobile App Development-I Lab",
+        "faculty": "Mr Rishabh Agrawal"
+      }
+    ],
+    "Tuesday": [
+      {
+        "time": "10:00-11:00",
+        "section": "3A",
+        "subject": "Mobile App Development-I",
+        "faculty": "Mr Rishabh Agrawal(GLA126233)"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3A",
+        "subject": "Quantitative Aptitude",
+        "faculty": "Mr Jay Prakash Garg"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "3A",
+        "subject": "Technical Skills-I  (Java & Oops concept)",
+        "faculty": "Mr Shivank Chauhan"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "3A",
+        "subject": "Verbal Ability",
+        "faculty": "Mr Pavan Senger"
+      }
+    ],
+    "Wednesday": [
+      {
+        "time": "10:00-11:00",
+        "section": "3A",
+        "subject": "Data communication and Computer network",
+        "faculty": "Mr Navin Agrawal"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "3A",
+        "subject": "Soft Computing",
+        "faculty": "Mr Jayati Krishna Goswami"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "3A",
+        "subject": "Technical Skills-II  (DBMS & SQL concept)",
+        "faculty": "A1:Dr. Puneet Sharma,A2: Mr Shivam Kr Maurya"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "3A",
+        "subject": "Group Discussion & Pesonal Interview",
+        "faculty": "Ms anjali mehra"
+      }
+    ],
+    "Thursday": [
+      {
+        "time": "10:00-11:00",
+        "section": "3A",
+        "subject": "Data communication and Computer network",
+        "faculty": "Mr Navin Agrawal"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "3A",
+        "subject": "Quantitative Aptitude",
+        "faculty": "Mr Jay Prakash Garg"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3A",
+        "subject": "Mobile App Development-I",
+        "faculty": "Mr Rishabh Agrawal(GLA126233)"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "3A",
+        "subject": "Soft Computing",
+        "faculty": "Mr Jayati Krishna Goswami"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "3A",
+        "subject": "Technical Skills-III  (Data structure)",
+        "faculty": "Mr Paresh"
+      },
+      {
+        "time": "04:00-05:00",
+        "section": "3A",
+        "subject": "Verbal Ability",
+        "faculty": "Mr Pavan Senger"
+      }
+    ],
+    "Friday": [
+      {
+        "time": "10:00-11:00",
+        "section": "3A",
+        "subject": "Data communication and Computer network",
+        "faculty": "Mr Navin Agrawal"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "3A",
+        "subject": "Soft Computing",
+        "faculty": "Mr Jayati Krishna Goswami"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3A",
+        "subject": "Mobile App Development-I",
+        "faculty": "Mr Rishabh Agrawal(GLA126233)"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "3A",
+        "subject": "Technical Skills-II  (DBMS & SQL concept)",
+        "faculty": "A1:Dr. Puneet Sharma,A2: Mr Shivam Kr Maurya"
+      },
+      {
+        "time": "04:00-05:00",
+        "section": "3A",
+        "subject": "Advisor Time / Mentoring",
+        "faculty": "Mr. Jayati Krishna Goswami"
+      }
+    ]
+  },
+  "222B": {
+    "Monday": [
+      {
+        "time": "04:00-05:00",
+        "section": "3C",
+        "subject": "Lab on Computer network",
+        "faculty": "C1:Mr Navin Agrawal,C2:Mr Sachin Sharma"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3D",
+        "subject": "Lab on Computer network",
+        "faculty": "D1: Mr Shivam MauryaD2:Mr Sachin Sharma"
+      }
+    ],
+    "Tuesday": [
+      {
+        "time": "04:00-05:00",
+        "section": "3A",
+        "subject": "Lab on Computer network",
+        "faculty": "A1:Mr Navin Agrawal,A2:Mr Shivam Maurya"
+      },
+      {
+        "time": "10:00-11:00",
+        "section": "3B",
+        "subject": "Lab on Computer network",
+        "faculty": "B1:Dr Anuj Mangal,B2: Mr Satish Kr Maurya"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3F",
+        "subject": "Lab on Computer network",
+        "faculty": "F1:Mr Satish Kr Maurya ,F2:Mr Shivam Kumar maurya"
+      }
+    ],
+    "Wednesday": [],
+    "Thursday": [
+      {
+        "time": "10:00-11:00",
+        "section": "3E",
+        "subject": "Lab on Computer network",
+        "faculty": "E1:Dr Anuj Mangal,E2: Mr Satish Kr Maurya"
+      },
+      {
+        "time": "04:00-05:00",
+        "section": "3H",
+        "subject": "Lab on Computer network",
+        "faculty": "H1:Mr Satish Kr Maurya ,H2: Mr. Sachin Sharma"
+      }
+    ],
+    "Friday": []
+  },
+  "222A": {
+    "Monday": [
+      {
+        "time": "04:00-05:00",
+        "section": "3C",
+        "subject": "Lab on Computer network",
+        "faculty": "C1:Mr Navin Agrawal,C2:Mr Sachin Sharma"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3D",
+        "subject": "Lab on Computer network",
+        "faculty": "D1: Mr Shivam MauryaD2:Mr Sachin Sharma"
+      }
+    ],
+    "Tuesday": [
+      {
+        "time": "04:00-05:00",
+        "section": "3A",
+        "subject": "Lab on Computer network",
+        "faculty": "A1:Mr Navin Agrawal,A2:Mr Shivam Maurya"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3F",
+        "subject": "Lab on Computer network",
+        "faculty": "F1:Mr Satish Kr Maurya ,F2:Mr Shivam Kumar maurya"
+      }
+    ],
+    "Wednesday": [],
+    "Thursday": [
+      {
+        "time": "10:00-11:00",
+        "section": "3E",
+        "subject": "Lab on Computer network",
+        "faculty": "E1:Dr Anuj Mangal,E2: Mr Satish Kr Maurya"
+      },
+      {
+        "time": "04:00-05:00",
+        "section": "3H",
+        "subject": "Lab on Computer network",
+        "faculty": "H1:Mr Satish Kr Maurya ,H2: Mr. Sachin Sharma"
+      }
+    ],
+    "Friday": []
+  },
+  "427": {
+    "Monday": [
+      {
+        "time": "10:00-11:00",
+        "section": "3B",
+        "subject": "Mobile App Development-I",
+        "faculty": "Mr Rishabh Agrawal(GLA126233)"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3B",
+        "subject": "Soft Computing",
+        "faculty": "Ms Cheshtaa Bharadwaj"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "3B",
+        "subject": "Verbal Ability",
+        "faculty": "Mr Pavan Senger"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "3B",
+        "subject": "Quantitative Aptitude",
+        "faculty": "Mr Mohit Malik"
+      }
+    ],
+    "Tuesday": [
+      {
+        "time": "12:00-01:00",
+        "section": "3B",
+        "subject": "Data communication and Computer network",
+        "faculty": "Dr Anuj Mangal"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "3B",
+        "subject": "Verbal Ability",
+        "faculty": "Mr Pavan Senger"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "3B",
+        "subject": "mobile App Development-I Lab",
+        "faculty": "Mr Rishabh Agrawal"
+      }
+    ],
+    "Wednesday": [
+      {
+        "time": "10:00-11:00",
+        "section": "3B",
+        "subject": "Technical Skills-I  (Java & Oops concept)",
+        "faculty": "Mr Shivank Chauhan"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "3B",
+        "subject": "Data communication and Computer network",
+        "faculty": "Dr Anuj Mangal"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3B",
+        "subject": "Mobile App Development-I",
+        "faculty": "Mr Rishabh Agrawal(GLA126233)"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "3B",
+        "subject": "Group Discussion & Pesonal Interview",
+        "faculty": "Ms anjali mehra"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "3B",
+        "subject": "Soft Computing",
+        "faculty": "Ms Cheshtaa Bharadwaj"
+      },
+      {
+        "time": "04:00-05:00",
+        "section": "3B",
+        "subject": "Technical Skills-III  (Data structure)",
+        "faculty": "Mr Paresh"
+      }
+    ],
+    "Thursday": [
+      {
+        "time": "10:00-11:00",
+        "section": "3B",
+        "subject": "Soft Computing",
+        "faculty": "Ms Cheshtaa Bharadwaj"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "3B",
+        "subject": "Technical Skills-I  (Java & Oops concept)",
+        "faculty": "Mr Shivank Chauhan"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3B",
+        "subject": "Data communication and Computer network",
+        "faculty": "Dr Anuj Mangal"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "3B",
+        "subject": "Quantitative Aptitude",
+        "faculty": "Mr Mohit Malik"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "3B",
+        "subject": "Technical Skills-II  (DBMS & SQL concept)",
+        "faculty": "B1:Mr Nitish Bharadwaj,B2: Mr Santosh Kumar Swarnkar"
+      }
+    ],
+    "Friday": [
+      {
+        "time": "10:00-11:00",
+        "section": "3B",
+        "subject": "Technical Skills-III  (Data structure)",
+        "faculty": "Mr Paresh"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "3B",
+        "subject": "Data communication and Computer network",
+        "faculty": "Dr Anuj Mangal"
+      },
+      {
+        "time": "01:00-02:00",
+        "section": "3B",
+        "subject": "Soft Computing",
+        "faculty": "Ms Cheshtaa Bharadwaj"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "3B",
+        "subject": "Mobile App Development-I",
+        "faculty": "Mr Rishabh Agrawal(GLA126233)"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "3B",
+        "subject": "Technical Skills-II  (DBMS & SQL concept)",
+        "faculty": "B1:Mr Nitish Bharadwaj,B2: Mr Santosh Kumar Swarnkar"
+      },
+      {
+        "time": "04:00-05:00",
+        "section": "3B",
+        "subject": "Advisor Time / Mentoring",
+        "faculty": "Ms. Cheshtaa Bhardwaj"
+      }
+    ]
+  },
+  "525": {
+    "Monday": [
+      {
+        "time": "10:00-11:00",
+        "section": "3C",
+        "subject": "Data communication and Computer network",
+        "faculty": "Mr Navin Agrawal"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "3C",
+        "subject": "Group Discussion & Pesonal Interview",
+        "faculty": "Ms anjali mehra"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3C",
+        "subject": "mobile App Development-I Lab",
+        "faculty": "Mr Rishabh Agrawal"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "3C",
+        "subject": "Soft Computing",
+        "faculty": "Ms Cheshtaa Bharadwaj"
+      }
+    ],
+    "Tuesday": [
+      {
+        "time": "10:00-11:00",
+        "section": "3C",
+        "subject": "Technical Skills-I  (Java & Oops concept)",
+        "faculty": "Mr Koushik Chaudhury"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "3C",
+        "subject": "Verbal Ability",
+        "faculty": "Mr Pavan Senger"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3C",
+        "subject": "Soft Computing",
+        "faculty": "Ms Cheshtaa Bharadwaj"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "3C",
+        "subject": "Mobile App Development-I",
+        "faculty": "Mr Rishabh Agrawal(GLA126233)"
+      },
+      {
+        "time": "04:00-05:00",
+        "section": "3C",
+        "subject": "Technical Skills-III  (Data structure)",
+        "faculty": "Mr Paresh"
+      }
+    ],
+    "Wednesday": [
+      {
+        "time": "10:00-11:00",
+        "section": "3C",
+        "subject": "Mobile App Development-I",
+        "faculty": "Mr Rishabh Agrawal(GLA126233)"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "3C",
+        "subject": "Data communication and Computer network",
+        "faculty": "Mr Navin Agrawal"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3C",
+        "subject": "Technical Skills-II  (DBMS & SQL concept)",
+        "faculty": "Ms Kriti Bansal"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "3C",
+        "subject": "Quantitative Aptitude",
+        "faculty": "Mr Jay Prakash Garg"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "3C",
+        "subject": "Verbal Ability",
+        "faculty": "Mr Pavan Senger"
+      },
+      {
+        "time": "04:00-05:00",
+        "section": "3C",
+        "subject": "Data communication and Computer network",
+        "faculty": "Mr Navin Agrawal"
+      }
+    ],
+    "Thursday": [
+      {
+        "time": "10:00-11:00",
+        "section": "3C",
+        "subject": "Technical Skills-III  (Data structure)",
+        "faculty": "Mr Paresh"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "3C",
+        "subject": "Data communication and Computer network",
+        "faculty": "Mr Navin Agrawal"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3C",
+        "subject": "Soft Computing",
+        "faculty": "Ms Cheshtaa Bharadwaj"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "3C",
+        "subject": "Technical Skills-I  (Java & Oops concept)",
+        "faculty": "Mr Koushik Chaudhury"
+      },
+      {
+        "time": "04:00-05:00",
+        "section": "3C",
+        "subject": "Mobile App Development-I",
+        "faculty": "Mr Rishabh Agrawal(GLA126233)"
+      }
+    ],
+    "Friday": [
+      {
+        "time": "11:00-12:00",
+        "section": "3C",
+        "subject": "Quantitative Aptitude",
+        "faculty": "Mr Jay Prakash Garg"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3C",
+        "subject": "Soft Computing",
+        "faculty": "Ms Cheshtaa Bharadwaj"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "3C",
+        "subject": "Technical Skills-II  (DBMS & SQL concept)",
+        "faculty": "Ms Kriti Bansal"
+      },
+      {
+        "time": "04:00-05:00",
+        "section": "3C",
+        "subject": "Advisor Time / Mentoring",
+        "faculty": "Mr. Koushik chaudhary"
+      }
+    ]
+  },
+  "532": {
+    "Monday": [
+      {
+        "time": "10:00-11:00",
+        "section": "3D",
+        "subject": "Quantitative Aptitude",
+        "faculty": "Mr Mohit Malik"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "3D",
+        "subject": "Verbal Ability",
+        "faculty": "Mr Pavan Senger"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "3D",
+        "subject": "Technical Skills-I  (Java & Oops concept)",
+        "faculty": "Mr Koushik Chaudhury"
+      },
+      {
+        "time": "04:00-05:00",
+        "section": "3D",
+        "subject": "Data communication and Computer network",
+        "faculty": "Mr Shivam Maurya"
+      }
+    ],
+    "Tuesday": [
+      {
+        "time": "11:00-12:00",
+        "section": "3D",
+        "subject": "Mobile App Development-I",
+        "faculty": "Mr Rishabh Agrawal(GLA126233)"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3D",
+        "subject": "Soft Computing",
+        "faculty": "Mr Jayati Krishna Goswami"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "3D",
+        "subject": "Technical Skills-I  (Java & Oops concept)",
+        "faculty": "Mr Koushik Chaudhury"
+      },
+      {
+        "time": "04:00-05:00",
+        "section": "3D",
+        "subject": "Technical Skills-II  (DBMS & SQL concept)",
+        "faculty": "Dr. Puneet Sharma"
+      }
+    ],
+    "Wednesday": [
+      {
+        "time": "10:00-11:00",
+        "section": "3D",
+        "subject": "Technical Skills-III  (Data structure)",
+        "faculty": "D1:Mr Paresh , D2: Dr DP Yadav"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "3D",
+        "subject": "Mobile App Development-I",
+        "faculty": "Mr Rishabh Agrawal(GLA126233)"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3D",
+        "subject": "Soft Computing",
+        "faculty": "Mr Jayati Krishna Goswami"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "3D",
+        "subject": "Verbal Ability",
+        "faculty": "Mr Pavan Senger"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "3D",
+        "subject": "Quantitative Aptitude",
+        "faculty": "Mr Mohit Malik"
+      },
+      {
+        "time": "04:00-05:00",
+        "section": "3D",
+        "subject": "Data communication and Computer network",
+        "faculty": "Mr Shivam Maurya"
+      }
+    ],
+    "Thursday": [
+      {
+        "time": "10:00-11:00",
+        "section": "3D",
+        "subject": "Soft Computing",
+        "faculty": "Mr Jayati Krishna Goswami"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3D",
+        "subject": "Data communication and Computer network",
+        "faculty": "Mr Shivam Maurya"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "3D",
+        "subject": "Group Discussion & Pesonal Interview",
+        "faculty": "Ms anjali mehra"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "3D",
+        "subject": "Mobile App Development-I",
+        "faculty": "Mr Rishabh Agrawal(GLA126233)"
+      }
+    ],
+    "Friday": [
+      {
+        "time": "10:00-11:00",
+        "section": "3D",
+        "subject": "mobile App Development-I Lab",
+        "faculty": "Ms Sweta Gupta(GLA126244)"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "3D",
+        "subject": "Technical Skills-II  (DBMS & SQL concept)",
+        "faculty": "Dr. Puneet Sharma"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3D",
+        "subject": "Data communication and Computer network",
+        "faculty": "Mr Shivam Maurya"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "3D",
+        "subject": "Technical Skills-III  (Data structure)",
+        "faculty": "D1:Mr Paresh , D2: Dr DP Yadav"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "3D",
+        "subject": "Soft Computing",
+        "faculty": "Mr Jayati Krishna Goswami"
+      },
+      {
+        "time": "04:00-05:00",
+        "section": "3D",
+        "subject": "Advisor Time / Mentoring",
+        "faculty": "Mr. shivam kumar maurya"
+      }
+    ]
+  },
+  "529": {
+    "Monday": [
+      {
+        "time": "10:00-11:00",
+        "section": "3E",
+        "subject": "Mobile App Development-I",
+        "faculty": "Ms Sweta Gupta(GLA126244)"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "3E",
+        "subject": "Technical Skills-III  (Data structure)",
+        "faculty": "Mr Paresh"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3E",
+        "subject": "Verbal Ability",
+        "faculty": "Mr Pavan Senger"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "3E",
+        "subject": "Technical Skills-II  (DBMS & SQL concept)",
+        "faculty": "Mr Nitish Bharadwaj"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "3E",
+        "subject": "Data communication and Computer network",
+        "faculty": "Dr Anuj Mangal"
+      },
+      {
+        "time": "04:00-05:00",
+        "section": "3E",
+        "subject": "Problem solving - Technical",
+        "faculty": "Assigned Faculty"
+      }
+    ],
+    "Tuesday": [
+      {
+        "time": "10:00-11:00",
+        "section": "3E",
+        "subject": "Soft Computing",
+        "faculty": "Ms Cheshtaa Bharadwaj"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "3E",
+        "subject": "Technical Skills-III  (Data structure)",
+        "faculty": "Mr Paresh"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3E",
+        "subject": "Problem solving - Technical",
+        "faculty": "Assigned Faculty"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "3E",
+        "subject": "Data communication and Computer network",
+        "faculty": "Dr Anuj Mangal"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "3E",
+        "subject": "Quantitative Aptitude",
+        "faculty": "Mr Jay Prakash Garg"
+      }
+    ],
+    "Wednesday": [
+      {
+        "time": "10:00-11:00",
+        "section": "3E",
+        "subject": "Soft Computing",
+        "faculty": "Ms Cheshtaa Bharadwaj"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "3E",
+        "subject": "Technical Skills-II  (DBMS & SQL concept)",
+        "faculty": "Mr Nitish Bharadwaj"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3E",
+        "subject": "Verbal Ability",
+        "faculty": "Mr Pavan Senger"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "3E",
+        "subject": "Technical Skills-I  (Java & Oops concept)",
+        "faculty": "Mr Shivank Chauhan"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "3E",
+        "subject": "Data communication and Computer network",
+        "faculty": "Dr Anuj Mangal"
+      },
+      {
+        "time": "04:00-05:00",
+        "section": "3E",
+        "subject": "Mobile App Development-I",
+        "faculty": "Ms Sweta Gupta(GLA126244)"
+      }
+    ],
+    "Thursday": [
+      {
+        "time": "12:00-01:00",
+        "section": "3E",
+        "subject": "Group Discussion & Pesonal Interview",
+        "faculty": "Ms anjali mehra"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "3E",
+        "subject": "mobile App Development-I Lab",
+        "faculty": "Ms Sweta Gupta(GLA126244)"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "3E",
+        "subject": "Soft Computing",
+        "faculty": "Ms Cheshtaa Bharadwaj"
+      },
+      {
+        "time": "04:00-05:00",
+        "section": "3E",
+        "subject": "Problem solving - Technical",
+        "faculty": "Assigned Faculty"
+      }
+    ],
+    "Friday": [
+      {
+        "time": "10:00-11:00",
+        "section": "3E",
+        "subject": "Soft Computing",
+        "faculty": "Ms Cheshtaa Bharadwaj"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "3E",
+        "subject": "Mobile App Development-I",
+        "faculty": "Ms Sweta Gupta(GLA126244)"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3E",
+        "subject": "Data communication and Computer network",
+        "faculty": "Dr Anuj Mangal"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "3E",
+        "subject": "Technical Skills-I  (Java & Oops concept)",
+        "faculty": "Mr Shivank Chauhan"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "3E",
+        "subject": "Quantitative Aptitude",
+        "faculty": "Mr Jay Prakash Garg"
+      },
+      {
+        "time": "04:00-05:00",
+        "section": "3E",
+        "subject": "Advisor Time / Mentoring",
+        "faculty": "Ms. Cheshtaa Bhardwaj"
+      }
+    ]
+  },
+  "533": {
+    "Monday": [
+      {
+        "time": "10:00-11:00",
+        "section": "3F",
+        "subject": "Data communication and Computer network",
+        "faculty": "Mr Satish Kr Maurya"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "3F",
+        "subject": "Problem solving - Technical",
+        "faculty": "Assigned Faculty"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3F",
+        "subject": "Technical Skills-III  (Data structure)",
+        "faculty": "Mr Paresh"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "3F",
+        "subject": "Quantitative Aptitude",
+        "faculty": "Mr Jay Prakash Garg"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "3F",
+        "subject": "Technical Skills-II  (DBMS & SQL concept)",
+        "faculty": "Dr. Puneet Sharma"
+      }
+    ],
+    "Tuesday": [
+      {
+        "time": "10:00-11:00",
+        "section": "3F",
+        "subject": "Soft Computing",
+        "faculty": "Dr Arun Singh Yadav"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "3F",
+        "subject": "Mobile App Development-I",
+        "faculty": "Ms Sweta Gupta(GLA126244)"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "3F",
+        "subject": "Data communication and Computer network",
+        "faculty": "Mr Satish Kr Maurya"
+      },
+      {
+        "time": "04:00-05:00",
+        "section": "3F",
+        "subject": "Verbal Ability",
+        "faculty": "Mr Pavan Senger"
+      }
+    ],
+    "Wednesday": [
+      {
+        "time": "10:00-11:00",
+        "section": "3F",
+        "subject": "Soft Computing",
+        "faculty": "Dr Arun Singh Yadav"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3F",
+        "subject": "mobile App Development-I Lab",
+        "faculty": "Ms Sweta Gupta(GLA126244)"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "3F",
+        "subject": "Problem solving - Technical",
+        "faculty": "Assigned Faculty"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "3F",
+        "subject": "Data communication and Computer network",
+        "faculty": "Mr Satish Kr Maurya"
+      },
+      {
+        "time": "04:00-05:00",
+        "section": "3F",
+        "subject": "Technical Skills-II  (DBMS & SQL concept)",
+        "faculty": "Dr. Puneet Sharma"
+      },
+      {
+        "time": "05:00-06:00",
+        "section": "3F",
+        "subject": "Group Discussion & Pesonal Interview",
+        "faculty": "Ms anjali mehra"
+      }
+    ],
+    "Thursday": [
+      {
+        "time": "10:00-11:00",
+        "section": "3F",
+        "subject": "Mobile App Development-I",
+        "faculty": "Ms Sweta Gupta(GLA126244)"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "3F",
+        "subject": "Problem solving - Technical",
+        "faculty": "Assigned Faculty"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3F",
+        "subject": "Technical Skills-I  (Java & Oops concept)",
+        "faculty": "Mr Shivank Chauhan"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "3F",
+        "subject": "Soft Computing",
+        "faculty": "Dr Arun Singh Yadav"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "3F",
+        "subject": "Quantitative Aptitude",
+        "faculty": "Mr Jay Prakash Garg"
+      },
+      {
+        "time": "04:00-05:00",
+        "section": "3F",
+        "subject": "Technical Skills-III  (Data structure)",
+        "faculty": "Mr Paresh"
+      }
+    ],
+    "Friday": [
+      {
+        "time": "10:00-11:00",
+        "section": "3F",
+        "subject": "Soft Computing",
+        "faculty": "Dr Arun Singh Yadav"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "3F",
+        "subject": "Data communication and Computer network",
+        "faculty": "Mr Satish Kr Maurya"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3F",
+        "subject": "Technical Skills-I  (Java & Oops concept)",
+        "faculty": "Mr Shivank Chauhan"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "3F",
+        "subject": "Mobile App Development-I",
+        "faculty": "Ms Sweta Gupta(GLA126244)"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "3F",
+        "subject": "Verbal Ability",
+        "faculty": "Mr Pavan Senger"
+      },
+      {
+        "time": "04:00-05:00",
+        "section": "3F",
+        "subject": "Advisor Time / Mentoring",
+        "faculty": "Mr. Satish Kr, Maurya"
+      }
+    ]
+  },
+  "524": {
+    "Monday": [
+      {
+        "time": "10:00-11:00",
+        "section": "3G",
+        "subject": "Data communication and Computer network",
+        "faculty": "Mr Shivam Maurya"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "3G",
+        "subject": "Technical Skills-I  (Java & Oops concept)",
+        "faculty": "Mr Shivank Chauhan"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3G",
+        "subject": "Soft Computing",
+        "faculty": "Dr Puneet Sharma"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "3G",
+        "subject": "Mobile App Development-I",
+        "faculty": "Ms Sweta Gupta(GLA126244)"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "3G",
+        "subject": "Technical Skills-III  (Data structure)",
+        "faculty": "Mr Paresh"
+      }
+    ],
+    "Tuesday": [
+      {
+        "time": "11:00-12:00",
+        "section": "3G",
+        "subject": "Data communication and Computer network",
+        "faculty": "Mr Shivam Maurya"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3G",
+        "subject": "mobile App Development-I Lab",
+        "faculty": "Ms Sweta Gupta(GLA126244)"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "3G",
+        "subject": "Quantitative Aptitude",
+        "faculty": "Mr Mohit Malik"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "3G",
+        "subject": "Technical Skills-III  (Data structure)",
+        "faculty": "Mr Paresh"
+      },
+      {
+        "time": "04:00-05:00",
+        "section": "3G",
+        "subject": "Technical Skills-I  (Java & Oops concept)",
+        "faculty": "Mr Shivank Chauhan"
+      }
+    ],
+    "Wednesday": [
+      {
+        "time": "10:00-11:00",
+        "section": "3G",
+        "subject": "Group Discussion & Pesonal Interview",
+        "faculty": "Ms anjali mehra"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "3G",
+        "subject": "Verbal Ability",
+        "faculty": "Mr Pavan Senger"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3G",
+        "subject": "Soft Computing",
+        "faculty": "Dr Puneet Sharma"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "3G",
+        "subject": "Quantitative Aptitude",
+        "faculty": "Mr Mohit Malik"
+      }
+    ],
+    "Thursday": [
+      {
+        "time": "10:00-11:00",
+        "section": "3G",
+        "subject": "Data communication and Computer network",
+        "faculty": "Mr Shivam Maurya"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "3G",
+        "subject": "Mobile App Development-I",
+        "faculty": "Ms Sweta Gupta(GLA126244)"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3G",
+        "subject": "Soft Computing",
+        "faculty": "Dr Puneet Sharma"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "3G",
+        "subject": "Technical Skills-II  (DBMS & SQL concept)",
+        "faculty": "Mr Aman Deep Singh"
+      }
+    ],
+    "Friday": [
+      {
+        "time": "10:00-11:00",
+        "section": "3G",
+        "subject": "Technical Skills-II  (DBMS & SQL concept)",
+        "faculty": "Mr Aman Deep Singh"
+      },
+      {
+        "time": "11:00-12:00",
+        "section": "3G",
+        "subject": "Verbal Ability",
+        "faculty": "Mr Pavan Senger"
+      },
+      {
+        "time": "12:00-01:00",
+        "section": "3G",
+        "subject": "Soft Computing",
+        "faculty": "Dr Puneet Sharma"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "3G",
+        "subject": "Data communication and Computer network",
+        "faculty": "Mr Shivam Maurya"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "3G",
+        "subject": "Mobile App Development-I",
+        "faculty": "Ms Sweta Gupta(GLA126244)"
+      },
+      {
+        "time": "04:00-05:00",
+        "section": "3G",
+        "subject": "Advisor Time / Mentoring",
+        "faculty": "Dr. Puneet sharma"
+      }
+    ]
+  },
+  "522B": {
+    "Monday": [],
+    "Tuesday": [],
+    "Wednesday": [],
+    "Thursday": [
+      {
+        "time": "04:00-05:00",
+        "section": "3G",
+        "subject": "Lab on Computer network",
+        "faculty": "G1:Mr Shivam Maurya,G2: Mr. Navin Kumar Agrawal"
+      }
+    ],
+    "Friday": []
+  },
+  "522A": {
+    "Monday": [],
+    "Tuesday": [],
+    "Wednesday": [],
+    "Thursday": [
+      {
+        "time": "04:00-05:00",
+        "section": "3G",
+        "subject": "Lab on Computer network",
+        "faculty": "G1:Mr Shivam Maurya,G2: Mr. Navin Kumar Agrawal"
+      }
+    ],
+    "Friday": []
+  },
+  "334": {
+    "Monday": [],
+    "Tuesday": [],
+    "Wednesday": [
+      {
+        "time": "02:00-03:00",
+        "section": "3DS",
+        "subject": "Lab on Computer network",
+        "faculty": "Mr. Sachin Sharma / Mr. Satish Kr Maurya"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "3DS",
+        "subject": "Lab on Computer network",
+        "faculty": "Mr. Sachin Sharma / Mr. Satish Kr Maurya"
+      }
+    ],
+    "Thursday": [],
+    "Friday": []
+  }
+}
