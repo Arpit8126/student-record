@@ -1422,6 +1422,30 @@
   // ==========================================================
   // MOBILE TIMETABLE STEP-BY-STEP WIZARD (MOBILE VIEW ONLY)
   // ==========================================================
+  function formatMobileSectionTitle(sec) {
+    const code = (sec.section || '').toUpperCase().trim();
+    const spec = sec.specialization || '';
+    
+    if (spec === 'Data Science' || code.includes('DS')) {
+      return 'Section DS (Data Science)';
+    }
+    if (spec === 'AI & Machine Learning' || code.includes('AIML')) {
+      return 'Section AIML (AI & Machine Learning)';
+    }
+    if (spec === 'Digital Marketing' || code.includes('DM')) {
+      if (code === '2DMA') return 'Section DM-A (Digital Marketing)';
+      if (code === '2DMB') return 'Section DM-B (Digital Marketing)';
+      return 'Section DM (Digital Marketing)';
+    }
+    
+    // Core BCA sections: clean up strings like 3A(OFF LINE) or 1A or 2A -> Section A
+    const match = code.match(/^[123]?([A-Z])/);
+    if (match) {
+      return `Section ${match[1]}`;
+    }
+    return `Section ${code}`;
+  }
+
   function renderMobileTtWizard() {
     if (!DOM.mobileTtWizard) return;
     const step = state.mobileTt.step || 1;
@@ -1439,63 +1463,37 @@
 
   function renderMobileTtStep1() {
     if (!DOM.mobileTtWizard) return;
-    const allSecs = Object.values(state.timetables || {});
     const yearData = [
-      {
-        year: '1st Year',
-        sem: 'Sem I',
-        specs: ['Core BCA', 'Data Science', 'Digital Marketing', 'AI & Machine Learning'],
-        icon: 'fa-graduation-cap'
-      },
-      {
-        year: '2nd Year',
-        sem: 'Sem III',
-        specs: ['Core BCA', 'Data Science', 'Digital Marketing'],
-        icon: 'fa-book-open'
-      },
-      {
-        year: '3rd Year',
-        sem: 'Sem V',
-        specs: ['Core BCA', 'Data Science'],
-        icon: 'fa-user-graduate'
-      }
+      { id: '1st Year', title: 'Year 1', icon: 'fa-graduation-cap' },
+      { id: '2nd Year', title: 'Year 2', icon: 'fa-book-open' },
+      { id: '3rd Year', title: 'Year 3', icon: 'fa-user-graduate' }
     ];
 
     DOM.mobileTtWizard.innerHTML = `
       <div class="mobile-wizard-card">
         <div class="mobile-wizard-top-nav">
-          <span class="mobile-wizard-step-pill"><i class="fa-solid fa-list-ol"></i> Step 1 of 4</span>
-          <span class="mobile-wizard-crumb-badge">Academic Year</span>
+          <span class="mobile-wizard-crumb-badge">Select Year</span>
         </div>
 
         <div class="mobile-wizard-prompt">
           <h3><i class="fa-solid fa-graduation-cap" style="color: var(--primary);"></i> Select Academic Year</h3>
-          <p>Choose your academic year to view sections and daily routines.</p>
+          <p>Choose your academic year to explore timetables.</p>
         </div>
 
         <div class="mobile-year-list">
-          ${yearData.map(yd => {
-            const count = allSecs.filter(s => s.year === yd.year).length;
-            return `
-              <button class="mobile-year-card" onclick="window.selectMobileTtYear('${yd.year}')">
-                <div class="mobile-year-left">
-                  <div class="mobile-year-icon">
-                    <i class="fa-solid ${yd.icon}"></i>
-                  </div>
-                  <div class="mobile-year-info">
-                    <h4>${escapeHtml(yd.year)} <span style="font-weight: 500; font-size: 0.8rem; color: var(--muted);">(${yd.sem})</span></h4>
-                    <div class="mobile-year-specs">
-                      ${yd.specs.map(sp => `<span class="mobile-spec-tag">${escapeHtml(sp)}</span>`).join('')}
-                    </div>
-                  </div>
+          ${yearData.map(yd => `
+            <button class="mobile-year-card" onclick="window.selectMobileTtYear('${yd.id}')">
+              <div class="mobile-year-left">
+                <div class="mobile-year-icon">
+                  <i class="fa-solid ${yd.icon}"></i>
                 </div>
-                <div class="mobile-year-right">
-                  <span class="mobile-year-count-badge">${count} Sections</span>
-                  <i class="fa-solid fa-chevron-right"></i>
-                </div>
-              </button>
-            `;
-          }).join('')}
+                <h4 class="mobile-year-title">${yd.title}</h4>
+              </div>
+              <div class="mobile-year-right">
+                <i class="fa-solid fa-chevron-right"></i>
+              </div>
+            </button>
+          `).join('')}
         </div>
       </div>
     `;
@@ -1506,7 +1504,7 @@
     const year = state.mobileTt.selectedYear || '1st Year';
     const allSecs = Object.values(state.timetables || {}).filter(s => s.year === year);
 
-    // Sort sections: Core BCA, DS, AIML, DM
+    // Sort sections: Core BCA (A, B, C...), DS, AIML, DM
     const specOrder = { 'Core BCA': 1, 'Data Science': 2, 'AI & Machine Learning': 3, 'Digital Marketing': 4 };
     allSecs.sort((a, b) => {
       const spA = specOrder[a.specialization] || 99;
@@ -1515,12 +1513,7 @@
       return (a.section || '').localeCompare(b.section || '');
     });
 
-    const getSpecClass = (spec) => {
-      if (spec === 'Data Science') return 'spec-badge-ds';
-      if (spec === 'AI & Machine Learning') return 'spec-badge-aiml';
-      if (spec === 'Digital Marketing') return 'spec-badge-dm';
-      return 'spec-badge-core';
-    };
+    const yearLabel = year === '1st Year' ? 'Year 1' : (year === '2nd Year' ? 'Year 2' : 'Year 3');
 
     DOM.mobileTtWizard.innerHTML = `
       <div class="mobile-wizard-card">
@@ -1530,26 +1523,27 @@
               <i class="fa-solid fa-arrow-left"></i> Back to Previous
             </button>
           </div>
-          <span class="mobile-wizard-crumb-badge"><i class="fa-solid fa-graduation-cap"></i> ${escapeHtml(year)}</span>
+          <span class="mobile-wizard-crumb-badge">${yearLabel}</span>
         </div>
 
         <div class="mobile-wizard-prompt">
           <h3><i class="fa-solid fa-users-rectangle" style="color: var(--primary);"></i> Select Class Section</h3>
-          <p>Showing ${allSecs.length} available sections for ${escapeHtml(year)}. Tap a section to continue.</p>
+          <p>Showing available sections for ${yearLabel}.</p>
         </div>
 
-        <div class="mobile-sec-grid">
+        <div class="mobile-sec-list">
           ${allSecs.map(sec => {
-            const specClass = getSpecClass(sec.specialization);
-            const specShort = sec.specialization === 'AI & Machine Learning' ? 'AI & ML' : (sec.specialization === 'Data Science' ? 'Data Sci' : (sec.specialization === 'Digital Marketing' ? 'Digi Mkt' : 'Core'));
+            const secTitle = formatMobileSectionTitle(sec);
             return `
-              <button class="mobile-sec-card" onclick="window.selectMobileTtSection('${escapeHtml(sec.section)}')">
-                <div class="mobile-sec-top">
-                  <span class="mobile-sec-badge">Sec ${escapeHtml(sec.sectionLabel || sec.section)}</span>
-                  <span class="mobile-sec-spec-badge ${specClass}">${escapeHtml(specShort)}</span>
+              <button class="mobile-sec-row-card" onclick="window.selectMobileTtSection('${escapeHtml(sec.section)}')">
+                <div class="mobile-sec-row-info">
+                  <span class="mobile-sec-row-title">${escapeHtml(secTitle)}</span>
+                  <div class="mobile-sec-row-advisor">
+                    <i class="fa-solid fa-user-tie"></i> Class Advisor: <strong>${escapeHtml(sec.advisor || 'Assigned')}</strong>
+                  </div>
                 </div>
-                <div class="mobile-sec-advisor">
-                  <i class="fa-solid fa-user-tie"></i> ${escapeHtml(sec.advisor || 'Assigned')}
+                <div class="mobile-sec-row-right">
+                  <i class="fa-solid fa-chevron-right"></i>
                 </div>
               </button>
             `;
@@ -1571,6 +1565,8 @@
     const mode = state.mobileTt.selectionMode || 'day';
     const selectedDay = state.mobileTt.selectedDay || 'Monday';
     const selectedDate = state.mobileTt.selectedDate || '';
+    const secTitle = formatMobileSectionTitle(secData);
+    const yearLabel = secData.year === '1st Year' ? 'Year 1' : (secData.year === '2nd Year' ? 'Year 2' : 'Year 3');
 
     DOM.mobileTtWizard.innerHTML = `
       <div class="mobile-wizard-card">
@@ -1583,43 +1579,24 @@
               <i class="fa-solid fa-graduation-cap"></i> Year Selection
             </button>
           </div>
-          <span class="mobile-wizard-crumb-badge">Step 3 of 4</span>
         </div>
 
         <div class="mobile-selected-sec-banner">
-          <div class="mobile-sec-banner-left">
-            <span class="sec-chip">Sec ${escapeHtml(secData.sectionLabel || secData.section)}</span>
-            <div>
-              <div class="sec-desc">${escapeHtml(secData.year)} &bull; ${escapeHtml(secData.specialization)}</div>
-              <div style="font-size: 0.72rem; color: var(--muted);"><i class="fa-solid fa-user-tie"></i> ${escapeHtml(secData.advisor || 'Advisor Assigned')}</div>
-            </div>
-          </div>
+          <div class="mobile-sec-banner-title">${escapeHtml(secTitle)} &bull; ${escapeHtml(yearLabel)}</div>
+          <div class="mobile-sec-banner-advisor"><i class="fa-solid fa-user-tie"></i> Class Advisor: <strong>${escapeHtml(secData.advisor || 'Assigned')}</strong></div>
         </div>
 
         <div class="mobile-wizard-prompt">
           <h3><i class="fa-solid fa-calendar-check" style="color: var(--primary);"></i> Choose Day or Date</h3>
-          <p>Select either by Date, by Day of Week, or Show for All Days (only 1 allowed).</p>
+          <p>Select either by day, date, or show for all days (only 1 allowed).</p>
         </div>
 
         <div class="mobile-selection-modes">
-          <!-- Option A: Date / Calendar Picker -->
-          <div class="mobile-mode-card ${mode === 'date' ? 'active' : ''}" onclick="window.activateMobileMode('date')">
-            <div class="mobile-mode-header">
-              <div class="mobile-mode-radio"></div>
-              <span><i class="fa-solid fa-calendar-day" style="color: #0284c7;"></i> Pick by Calendar Date</span>
-            </div>
-            <div class="date-picker-wrapper" style="margin-top: 0.2rem;" onclick="event.stopPropagation()">
-              <input type="date" id="mobileWizardDatePicker" value="${escapeHtml(selectedDate)}" onchange="window.handleMobileTtDateChange(this.value)" style="flex: 1;" />
-              <button class="btn btn-sm btn-secondary" onclick="window.setMobileTtToday()">Today</button>
-            </div>
-            ${mode === 'date' ? `<div style="font-size: 0.75rem; color: var(--primary); font-weight: 600;"><i class="fa-solid fa-circle-check"></i> Date set: ${escapeHtml(selectedDate)} (${escapeHtml(selectedDay)})</div>` : ''}
-          </div>
-
-          <!-- Option B: Select Day of Week -->
+          <!-- Option 1: Select Day of Week -->
           <div class="mobile-mode-card ${mode === 'day' ? 'active' : ''}" onclick="window.activateMobileMode('day')">
             <div class="mobile-mode-header">
               <div class="mobile-mode-radio"></div>
-              <span><i class="fa-solid fa-calendar-days" style="color: #7c3aed;"></i> Pick by Day (Mon &ndash; Fri)</span>
+              <span><i class="fa-solid fa-calendar-days" style="color: var(--primary);"></i> Pick by Day (Mon &ndash; Fri)</span>
             </div>
             <div class="mobile-day-pills-row" onclick="event.stopPropagation()">
               ${['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'].map(d => `
@@ -1628,14 +1605,25 @@
                 </button>
               `).join('')}
             </div>
-            ${mode === 'day' ? `<div style="font-size: 0.75rem; color: var(--primary); font-weight: 600;"><i class="fa-solid fa-circle-check"></i> Day selected: ${escapeHtml(selectedDay)}</div>` : ''}
           </div>
 
-          <!-- Option C: Show for all days from Monday to Friday -->
+          <!-- Option 2: Date / Calendar Picker -->
+          <div class="mobile-mode-card ${mode === 'date' ? 'active' : ''}" onclick="window.activateMobileMode('date')">
+            <div class="mobile-mode-header">
+              <div class="mobile-mode-radio"></div>
+              <span><i class="fa-solid fa-calendar-day" style="color: var(--primary);"></i> Pick by Calendar Date</span>
+            </div>
+            <div class="date-picker-wrapper" style="margin-top: 0.15rem;" onclick="event.stopPropagation()">
+              <input type="date" id="mobileWizardDatePicker" value="${escapeHtml(selectedDate)}" onchange="window.handleMobileTtDateChange(this.value)" style="flex: 1;" />
+              <button class="btn btn-sm btn-secondary" onclick="window.setMobileTtToday()">Today</button>
+            </div>
+          </div>
+
+          <!-- Option 3: Show for all days from Monday to Friday -->
           <div class="mobile-mode-card ${mode === 'all' ? 'active' : ''}" onclick="window.setMobileTtAllDays()">
             <div class="mobile-mode-header">
               <div class="mobile-mode-radio"></div>
-              <span><i class="fa-solid fa-layer-group" style="color: #059669;"></i> Show for All Days</span>
+              <span><i class="fa-solid fa-layer-group" style="color: var(--primary);"></i> Full Week Schedule</span>
             </div>
             <button class="mobile-all-days-btn ${mode === 'all' ? 'active' : ''}" onclick="event.stopPropagation(); window.setMobileTtAllDays();">
               <i class="fa-solid fa-calendar-week"></i> Show for all days from Monday to Friday
@@ -1663,6 +1651,8 @@
     const targetDay = state.mobileTt.selectedDay || 'Monday';
     const daysToRender = mode === 'all' ? ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'] : [targetDay];
     const displayLabel = mode === 'all' ? 'Full Week (Mon - Fri)' : (mode === 'date' ? `${targetDay} (${state.mobileTt.selectedDate})` : `${targetDay}`);
+    const secTitle = formatMobileSectionTitle(secData);
+    const yearLabel = secData.year === '1st Year' ? 'Year 1' : (secData.year === '2nd Year' ? 'Year 2' : 'Year 3');
 
     DOM.mobileTtWizard.innerHTML = `
       <div class="mobile-schedule-wrapper">
@@ -1686,13 +1676,13 @@
         <!-- Section Metadata Banner -->
         <div class="mobile-schedule-banner">
           <div class="mobile-schedule-banner-top">
-            <span class="mobile-schedule-banner-title">Section ${escapeHtml(secData.sectionLabel || secData.section)}</span>
+            <span class="mobile-schedule-banner-title">${escapeHtml(secTitle)}</span>
             <span class="mobile-schedule-banner-active-day"><i class="fa-solid fa-calendar-day"></i> ${escapeHtml(displayLabel)}</span>
           </div>
           <div class="mobile-schedule-banner-advisor">
-            <strong>${escapeHtml(secData.year)}</strong> &bull; ${escapeHtml(secData.specialization)} (${escapeHtml(secData.semester)})
+            <strong>${escapeHtml(yearLabel)}</strong> &bull; ${escapeHtml(secData.specialization)} (${escapeHtml(secData.semester)})
           </div>
-          <div style="font-size: 0.75rem; color: var(--muted);">
+          <div style="font-size: 0.8rem; color: var(--muted); margin-top: 0.15rem;">
             <i class="fa-solid fa-user-tie"></i> Class Advisor: <strong>${escapeHtml(secData.advisor || 'Not Assigned')}</strong>
           </div>
         </div>
@@ -1702,11 +1692,11 @@
           ${daysToRender.map(day => {
             const slots = secData.schedule[day] || [];
             return `
-              <div class="day-schedule-block" style="background: var(--surface-card); border: 1px solid var(--hairline); border-radius: var(--radius-lg); padding: 0.95rem;">
-                <div class="day-schedule-title" style="display: flex; align-items: center; gap: 0.5rem; font-weight: 700; color: var(--ink); font-size: 0.95rem; margin-bottom: 0.65rem;">
+              <div class="day-schedule-block" style="background: var(--surface-card); border: 1.5px solid var(--hairline); border-radius: var(--radius-lg); padding: 0.95rem;">
+                <div class="day-schedule-title" style="display: flex; align-items: center; gap: 0.5rem; font-weight: 800; color: var(--ink); font-size: 0.95rem; margin-bottom: 0.65rem;">
                   <i class="fa-solid fa-calendar-day" style="color: var(--primary);"></i>
                   <span>${day} Routine</span>
-                  <span class="badge" style="margin-left: auto; background: var(--surface-strong); color: var(--body); font-size: 0.72rem;">${slots.length} Lectures/Labs</span>
+                  <span class="badge" style="margin-left: auto; background: var(--surface-strong); color: var(--ink); font-size: 0.72rem; font-weight: 700;">${slots.length} Classes</span>
                 </div>
 
                 ${slots.length === 0 ? `

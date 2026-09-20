@@ -3220,7 +3220,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 0.4rem;
+    gap: 0.45rem;
     flex-wrap: wrap;
     margin-bottom: 0.15rem;
   }
@@ -3228,7 +3228,7 @@ body {
   .mobile-wizard-btn-group {
     display: flex;
     align-items: center;
-    gap: 0.4rem;
+    gap: 0.45rem;
     flex-wrap: wrap;
   }
 
@@ -3236,49 +3236,53 @@ body {
     display: inline-flex;
     align-items: center;
     gap: 0.4rem;
-    padding: 0.45rem 0.75rem;
-    font-size: 0.78rem;
+    padding: 0.48rem 0.82rem;
+    font-size: 0.8rem;
     font-weight: 700;
     border-radius: var(--radius-pill);
-    border: 1px solid var(--hairline);
+    border: 1.5px solid var(--hairline);
     background: var(--surface-card);
     color: var(--ink);
     cursor: pointer;
     transition: all var(--transition-fast);
     text-decoration: none;
-    box-shadow: var(--shadow-subtle);
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
   }
 
   .mobile-wizard-btn:active {
-    transform: scale(0.96);
+    transform: scale(0.97);
     background: var(--surface-strong);
   }
 
+  /* High Contrast Solid Back Button */
   .mobile-wizard-btn.btn-back-prev {
-    background: #eff6ff;
-    color: var(--primary);
-    border-color: #bfdbfe;
+    background: var(--ink);
+    color: var(--canvas);
+    border-color: var(--ink);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
   }
 
   [data-theme="dark"] .mobile-wizard-btn.btn-back-prev {
-    background: rgba(0, 82, 255, 0.18);
-    color: #93c5fd;
-    border-color: rgba(0, 82, 255, 0.4);
+    background: #ffffff;
+    color: #0a0b0d;
+    border-color: #ffffff;
+    box-shadow: 0 2px 8px rgba(255, 255, 255, 0.15);
   }
 
   .mobile-wizard-btn.btn-back-sec,
   .mobile-wizard-btn.btn-back-year {
     background: var(--surface-card);
-    color: var(--body);
+    color: var(--ink);
+    border-color: var(--hairline);
   }
 
   .mobile-wizard-crumb-badge {
-    font-size: 0.72rem;
+    font-size: 0.75rem;
     font-weight: 700;
-    padding: 0.3rem 0.6rem;
+    padding: 0.35rem 0.7rem;
     border-radius: var(--radius-pill);
     background: var(--surface-strong);
-    color: var(--body-strong);
+    color: var(--ink);
     white-space: nowrap;
     margin-left: auto;
   }
@@ -3286,10 +3290,10 @@ body {
   /* Mobile Wizard Main Cards */
   .mobile-wizard-card {
     background: var(--surface-card);
-    border: 1px solid var(--hairline);
+    border: 1.5px solid var(--hairline);
     border-radius: var(--radius-xl);
     padding: 1.15rem;
-    box-shadow: var(--shadow-subtle);
+    box-shadow: var(--shadow-card);
     display: flex;
     flex-direction: column;
     gap: 0.85rem;
@@ -3304,7 +3308,7 @@ body {
 
   .mobile-wizard-prompt h3 {
     font-family: var(--font-title);
-    font-size: 1.1rem;
+    font-size: 1.12rem;
     font-weight: 800;
     color: var(--ink);
     display: flex;
@@ -3314,36 +3318,37 @@ body {
   }
 
   .mobile-wizard-prompt p {
-    font-size: 0.8rem;
+    font-size: 0.82rem;
     color: var(--muted);
     margin: 0;
   }
 
-  /* Step 1: Academic Year Cards */
+  /* Step 1: Clean Year Cards (Just Year 1, Year 2, Year 3) */
   .mobile-year-list {
     display: flex;
     flex-direction: column;
-    gap: 0.75rem;
+    gap: 0.65rem;
   }
 
   .mobile-year-card {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 1rem 1.1rem;
-    background: var(--surface-soft);
+    padding: 1.05rem 1.2rem;
+    background: var(--surface-card);
     border: 1.5px solid var(--hairline);
     border-radius: var(--radius-lg);
     cursor: pointer;
     transition: all var(--transition-fast);
     text-align: left;
     width: 100%;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
   }
 
   .mobile-year-card:active {
     border-color: var(--primary);
-    background: var(--surface-card);
     transform: scale(0.985);
+    background: var(--surface-strong);
   }
 
   .mobile-year-left {
@@ -3353,204 +3358,155 @@ body {
   }
 
   .mobile-year-icon {
-    width: 42px;
-    height: 42px;
+    width: 40px;
+    height: 40px;
     border-radius: var(--radius-md);
-    background: linear-gradient(135deg, #0052ff 0%, #003ecc 100%);
+    background: var(--primary);
     color: #fff;
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 1.15rem;
+    font-size: 1.1rem;
     flex-shrink: 0;
-    box-shadow: 0 4px 12px rgba(0, 82, 255, 0.25);
   }
 
-  .mobile-year-info h4 {
+  .mobile-year-title {
     font-family: var(--font-title);
-    font-size: 0.98rem;
+    font-size: 1.05rem;
     font-weight: 800;
     color: var(--ink);
     margin: 0;
   }
 
-  .mobile-year-specs {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.3rem;
-    margin-top: 0.3rem;
-  }
-
-  .mobile-spec-tag {
-    font-size: 0.68rem;
-    font-weight: 600;
-    padding: 0.15rem 0.45rem;
-    border-radius: var(--radius-pill);
-    background: var(--surface-strong);
-    color: var(--body);
-  }
-
-  .mobile-year-right {
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-  }
-
-  .mobile-year-count-badge {
-    font-size: 0.75rem;
-    font-weight: 700;
-    color: var(--primary);
-    background: #eff6ff;
-    padding: 0.25rem 0.55rem;
-    border-radius: var(--radius-pill);
-    white-space: nowrap;
-  }
-
-  [data-theme="dark"] .mobile-year-count-badge {
-    background: rgba(0, 82, 255, 0.2);
-    color: #93c5fd;
-  }
-
   .mobile-year-right i {
     color: var(--muted);
-    font-size: 0.85rem;
+    font-size: 0.9rem;
   }
 
-  /* Step 2: Section Grid */
-  .mobile-sec-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
+  /* Step 2: Full-Width Rectangular Section Cards (1 per row) */
+  .mobile-sec-list {
+    display: flex;
+    flex-direction: column;
     gap: 0.65rem;
   }
 
-  .mobile-sec-card {
-    padding: 0.85rem;
-    background: var(--surface-soft);
+  .mobile-sec-row-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.95rem 1.15rem;
+    background: var(--surface-card);
     border: 1.5px solid var(--hairline);
     border-radius: var(--radius-lg);
     cursor: pointer;
     transition: all var(--transition-fast);
-    display: flex;
-    flex-direction: column;
-    gap: 0.35rem;
     text-align: left;
     width: 100%;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
   }
 
-  .mobile-sec-card:active {
+  .mobile-sec-row-card:active {
     border-color: var(--primary);
-    background: var(--surface-card);
-    transform: scale(0.98);
+    background: var(--surface-strong);
+    transform: scale(0.985);
   }
 
-  .mobile-sec-top {
+  .mobile-sec-row-info {
     display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 0.3rem;
+    flex-direction: column;
+    gap: 0.2rem;
+    flex: 1;
+    min-width: 0;
   }
 
-  .mobile-sec-badge {
+  .mobile-sec-row-title {
     font-family: var(--font-title);
-    font-size: 0.95rem;
+    font-size: 0.98rem;
     font-weight: 800;
     color: var(--ink);
   }
 
-  .mobile-sec-spec-badge {
-    font-size: 0.68rem;
-    font-weight: 700;
-    padding: 0.15rem 0.45rem;
-    border-radius: var(--radius-xs);
-    white-space: nowrap;
-  }
-
-  .spec-badge-core { background: #e0f2fe; color: #0369a1; }
-  .spec-badge-ds { background: #fef3c7; color: #b45309; }
-  .spec-badge-aiml { background: #ede9fe; color: #6d28d9; }
-  .spec-badge-dm { background: #dcfce7; color: #15803d; }
-
-  [data-theme="dark"] .spec-badge-core { background: rgba(14, 165, 233, 0.2); color: #7dd3fc; }
-  [data-theme="dark"] .spec-badge-ds { background: rgba(245, 158, 11, 0.2); color: #fcd34d; }
-  [data-theme="dark"] .spec-badge-aiml { background: rgba(139, 92, 246, 0.2); color: #c4b5fd; }
-  [data-theme="dark"] .spec-badge-dm { background: rgba(34, 197, 94, 0.2); color: #86efac; }
-
-  .mobile-sec-advisor {
-    font-size: 0.72rem;
-    color: var(--muted);
-    margin-top: 0.15rem;
-    display: -webkit-box;
-    -webkit-line-clamp: 1;
-    -webkit-box-orient: vertical;
-    overflow: hidden;
-  }
-
-  /* Step 3: Date & Day Selection (Mutual Exclusivity) */
-  .mobile-selected-sec-banner {
+  .mobile-sec-row-advisor {
+    font-size: 0.8rem;
+    color: var(--body);
+    font-weight: 500;
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    padding: 0.75rem 0.9rem;
+    gap: 0.35rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .mobile-sec-row-advisor strong {
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  .mobile-sec-row-right {
+    margin-left: 0.75rem;
+    flex-shrink: 0;
+  }
+
+  .mobile-sec-row-right i {
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+
+  /* Step 3: Date & Day Selection (Professional High-Contrast UI) */
+  .mobile-selected-sec-banner {
+    padding: 0.9rem 1.1rem;
     background: var(--surface-strong);
     border-radius: var(--radius-lg);
-    border: 1px solid var(--hairline);
-  }
-
-  .mobile-sec-banner-left {
+    border: 1.5px solid var(--hairline);
     display: flex;
-    align-items: center;
-    gap: 0.6rem;
+    flex-direction: column;
+    gap: 0.2rem;
   }
 
-  .mobile-sec-banner-left .sec-chip {
-    background: var(--primary);
-    color: #fff;
+  .mobile-sec-banner-title {
     font-family: var(--font-title);
-    font-size: 0.85rem;
+    font-size: 1rem;
     font-weight: 800;
-    padding: 0.3rem 0.6rem;
-    border-radius: var(--radius-md);
+    color: var(--ink);
   }
 
-  .mobile-sec-banner-left .sec-desc {
+  .mobile-sec-banner-advisor {
     font-size: 0.8rem;
-    font-weight: 700;
+    color: var(--body);
+  }
+
+  .mobile-sec-banner-advisor strong {
     color: var(--ink);
   }
 
   .mobile-selection-modes {
     display: flex;
     flex-direction: column;
-    gap: 0.65rem;
+    gap: 0.75rem;
   }
 
   .mobile-mode-card {
     border: 1.5px solid var(--hairline);
     border-radius: var(--radius-lg);
-    padding: 0.85rem;
-    background: var(--surface-soft);
+    padding: 0.95rem;
+    background: var(--surface-card);
     transition: all var(--transition-fast);
     display: flex;
     flex-direction: column;
-    gap: 0.6rem;
+    gap: 0.65rem;
   }
 
   .mobile-mode-card.active {
     border-color: var(--primary);
-    background: #f0f7ff;
     box-shadow: 0 0 0 1px var(--primary);
-  }
-
-  [data-theme="dark"] .mobile-mode-card.active {
-    background: rgba(0, 82, 255, 0.1);
-    border-color: var(--primary);
   }
 
   .mobile-mode-header {
     display: flex;
     align-items: center;
     gap: 0.55rem;
-    font-size: 0.85rem;
+    font-size: 0.88rem;
     font-weight: 700;
     color: var(--ink);
     cursor: pointer;
@@ -3586,20 +3542,20 @@ body {
     display: block;
   }
 
+  /* Day Pills */
   .mobile-day-pills-row {
     display: flex;
     gap: 0.35rem;
-    flex-wrap: wrap;
   }
 
   .mobile-day-btn {
-    flex: 1 1 calc(33.33% - 0.35rem);
-    padding: 0.45rem 0.3rem;
-    font-size: 0.75rem;
-    font-weight: 600;
+    flex: 1;
+    padding: 0.55rem 0.2rem;
+    font-size: 0.78rem;
+    font-weight: 700;
     text-align: center;
-    border-radius: var(--radius-pill);
-    border: 1px solid var(--hairline);
+    border-radius: var(--radius-md);
+    border: 1.5px solid var(--hairline);
     background: var(--surface-card);
     color: var(--ink);
     cursor: pointer;
@@ -3608,19 +3564,20 @@ body {
 
   .mobile-day-btn.active {
     background: var(--primary) !important;
-    color: #fff !important;
+    color: #ffffff !important;
     border-color: var(--primary) !important;
-    font-weight: 700;
+    box-shadow: 0 2px 8px rgba(0, 82, 255, 0.3);
   }
 
+  /* Full Week Button */
   .mobile-all-days-btn {
     width: 100%;
-    padding: 0.65rem 0.85rem;
-    border-radius: var(--radius-pill);
-    font-size: 0.82rem;
+    padding: 0.8rem 1rem;
+    border-radius: var(--radius-lg);
+    font-size: 0.88rem;
     font-weight: 700;
     text-align: center;
-    border: 1px solid var(--hairline);
+    border: 1.5px solid var(--hairline);
     background: var(--surface-card);
     color: var(--ink);
     display: flex;
@@ -3633,33 +3590,33 @@ body {
 
   .mobile-all-days-btn.active {
     background: var(--primary) !important;
-    color: #fff !important;
+    color: #ffffff !important;
     border-color: var(--primary) !important;
+    box-shadow: 0 2px 8px rgba(0, 82, 255, 0.3);
   }
 
   .mobile-submit-tt-btn {
     width: 100%;
-    height: 48px;
+    height: 50px;
     border-radius: var(--radius-pill);
-    background: linear-gradient(135deg, #0052ff 0%, #003ecc 100%);
-    color: #fff;
+    background: var(--primary);
+    color: #ffffff;
     font-family: var(--font-title);
-    font-size: 0.95rem;
+    font-size: 0.98rem;
     font-weight: 800;
     border: none;
     cursor: pointer;
-    box-shadow: 0 4px 16px rgba(0, 82, 255, 0.3);
+    box-shadow: 0 4px 16px rgba(0, 82, 255, 0.35);
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 0.5rem;
     transition: all var(--transition-fast);
-    margin-top: 0.35rem;
+    margin-top: 0.4rem;
   }
 
   .mobile-submit-tt-btn:active {
     transform: scale(0.98);
-    box-shadow: 0 2px 8px rgba(0, 82, 255, 0.2);
   }
 
   /* Step 4: Schedule Container on Mobile */
@@ -3673,10 +3630,11 @@ body {
     display: flex;
     flex-direction: column;
     gap: 0.4rem;
-    padding: 0.9rem 1rem;
+    padding: 0.95rem 1.15rem;
     background: var(--surface-card);
-    border: 1px solid var(--hairline);
+    border: 1.5px solid var(--hairline);
     border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-subtle);
   }
 
   .mobile-schedule-banner-top {
@@ -3688,28 +3646,27 @@ body {
 
   .mobile-schedule-banner-title {
     font-family: var(--font-title);
-    font-size: 1rem;
+    font-size: 1.05rem;
     font-weight: 800;
     color: var(--ink);
   }
 
   .mobile-schedule-banner-active-day {
-    font-size: 0.75rem;
-    font-weight: 700;
-    padding: 0.25rem 0.55rem;
+    font-size: 0.78rem;
+    font-weight: 800;
+    padding: 0.3rem 0.7rem;
     border-radius: var(--radius-pill);
-    background: #eff6ff;
-    color: var(--primary);
-  }
-
-  [data-theme="dark"] .mobile-schedule-banner-active-day {
-    background: rgba(0, 82, 255, 0.2);
-    color: #93c5fd;
+    background: var(--primary);
+    color: #ffffff;
   }
 
   .mobile-schedule-banner-advisor {
-    font-size: 0.78rem;
+    font-size: 0.8rem;
     color: var(--body);
+  }
+
+  .mobile-schedule-banner-advisor strong {
+    color: var(--ink);
   }
 
   /* Mobile Faculty State Rules */
