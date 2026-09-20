@@ -18,23 +18,37 @@ export const AuthProvider = ({ children }) => {
         setIsAuthenticated(true);
       }
     } catch (e) {
-      console.error(e);
+      console.warn('AsyncStorage check error (using fallback):', e);
     } finally {
       setLoading(false);
     }
   };
 
   const login = async (username, password) => {
-    if (username.trim() === 'maakabhosdaaag' && password.trim() === 'maakabhosdaaag') {
-      await AsyncStorage.setItem('gla_auth_session', 'true');
-      setIsAuthenticated(true);
-      return { success: true };
+    try {
+      const u = (username || '').trim();
+      const p = (password || '').trim();
+      if (u === 'maakabhosdaaag' && p === 'maakabhosdaaag') {
+        try {
+          await AsyncStorage.setItem('gla_auth_session', 'true');
+        } catch (e) {
+          console.warn('AsyncStorage write warning:', e);
+        }
+        setIsAuthenticated(true);
+        return { success: true };
+      }
+      return { success: false, error: 'Invalid username or password' };
+    } catch (err) {
+      return { success: false, error: err.message || 'Login failed' };
     }
-    return { success: false, error: 'Invalid portal credentials' };
   };
 
   const logout = async () => {
-    await AsyncStorage.removeItem('gla_auth_session');
+    try {
+      await AsyncStorage.removeItem('gla_auth_session');
+    } catch (e) {
+      console.warn('AsyncStorage remove warning:', e);
+    }
     setIsAuthenticated(false);
   };
 

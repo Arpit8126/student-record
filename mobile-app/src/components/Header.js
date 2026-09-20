@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { View, Text, StyleSheet, TouchableOpacity } from 'react-native';
-import { Ionicons, FontAwesome5, MaterialCommunityIcons } from '@expo/vector-icons';
+import { FontAwesome5, Ionicons, MaterialCommunityIcons } from '@expo/vector-icons';
 import { useTheme } from '../context/ThemeContext';
 import { useAuth } from '../context/AuthContext';
 
@@ -25,11 +25,11 @@ export default function Header() {
     <View style={[styles.headerContainer, { backgroundColor: colors.headerBg, borderBottomColor: colors.border }]}>
       <View style={styles.topRow}>
         <View style={styles.brandBox}>
-          <View style={[styles.logoIcon, { backgroundColor: colors.primary }]}>
-            <FontAwesome5 name="graduation-cap" size={16} color="#ffffff" />
+          <View style={styles.brandLogoBadge}>
+            <FontAwesome5 name="graduation-cap" size={17} color="#ffffff" />
           </View>
           <View>
-            <Text style={[styles.brandTitle, { color: colors.primary }]}>GLA UNIVERSITY</Text>
+            <Text style={[styles.brandTitle, { color: colors.text }]}>GLA UNIVERSITY</Text>
             <Text style={[styles.brandSub, { color: colors.textMuted }]}>Academic Intelligence Hub &bull; 2026-27</Text>
           </View>
         </View>
@@ -40,24 +40,24 @@ export default function Header() {
             style={[styles.iconBtn, { backgroundColor: colors.surfaceSoft, borderColor: colors.border }]}
             activeOpacity={0.7}
           >
-            <Ionicons name={themeMode === 'dark' ? 'sunny-outline' : 'moon-outline'} size={18} color={colors.text} />
+            <Ionicons name={themeMode === 'dark' ? 'sunny-outline' : 'moon-outline'} size={17} color={colors.text} />
           </TouchableOpacity>
 
           <TouchableOpacity 
             onPress={logout} 
-            style={[styles.logoutBtn, { backgroundColor: colors.roseBg, borderColor: colors.rose }]}
+            style={styles.logoutBtn}
             activeOpacity={0.7}
           >
-            <MaterialCommunityIcons name="logout" size={16} color={colors.rose} />
-            <Text style={[styles.logoutText, { color: colors.rose }]}>Logout</Text>
+            <MaterialCommunityIcons name="logout" size={14} color="#f43f5e" />
+            <Text style={styles.logoutText}>Logout</Text>
           </TouchableOpacity>
         </View>
       </View>
 
-      <View style={[styles.livePillRow, { backgroundColor: colors.surfaceSoft, borderColor: colors.hairline }]}>
+      <View style={[styles.livePillRow, { backgroundColor: colors.surfaceSoft, borderColor: colors.border }]}>
         <View style={styles.liveIndicator}>
-          <View style={[styles.liveDot, { backgroundColor: colors.emerald }]} />
-          <Text style={[styles.liveTag, { color: colors.emerald }]}>LIVE</Text>
+          <View style={[styles.liveDot, { backgroundColor: '#10b981' }]} />
+          <Text style={styles.liveTag}>LIVE</Text>
         </View>
         <Text style={[styles.timeText, { color: colors.text }]}>{timeStr}</Text>
         <Text style={[styles.dotSep, { color: colors.textMuted }]}>|</Text>
@@ -69,28 +69,34 @@ export default function Header() {
 
 const styles = StyleSheet.create({
   headerContainer: {
-    paddingHorizontal: 16,
+    paddingHorizontal: 14,
     paddingTop: 8,
-    paddingBottom: 12,
+    paddingBottom: 10,
     borderBottomWidth: 1,
   },
   topRow: {
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
-    marginBottom: 10,
+    marginBottom: 8,
   },
   brandBox: {
     flexDirection: 'row',
     alignItems: 'center',
     gap: 10,
   },
-  logoIcon: {
+  brandLogoBadge: {
     width: 36,
     height: 36,
     borderRadius: 10,
+    backgroundColor: '#1d4ed8',
     justifyContent: 'center',
     alignItems: 'center',
+    shadowColor: '#1d4ed8',
+    shadowOffset: { width: 0, height: 2 },
+    shadowOpacity: 0.3,
+    shadowRadius: 4,
+    elevation: 3,
   },
   brandTitle: {
     fontSize: 16,
@@ -100,6 +106,7 @@ const styles = StyleSheet.create({
   brandSub: {
     fontSize: 10,
     fontWeight: '600',
+    marginTop: 1,
   },
   actionBtns: {
     flexDirection: 'row',
@@ -122,10 +129,13 @@ const styles = StyleSheet.create({
     height: 34,
     borderRadius: 8,
     borderWidth: 1,
+    borderColor: 'rgba(244, 63, 94, 0.4)',
+    backgroundColor: 'rgba(244, 63, 94, 0.1)',
   },
   logoutText: {
     fontSize: 12,
     fontWeight: '700',
+    color: '#f43f5e',
   },
   livePillRow: {
     flexDirection: 'row',
@@ -150,6 +160,7 @@ const styles = StyleSheet.create({
   liveTag: {
     fontSize: 10,
     fontWeight: '800',
+    color: '#10b981',
   },
   timeText: {
     fontSize: 11,
