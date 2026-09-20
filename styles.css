@@ -91,8 +91,16 @@ body {
 /* Mobile-only components hidden by default on desktop */
 .mobile-drilldown-header,
 .mobile-bottom-nav,
-.mobile-only-action {
+.mobile-only-action,
+.mobile-filter-btn,
+.mobile-filter-header,
+#applyBcaFiltersBtn {
   display: none !important;
+}
+
+.filters-modal-overlay,
+.filters-modal-dialog {
+  display: contents;
 }
 
 .container {
@@ -2682,11 +2690,102 @@ body {
     font-size: 0.7rem;
   }
 
-  /* Filter Cards & Controls */
+  /* Filter Cards & Controls on Mobile */
   .glass-card,
   .filter-card {
     padding: 0.85rem;
     border-radius: var(--radius-lg);
+  }
+
+  /* Mobile Search Bar with Filter Trigger Button */
+  #tab-bca3 .search-bar-row {
+    display: flex !important;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0 !important;
+  }
+
+  #tab-bca3 .search-input-wrapper {
+    flex: 1;
+  }
+
+  .mobile-filter-btn {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: var(--radius-md);
+    background: var(--surface-soft);
+    border: 1px solid var(--hairline);
+    color: var(--primary);
+    font-size: 1.15rem;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: all var(--transition-fast);
+  }
+
+  .mobile-filter-btn:active {
+    background: var(--primary);
+    color: #fff;
+  }
+
+  /* Full Screen / Bottom Sheet Filters Popup Modal on Mobile */
+  .filters-modal-overlay {
+    display: none;
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+    background: rgba(10, 11, 13, 0.75) !important;
+    backdrop-filter: blur(10px) !important;
+    -webkit-backdrop-filter: blur(10px) !important;
+    z-index: 2500 !important;
+    align-items: flex-end !important;
+    justify-content: center !important;
+    padding: 0 !important;
+  }
+
+  .filters-modal-overlay.open {
+    display: flex !important;
+  }
+
+  .filters-modal-dialog {
+    display: block !important;
+    width: 100% !important;
+    max-height: 90vh !important;
+    background: var(--surface-card) !important;
+    border-top: 1px solid var(--hairline) !important;
+    border-top-left-radius: var(--radius-xl) !important;
+    border-top-right-radius: var(--radius-xl) !important;
+    padding: 1.25rem 1.25rem calc(env(safe-area-inset-bottom, 0) + 1.25rem) 1.25rem !important;
+    overflow-y: auto !important;
+    box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.35) !important;
+    animation: slideUpModal 0.25s cubic-bezier(0.16, 1, 0.3, 1) !important;
+  }
+
+  @keyframes slideUpModal {
+    from { transform: translateY(100%); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+  }
+
+  .mobile-filter-header {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    padding-bottom: 0.85rem !important;
+    margin-bottom: 1rem !important;
+    border-bottom: 1px solid var(--hairline) !important;
+  }
+
+  .mobile-filter-title {
+    display: flex !important;
+    align-items: center !important;
+    gap: 0.5rem !important;
+    font-size: 1.05rem !important;
+    font-weight: 800 !important;
+    color: var(--ink) !important;
   }
 
   .filters-row {
@@ -2701,11 +2800,25 @@ body {
   }
 
   .filter-actions {
-    width: 100%;
+    display: flex !important;
+    gap: 0.65rem !important;
+    width: 100% !important;
+    margin-top: 1rem !important;
   }
 
   .filter-actions .btn {
-    flex: 1;
+    flex: 1 !important;
+    height: 44px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-weight: 700 !important;
+    font-size: 0.88rem !important;
+    border-radius: var(--radius-md) !important;
+  }
+
+  #applyBcaFiltersBtn {
+    display: inline-flex !important;
   }
 
   .search-input-wrapper input {

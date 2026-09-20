@@ -100,6 +100,10 @@
     // BCA Elements
     bcaSearchInput: document.getElementById('bcaSearchInput'),
     clearBcaSearch: document.getElementById('clearBcaSearch'),
+    openBcaFilterBtn: document.getElementById('openBcaFilterBtn'),
+    closeBcaFilterBtn: document.getElementById('closeBcaFilterBtn'),
+    applyBcaFiltersBtn: document.getElementById('applyBcaFiltersBtn'),
+    bcaFilterModalOverlay: document.getElementById('bcaFilterModalOverlay'),
     bcaCourseFilter: document.getElementById('bcaCourseFilter'),
     bcaSectionFilter: document.getElementById('bcaSectionFilter'),
     bcaCpiFilter: document.getElementById('bcaCpiFilter'),
@@ -468,20 +472,65 @@
       });
     }
 
+    // Mobile Filter Modal handlers for BCA 3rd Year
+    if (DOM.openBcaFilterBtn && DOM.bcaFilterModalOverlay) {
+      DOM.openBcaFilterBtn.addEventListener('click', () => {
+        DOM.bcaFilterModalOverlay.classList.add('open');
+        document.body.style.overflow = 'hidden';
+      });
+    }
+
+    if (DOM.closeBcaFilterBtn && DOM.bcaFilterModalOverlay) {
+      DOM.closeBcaFilterBtn.addEventListener('click', () => {
+        DOM.bcaFilterModalOverlay.classList.remove('open');
+        document.body.style.overflow = '';
+      });
+    }
+
+    if (DOM.bcaFilterModalOverlay) {
+      DOM.bcaFilterModalOverlay.addEventListener('click', (e) => {
+        if (e.target === DOM.bcaFilterModalOverlay) {
+          DOM.bcaFilterModalOverlay.classList.remove('open');
+          document.body.style.overflow = '';
+        }
+      });
+    }
+
+    if (DOM.applyBcaFiltersBtn) {
+      DOM.applyBcaFiltersBtn.addEventListener('click', () => {
+        state.bca.course = DOM.bcaCourseFilter ? DOM.bcaCourseFilter.value : 'ALL';
+        state.bca.section = DOM.bcaSectionFilter ? DOM.bcaSectionFilter.value : 'ALL';
+        state.bca.cpiTier = DOM.bcaCpiFilter ? DOM.bcaCpiFilter.value : 'ALL';
+        state.bca.sortBy = DOM.bcaSortFilter ? DOM.bcaSortFilter.value : 'sec-asc';
+        state.bca.currentPage = 1;
+
+        if (DOM.bcaFilterModalOverlay) {
+          DOM.bcaFilterModalOverlay.classList.remove('open');
+          document.body.style.overflow = '';
+        }
+
+        filterAndRenderBCA();
+        showToast('Filters applied', 'success');
+      });
+    }
+
     if (DOM.resetBcaFiltersBtn) {
       DOM.resetBcaFiltersBtn.addEventListener('click', () => {
-        DOM.bcaSearchInput.value = '';
-        DOM.bcaCourseFilter.value = 'ALL';
-        DOM.bcaSectionFilter.value = 'ALL';
-        DOM.bcaCpiFilter.value = 'ALL';
-        DOM.bcaSortFilter.value = 'sec-asc';
+        if (DOM.bcaCourseFilter) DOM.bcaCourseFilter.value = 'ALL';
+        if (DOM.bcaSectionFilter) DOM.bcaSectionFilter.value = 'ALL';
+        if (DOM.bcaCpiFilter) DOM.bcaCpiFilter.value = 'ALL';
+        if (DOM.bcaSortFilter) DOM.bcaSortFilter.value = 'sec-asc';
 
-        state.bca.searchTerm = '';
         state.bca.course = 'ALL';
         state.bca.section = 'ALL';
         state.bca.cpiTier = 'ALL';
         state.bca.sortBy = 'sec-asc';
         state.bca.currentPage = 1;
+
+        if (DOM.bcaFilterModalOverlay) {
+          DOM.bcaFilterModalOverlay.classList.remove('open');
+          document.body.style.overflow = '';
+        }
 
         filterAndRenderBCA();
         showToast('Filters reset', 'info');
@@ -913,14 +962,17 @@
     const sort = state.bca.sortBy;
 
     let list = state.bcaStudents.filter(s => {
+      // Global Search for BCA 3rd Year: Searching evaluates across ALL students directly
       if (term) {
-        const matchesName = s.name.toLowerCase().includes(term);
-        const matchesRoll = s.rollNo.includes(term);
-        const matchesEmail = s.email.toLowerCase().includes(term);
-        const matchesMob = s.mobile.includes(term);
-        if (!matchesName && !matchesRoll && !matchesEmail && !matchesMob) return false;
+        const matchesName = (s.name || '').toLowerCase().includes(term);
+        const matchesRoll = (s.rollNo || '').includes(term);
+        const matchesEmail = (s.email || '').toLowerCase().includes(term);
+        const matchesMob = (s.mobile || '').includes(term);
+        const matchesGuide = (s.guideName || '').toLowerCase().includes(term);
+        return matchesName || matchesRoll || matchesEmail || matchesMob || matchesGuide;
       }
 
+      // Dropdown filters apply when not actively searching
       if (course !== 'ALL') {
         if (course === 'BCA' && s.course.includes('DS')) return false;
         if (course === 'BCA - DS' && !s.course.includes('DS')) return false;

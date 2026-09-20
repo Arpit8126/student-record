@@ -340,61 +340,79 @@
               <input type="text" id="bcaSearchInput" placeholder="Search student by Name, Roll No (e.g. 2442010018), Email, or Mobile..." autocomplete="off" />
               <button class="clear-search-btn" id="clearBcaSearch" title="Clear search"><i class="fa-solid fa-xmark"></i></button>
             </div>
+            <button type="button" class="mobile-filter-btn" id="openBcaFilterBtn" title="Filter 3rd Year Students">
+              <i class="fa-solid fa-sliders"></i>
+            </button>
           </div>
 
-          <div class="filters-row">
-            <div class="filter-group">
-              <label><i class="fa-solid fa-layer-group"></i> Course</label>
-              <select id="bcaCourseFilter">
-                <option value="ALL">All Courses (BCA + BCA-DS)</option>
-                <option value="BCA">BCA Core</option>
-                <option value="BCA - DS">BCA Data Science</option>
-              </select>
-            </div>
+          <div class="filters-modal-overlay" id="bcaFilterModalOverlay">
+            <div class="filters-modal-dialog" id="bcaFilterModalDialog">
+              <div class="mobile-filter-header">
+                <div class="mobile-filter-title">
+                  <i class="fa-solid fa-sliders" style="color: var(--primary);"></i>
+                  <span>Filter 3rd Year Students</span>
+                </div>
+                <button type="button" class="modal-close-btn" id="closeBcaFilterBtn" title="Close"><i class="fa-solid fa-xmark"></i></button>
+              </div>
 
-            <div class="filter-group">
-              <label><i class="fa-solid fa-shapes"></i> Section</label>
-              <select id="bcaSectionFilter">
-                <option value="ALL">All Sections</option>
-                <option value="A">Section A</option>
-                <option value="B">Section B</option>
-                <option value="C">Section C</option>
-                <option value="D">Section D</option>
-                <option value="E">Section E</option>
-                <option value="F">Section F</option>
-                <option value="G">Section G</option>
-                <option value="H">Section H</option>
-              </select>
-            </div>
+              <div class="filters-row">
+                <div class="filter-group">
+                  <label><i class="fa-solid fa-layer-group"></i> Course</label>
+                  <select id="bcaCourseFilter">
+                    <option value="ALL">All Courses (BCA + BCA-DS)</option>
+                    <option value="BCA">BCA Core</option>
+                    <option value="BCA - DS">BCA Data Science</option>
+                  </select>
+                </div>
 
-            <div class="filter-group">
-              <label><i class="fa-solid fa-arrow-up-right-dots"></i> CPI Performance</label>
-              <select id="bcaCpiFilter">
-                <option value="ALL">All CPI Ranges</option>
-                <option value="9+">⭐ 9.0+ CPI (Outstanding)</option>
-                <option value="8-9">🟢 8.0 - 8.99 CPI (First Class Dist.)</option>
-                <option value="7-8">🔵 7.0 - 7.99 CPI (First Class)</option>
-                <option value="6-7">🟡 6.0 - 6.99 CPI (Second Class)</option>
-                <option value="below6">🔴 Below 6.0 CPI</option>
-              </select>
-            </div>
+                <div class="filter-group">
+                  <label><i class="fa-solid fa-shapes"></i> Section</label>
+                  <select id="bcaSectionFilter">
+                    <option value="ALL">All Sections</option>
+                    <option value="A">Section A</option>
+                    <option value="B">Section B</option>
+                    <option value="C">Section C</option>
+                    <option value="D">Section D</option>
+                    <option value="E">Section E</option>
+                    <option value="F">Section F</option>
+                    <option value="G">Section G</option>
+                    <option value="H">Section H</option>
+                  </select>
+                </div>
 
-            <div class="filter-group">
-              <label><i class="fa-solid fa-arrow-down-a-z"></i> Sort By</label>
-              <select id="bcaSortFilter">
-                <option value="sec-asc" selected>Course & Section (Sec A to H & DS)</option>
-                <option value="name-asc">Name (A &rarr; Z)</option>
-                <option value="name-desc">Name (Z &rarr; A)</option>
-                <option value="cpi-desc">CPI (Highest first)</option>
-                <option value="cpi-asc">CPI (Lowest first)</option>
-                <option value="roll-asc">Roll No (Ascending)</option>
-              </select>
-            </div>
+                <div class="filter-group">
+                  <label><i class="fa-solid fa-arrow-up-right-dots"></i> CPI Performance</label>
+                  <select id="bcaCpiFilter">
+                    <option value="ALL">All CPI Ranges</option>
+                    <option value="9+">⭐ 9.0+ CPI (Outstanding)</option>
+                    <option value="8-9">🟢 8.0 - 8.99 CPI (First Class Dist.)</option>
+                    <option value="7-8">🔵 7.0 - 7.99 CPI (First Class)</option>
+                    <option value="6-7">🟡 6.0 - 6.99 CPI (Second Class)</option>
+                    <option value="below6">🔴 Below 6.0 CPI</option>
+                  </select>
+                </div>
 
-            <div class="filter-actions">
-              <button id="resetBcaFiltersBtn" class="btn btn-secondary" title="Reset all filters">
-                <i class="fa-solid fa-rotate-left"></i> Reset
-              </button>
+                <div class="filter-group">
+                  <label><i class="fa-solid fa-arrow-down-a-z"></i> Sort By</label>
+                  <select id="bcaSortFilter">
+                    <option value="sec-asc" selected>Course & Section (Sec A to H & DS)</option>
+                    <option value="name-asc">Name (A &rarr; Z)</option>
+                    <option value="name-desc">Name (Z &rarr; A)</option>
+                    <option value="cpi-desc">CPI (Highest first)</option>
+                    <option value="cpi-asc">CPI (Lowest first)</option>
+                    <option value="roll-asc">Roll No (Ascending)</option>
+                  </select>
+                </div>
+
+                <div class="filter-actions">
+                  <button id="applyBcaFiltersBtn" class="btn btn-primary" title="Apply Filters">
+                    <i class="fa-solid fa-check"></i> Apply Filters
+                  </button>
+                  <button id="resetBcaFiltersBtn" class="btn btn-secondary" title="Reset all filters">
+                    <i class="fa-solid fa-rotate-left"></i> Reset
+                  </button>
+                </div>
+              </div>
             </div>
           </div>
         </div>
