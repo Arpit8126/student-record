@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>GLA University — Academic & Student Intelligence Portal</title>
+  <meta name="description" content="Official static smart portal for GLA University - Class Timetables, BCA 3rd Year Records, Universal Student Search, Faculty Free Slots, and Room Occupancy." />
+  
+  <!-- Fonts: Outfit + Plus Jakarta Sans + Inter + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ==============================================
+       LOGIN VIEW (COINBASE-INSPIRED 2-COLUMN LAYOUT)
+       ============================================== -->
+  <div id="loginView" class="auth-wrapper">
+    <!-- Left Column: Editorial Visual Showcase -->
+    <div class="auth-visual-col">
+      <video class="auth-bg-video" autoplay muted loop playsinline preload="auto" disablepictureinpicture
+             poster="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260912_105822_bf7c2d53-9957-4521-bbbf-7c1ab7a70130.png"
+             src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260912_105953_21ad8049-9088-4a00-bad3-aee6b5575a2b.mp4"></video>
+      <div class="auth-tint"></div>
+
+      <div class="auth-visual-content">
+        <div class="auth-brand">
+          <div class="auth-logo-badge">
+            <i class="fa-solid fa-graduation-cap"></i>
+          </div>
+          <div class="auth-brand-text">
+            <h2>GLA UNIVERSITY</h2>
+            <p>Department of Computer Engineering & Applications</p>
+          </div>
+        </div>
+
+        <div class="auth-hero-lead">
+          <div class="auth-hero-tag"><i class="fa-solid fa-shield-halved"></i> Academic Intelligence Portal</div>
+          <h1>Smarter Campus Operations Starts Here.</h1>
+          <p>Access complete university timetables, student records, faculty free-slot schedules, and campus infrastructure occupancy.</p>
+        </div>
+
+        <div class="auth-stats-strip">
+          <div class="auth-stat-item">
+            <span class="auth-stat-val">601+</span>
+            <span class="auth-stat-lbl">BCA 3rd Yr Records</span>
+          </div>
+          <div class="auth-stat-slash"></div>
+          <div class="auth-stat-item">
+            <span class="auth-stat-val">3.6K+</span>
+            <span class="auth-stat-lbl">University Students</span>
+          </div>
+          <div class="auth-stat-slash"></div>
+          <div class="auth-stat-item">
+            <span class="auth-stat-val">26</span>
+            <span class="auth-stat-lbl">Class Sections</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Column: Clean White Login Card -->
+    <div class="auth-form-col">
+      <div class="auth-form-card">
+        <div class="auth-form-header">
+          <div class="auth-mobile-logo">
+            <i class="fa-solid fa-graduation-cap"></i>
+          </div>
+          <h2>Portal Authentication</h2>
+          <p>Enter your authorized credentials to access academic records.</p>
+        </div>
+
+        <form id="loginForm" class="auth-form" onsubmit="return false;">
+          <div id="loginAlert" class="auth-alert hidden"></div>
+
+          <div class="form-field">
+            <label for="usernameInput"><i class="fa-solid fa-user"></i> Username</label>
+            <div class="input-with-icon">
+              <input type="text" id="usernameInput" placeholder="Enter Username" required autocomplete="username" />
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="passwordInput"><i class="fa-solid fa-lock"></i> Password</label>
+            <div class="input-with-icon">
+              <input type="password" id="passwordInput" placeholder="Enter Password" required autocomplete="current-password" />
+              <button type="button" id="togglePasswordBtn" class="field-action-btn" title="Toggle password visibility">
+                <i class="fa-solid fa-eye"></i>
+              </button>
+            </div>
+          </div>
+
+          <button type="submit" id="submitLoginBtn" class="auth-submit-btn">
+            <span>Sign In to Portal</span>
+            <i class="fa-solid fa-arrow-right" style="margin-left: 0.5rem;"></i>
+          </button>
+        </form>
+
+        <div class="auth-form-footer">
+          <p><i class="fa-solid fa-lock"></i> Secured Academic Session 2026-27</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ==============================================
+       MAIN APPLICATION (SHOWN WHEN LOGGED IN)
+       ============================================== -->
+  <div id="appView" class="app-wrapper hidden">
+    
+    <!-- Header Bar -->
+    <header class="app-header">
+      <div class="header-inner container">
+        <div class="brand-section">
+          <div class="brand-logo-badge">
+            <i class="fa-solid fa-graduation-cap"></i>
+          </div>
+          <div class="brand-text">
+            <div class="brand-title">GLA UNIVERSITY</div>
+            <div class="brand-subtitle">Academic Intelligence Hub &bull; 2026-27</div>
+          </div>
+        </div>
+
+        <div class="header-center-info">
+          <div class="live-clock-pill">
+            <span class="live-indicator"><span class="pulse-dot"></span> LIVE</span>
+            <span id="liveClock">00:00:00 AM</span>
+            <span class="date-divider">|</span>
+            <span id="liveDate">Mon, Sep 20, 2026</span>
+          </div>
+        </div>
+
+        <div class="header-actions">
+          <button id="logoutBtn" class="action-btn btn-logout" title="Sign Out">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            <span class="btn-label">Logout</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Navigation Bar (Locks sticky at top:0 on scroll) -->
+    <nav class="main-navbar" id="mainNavbar">
+      <div class="nav-container container">
+        <button class="nav-tab active" data-tab="tab-overview">
+          <i class="fa-solid fa-house"></i>
+          <span>Overview</span>
+        </button>
+
+        <button class="nav-tab" data-tab="tab-bca3">
+          <i class="fa-solid fa-user-graduate"></i>
+          <span>BCA 3rd Year Hub</span>
+          <span class="badge" id="bcaCountBadge">601</span>
+        </button>
+        
+        <button class="nav-tab" data-tab="tab-timetable">
+          <i class="fa-solid fa-calendar-days"></i>
+          <span>Class Timetable</span>
+          <span class="badge" id="ttBadge">26 Sec</span>
+        </button>
+        
+        <button class="nav-tab" data-tab="tab-faculty">
+          <i class="fa-solid fa-chalkboard-user"></i>
+          <span>Faculty & Free Slots</span>
+          <span class="badge" id="facultyCountBadge">24</span>
+        </button>
+        
+        <button class="nav-tab" data-tab="tab-universal">
+          <i class="fa-solid fa-globe"></i>
+          <span>Universal Student Search</span>
+          <span class="badge" id="univCountBadge">3.6k+</span>
+        </button>
+        
+        <button class="nav-tab" data-tab="tab-rooms">
+          <i class="fa-solid fa-door-open"></i>
+          <span>Room Occupancy</span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Main Content Container -->
+    <main class="app-main container">
+
+      <!-- ==============================================
+           TAB 0: HERO OVERVIEW & PORTAL LAUNCHPAD
+           ============================================== -->
+      <section id="tab-overview" class="tab-pane active">
+        <div class="portal-hero-plate">
+          <video class="hero-plate-bg" autoplay muted loop playsinline preload="auto" disablepictureinpicture
+                 poster="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260912_105822_bf7c2d53-9957-4521-bbbf-7c1ab7a70130.png"
+                 src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260912_105953_21ad8049-9088-4a00-bad3-aee6b5575a2b.mp4"></video>
+          <div class="hero-plate-tint"></div>
+
+          <div class="hero-plate-content">
+            <div class="hero-eyebrow"><i class="fa-solid fa-sparkles"></i> GLA University &bull; Academic Intelligence Platform</div>
+            <h1 class="hero-main-title">
+              Smarter Campus Operations.<br/>
+              <span>Everything in One Hub.</span>
+            </h1>
+
+            <div class="hero-tag-row">
+              <div class="hero-play-knob"><i class="fa-solid fa-graduation-cap"></i></div>
+              <span class="hero-tag-text">Unified Timetable Engine, Student Directory & Faculty Mentoring</span>
+            </div>
+
+            <div class="hero-stats-row">
+              <div class="hero-stat-block">
+                <span class="hero-stat-num">601+</span>
+                <span class="hero-stat-lbl">BCA 3rd Year<br/>Enrolled Students</span>
+              </div>
+              <div class="hero-stat-slash"></div>
+              <div class="hero-stat-block">
+                <span class="hero-stat-num">3.6K+</span>
+                <span class="hero-stat-lbl">Universal Campus<br/>Student Registry</span>
+              </div>
+              <div class="hero-stat-slash"></div>
+              <div class="hero-stat-block">
+                <span class="hero-stat-num">26</span>
+                <span class="hero-stat-lbl">Active Section<br/>Weekly Timetables</span>
+              </div>
+              <div class="hero-stat-slash"></div>
+              <div class="hero-stat-block">
+                <span class="hero-stat-num">24+</span>
+                <span class="hero-stat-lbl">Faculty Members<br/>Free-Slots Live</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Glass Floating Widget with clearly visible buttons -->
+          <div class="hero-glass-widget">
+            <div class="widget-top">
+              <div>
+                <div class="widget-title">Academic AI Engine</div>
+                <div class="widget-sub">Dynamic Slot Calculation & Scheduling</div>
+              </div>
+              <div class="widget-badge-icon"><i class="fa-solid fa-cube"></i></div>
+            </div>
+
+            <div class="widget-progress-row">
+              <div class="widget-scale-labels">
+                <span>1st Yr</span>
+                <span>2nd Yr</span>
+                <span>3rd Yr</span>
+                <span>Univ-Wide</span>
+              </div>
+              <div class="widget-progress-track">
+                <div class="widget-progress-fill" style="width: 100%;"></div>
+              </div>
+            </div>
+
+            <div class="widget-btn-group">
+              <button class="btn btn-sm btn-primary" onclick="window.switchTab('tab-bca3')">
+                <i class="fa-solid fa-user-graduate"></i> BCA 3rd Year
+              </button>
+              <button class="btn btn-sm btn-hero-white" onclick="window.switchTab('tab-timetable')">
+                <i class="fa-solid fa-calendar-days"></i> Timetables
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Access Module Cards -->
+        <div class="quick-modules-grid">
+          <div class="module-card" onclick="window.switchTab('tab-bca3')">
+            <div class="module-icon"><i class="fa-solid fa-user-graduate"></i></div>
+            <div class="module-info">
+              <h3>BCA 3rd Year Hub</h3>
+              <p>Search 601 students by name, roll no, section, or CPI with WhatsApp and direct call actions.</p>
+            </div>
+            <div class="module-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+          </div>
+
+          <div class="module-card" onclick="window.switchTab('tab-timetable')">
+            <div class="module-icon"><i class="fa-solid fa-calendar-days"></i></div>
+            <div class="module-info">
+              <h3>Class Timetables</h3>
+              <p>View all sections across 1st, 2nd, and 3rd year with decoded subject names and day calendar.</p>
+            </div>
+            <div class="module-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+          </div>
+
+          <div class="module-card" onclick="window.switchTab('tab-faculty')">
+            <div class="module-icon"><i class="fa-solid fa-chalkboard-user"></i></div>
+            <div class="module-info">
+              <h3>Faculty & Free Slots</h3>
+              <p>24 faculty profiles, weekly class routines, and automatically calculated free hours for doubts.</p>
+            </div>
+            <div class="module-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+          </div>
+
+          <div class="module-card" onclick="window.switchTab('tab-universal')">
+            <div class="module-icon"><i class="fa-solid fa-globe"></i></div>
+            <div class="module-info">
+              <h3>Universal Student Search</h3>
+              <p>Search across 3,680+ students from B.Tech, MCA, BBA, and BCA with branch & year filters.</p>
+            </div>
+            <div class="module-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==============================================
+           TAB 1: BCA 3RD YEAR STUDENT HUB
+           ============================================== -->
+      <section id="tab-bca3" class="tab-pane">
+        <div class="section-hero">
+          <div class="hero-content">
+            <h2>BCA & BCA (DS) 3rd Year Student Directory</h2>
+            <p>Instant student profile discovery by name, roll number, section, or academic performance CPI.</p>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-box">
+              <span class="stat-num" id="heroBcaTotal">601</span>
+              <span class="stat-label">3rd Yr Students</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num">9</span>
+              <span class="stat-label">Sections (A-H & DS)</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num text-emerald" id="heroBcaAvgCpi">--</span>
+              <span class="stat-label">Average CPI</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Filters & Search Toolbar -->
+        <div class="glass-card filter-card">
+          <div class="search-bar-row">
+            <div class="search-input-wrapper">
+              <i class="fa-solid fa-magnifying-glass search-icon"></i>
+              <input type="text" id="bcaSearchInput" placeholder="Search student by Name, Roll No (e.g. 2442010018), Email, or Mobile..." autocomplete="off" />
+              <button class="clear-search-btn" id="clearBcaSearch" title="Clear search"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+          </div>
+
+          <div class="filters-row">
+            <div class="filter-group">
+              <label><i class="fa-solid fa-layer-group"></i> Course</label>
+              <select id="bcaCourseFilter">
+                <option value="ALL">All Courses (BCA + BCA-DS)</option>
+                <option value="BCA">BCA Core</option>
+                <option value="BCA - DS">BCA Data Science</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label><i class="fa-solid fa-shapes"></i> Section</label>
+              <select id="bcaSectionFilter">
+                <option value="ALL">All Sections</option>
+                <option value="A">Section A</option>
+                <option value="B">Section B</option>
+                <option value="C">Section C</option>
+                <option value="D">Section D</option>
+                <option value="E">Section E</option>
+                <option value="F">Section F</option>
+                <option value="G">Section G</option>
+                <option value="H">Section H</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label><i class="fa-solid fa-arrow-up-right-dots"></i> CPI Performance</label>
+              <select id="bcaCpiFilter">
+                <option value="ALL">All CPI Ranges</option>
+                <option value="9+">⭐ 9.0+ CPI (Outstanding)</option>
+                <option value="8-9">🟢 8.0 - 8.99 CPI (First Class Dist.)</option>
+                <option value="7-8">🔵 7.0 - 7.99 CPI (First Class)</option>
+                <option value="6-7">🟡 6.0 - 6.99 CPI (Second Class)</option>
+                <option value="below6">🔴 Below 6.0 CPI</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label><i class="fa-solid fa-arrow-down-a-z"></i> Sort By</label>
+              <select id="bcaSortFilter">
+                <option value="sec-asc" selected>Course & Section (Sec A to H & DS)</option>
+                <option value="name-asc">Name (A &rarr; Z)</option>
+                <option value="name-desc">Name (Z &rarr; A)</option>
+                <option value="cpi-desc">CPI (Highest first)</option>
+                <option value="cpi-asc">CPI (Lowest first)</option>
+                <option value="roll-asc">Roll No (Ascending)</option>
+              </select>
+            </div>
+
+            <div class="filter-actions">
+              <button id="resetBcaFiltersBtn" class="btn btn-secondary" title="Reset all filters">
+                <i class="fa-solid fa-rotate-left"></i> Reset
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="results-header-bar">
+          <div class="results-info">
+            Showing <span class="highlight-count" id="bcaShowingCount">0</span> of <span id="bcaTotalCount">601</span> students
+          </div>
+          <div class="view-toggle-controls">
+            <button class="view-btn active" data-view="grid" id="bcaGridViewBtn" title="Grid View"><i class="fa-solid fa-table-cells-large"></i></button>
+            <button class="view-btn" data-view="table" id="bcaTableViewBtn" title="Table View"><i class="fa-solid fa-list"></i></button>
+          </div>
+        </div>
+
+        <div id="bcaResultsContainer" class="results-grid"></div>
+        <div id="bcaPagination" class="pagination-bar"></div>
+      </section>
+
+      <!-- ==============================================
+           TAB 2: CLASS TIMETABLE EXPLORER
+           ============================================== -->
+      <section id="tab-timetable" class="tab-pane">
+        <div class="section-hero">
+          <div class="hero-content">
+            <h2>Interactive Class Timetables</h2>
+            <p>Select your class section and day (or pick any date from the calendar) to view your daily schedule with classrooms, subjects, and teachers.</p>
+          </div>
+        </div>
+
+        <div class="glass-card timetable-controls-card">
+          <div class="tt-selectors-grid">
+            <div class="filter-group">
+              <label><i class="fa-solid fa-graduation-cap"></i> Academic Year</label>
+              <select id="ttYearSelect">
+                <option value="ALL" selected>All Years (Overview)</option>
+                <option value="1st Year">1st Year (Sem I)</option>
+                <option value="2nd Year">2nd Year (Sem III)</option>
+                <option value="3rd Year">3rd Year (Sem V)</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label><i class="fa-solid fa-network-wired"></i> Specialization</label>
+              <select id="ttSpecSelect">
+                <option value="ALL" selected>All Specializations</option>
+                <option value="Core BCA">BCA Core</option>
+                <option value="Data Science">Data Science (DS)</option>
+                <option value="Digital Marketing">Digital Marketing (DM)</option>
+                <option value="AI & Machine Learning">AI & ML (AIML)</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label><i class="fa-solid fa-users-rectangle"></i> Section</label>
+              <select id="ttSectionSelect">
+                <option value="ALL" selected>All Sections (Full View)</option>
+              </select>
+            </div>
+
+            <div class="filter-group calendar-group">
+              <label><i class="fa-solid fa-calendar-check"></i> Date / Calendar Picker</label>
+              <div class="date-picker-wrapper">
+                <input type="date" id="ttDatePicker" />
+                <button id="todayDateBtn" class="btn btn-sm btn-secondary" title="Set to Today">Today</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="day-pills-bar">
+            <span class="pills-label"><i class="fa-solid fa-calendar-day"></i> Select Day:</span>
+            <div class="day-pills-group" id="dayPillsGroup">
+              <button class="day-pill active" data-day="Monday">Monday</button>
+              <button class="day-pill" data-day="Tuesday">Tuesday</button>
+              <button class="day-pill" data-day="Wednesday">Wednesday</button>
+              <button class="day-pill" data-day="Thursday">Thursday</button>
+              <button class="day-pill" data-day="Friday">Friday</button>
+              <button class="day-pill" data-day="ALL">Full Week</button>
+            </div>
+          </div>
+
+          <div class="mobile-only-action" style="margin-top: 1rem;">
+            <button id="mobileViewTtBtn" class="btn btn-primary" style="width: 100%; height: 48px; border-radius: var(--radius-pill);" onclick="window.mobileTimetableOpen()">
+              <i class="fa-solid fa-calendar-check"></i> Show Schedule &rarr;
+            </button>
+          </div>
+        </div>
+
+        <div id="ttHeaderCard" class="glass-card section-meta-banner">
+          <div class="mobile-drilldown-header">
+            <button class="mobile-back-btn" onclick="window.mobileTimetableBack()"><i class="fa-solid fa-arrow-left"></i> Back</button>
+            <div style="display: flex; align-items: center; gap: 0.35rem;">
+              <span class="active-day-display" style="font-size: 0.76rem; padding: 0.25rem 0.55rem;"><i class="fa-solid fa-calendar-day"></i> <span id="ttActiveDayName">Monday</span></span>
+              <span class="mobile-drilldown-title" id="mobileTtCurrentSec">All Sections</span>
+            </div>
+          </div>
+          <div class="meta-left">
+            <div class="sec-badge" id="ttSecBadge">All Sections</div>
+            <div class="sec-details">
+              <h3 id="ttSecTitle">BCA Department Timetables (Session 2026-2027)</h3>
+              <p id="ttSecAdvisor"><i class="fa-solid fa-layer-group"></i> Showing complete schedule of BCA sections</p>
+            </div>
+          </div>
+          <div class="meta-right">
+            <div class="active-day-display" id="ttActiveDayDisplay">
+              <i class="fa-solid fa-calendar-day"></i> Schedule: <span id="ttActiveDayNameDesktop">Monday</span>
+            </div>
+            <button id="printTtBtn" class="btn btn-sm btn-outline"><i class="fa-solid fa-print"></i> Print</button>
+          </div>
+        </div>
+
+        <div id="ttScheduleContainer" class="tt-schedule-view"></div>
+      </section>
+
+      <!-- ==============================================
+           TAB 3: FACULTY DIRECTORY & FREE SLOTS FINDER
+           ============================================== -->
+      <section id="tab-faculty" class="tab-pane">
+        <div class="section-hero">
+          <div class="hero-content">
+            <h2>Faculty Directory & Free Time Slot Finder</h2>
+            <p>Find teacher contact details, weekly class routines, and see exactly when they are free for student mentoring, research doubts, and lab guidance.</p>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-box">
+              <span class="stat-num">24</span>
+              <span class="stat-label">Faculty Members</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num text-emerald">100%</span>
+              <span class="stat-label">Free Slots Computed</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="faculty-layout">
+          <div class="faculty-sidebar glass-card">
+            <div class="sidebar-search">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input type="text" id="facultySearchInput" placeholder="Filter teacher by name, designation..." />
+            </div>
+            <div class="faculty-list-scroll" id="facultyListContainer"></div>
+          </div>
+
+          <div class="faculty-detail-panel glass-card" id="facultyDetailContainer"></div>
+        </div>
+      </section>
+
+      <!-- ==============================================
+           TAB 4: UNIVERSAL STUDENT DIRECTORY (ALL COURSES)
+           ============================================== -->
+      <section id="tab-universal" class="tab-pane">
+        <div class="section-hero">
+          <div class="hero-content">
+            <h2>Universal Student Search</h2>
+            <p>Search students across all departments (B.Tech CS, ME, CE, EC, Biotech, BCA, MCA, BBA, etc.). BCA 3rd Year students will automatically display enriched performance data.</p>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-box">
+              <span class="stat-num" id="univTotalCount">3,685</span>
+              <span class="stat-label">Total Students</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num">12+</span>
+              <span class="stat-label">Degree Branches</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card filter-card">
+          <div class="search-bar-row">
+            <div class="search-input-wrapper">
+              <i class="fa-solid fa-magnifying-glass search-icon"></i>
+              <input type="text" id="univSearchInput" placeholder="Search by Student Full Name, Roll No (e.g. 2315000042), Course, or Section..." autocomplete="off" />
+              <button class="clear-search-btn" id="clearUnivSearch" title="Clear search"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+          </div>
+
+          <div class="filters-row">
+            <div class="filter-group">
+              <label><i class="fa-solid fa-book-bookmark"></i> Branch / Course</label>
+              <select id="univBranchFilter">
+                <option value="ALL">All Branches</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label><i class="fa-solid fa-calendar-check"></i> Year</label>
+              <select id="univYearFilter">
+                <option value="ALL">All Years</option>
+                <option value="I Year">I Year</option>
+                <option value="II Year">II Year</option>
+                <option value="III Year">III Year</option>
+                <option value="IV Year">IV Year</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label><i class="fa-solid fa-shapes"></i> Section</label>
+              <select id="univSecFilter">
+                <option value="ALL">All Sections</option>
+              </select>
+            </div>
+
+            <div class="filter-actions">
+              <button id="resetUnivFiltersBtn" class="btn btn-secondary" title="Reset all filters">
+                <i class="fa-solid fa-rotate-left"></i> Reset
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="results-header-bar">
+          <div class="results-info">
+            Found <span class="highlight-count" id="univShowingCount">0</span> students matching your criteria
+          </div>
+        </div>
+
+        <div id="univResultsContainer" class="results-grid"></div>
+        <div id="univPagination" class="pagination-bar"></div>
+      </section>
+
+      <!-- ==============================================
+           TAB 5: CAMPUS ROOM OCCUPANCY & LIVE CLASS FINDER
+           ============================================== -->
+      <section id="tab-rooms" class="tab-pane">
+        <div class="section-hero">
+          <div class="hero-content">
+            <h2>Live Room Status & Class Finder</h2>
+            <p>Pick any date, time (e.g. 2:19 PM), and room number to discover exactly which lecture, practical lab, or faculty class is running right now or on that schedule.</p>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-box">
+              <span class="stat-num" id="totalRoomsStat">45</span>
+              <span class="stat-label">Rooms & Labs</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num text-emerald" id="liveOccupancyStat">Live</span>
+              <span class="stat-label">Smart Time Match</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card filter-card">
+          <div class="filters-row" style="margin-bottom: 1.25rem;">
+            <div class="filter-group" style="flex: 1.4;">
+              <label><i class="fa-solid fa-door-open"></i> Select Classroom / Laboratory</label>
+              <select id="roomSelect"></select>
+            </div>
+
+            <div class="filter-group" style="flex: 1;">
+              <label><i class="fa-solid fa-calendar-day"></i> Date / Calendar Picker</label>
+              <div class="date-picker-wrapper">
+                <input type="date" id="roomDatePicker" />
+                <button id="todayRoomDateBtn" class="btn btn-sm btn-secondary" title="Set to Today">Today</button>
+              </div>
+            </div>
+
+            <div class="filter-group" style="flex: 1.2;">
+              <label><i class="fa-solid fa-clock"></i> Target Time (e.g. 02:19 PM)</label>
+              <div class="date-picker-wrapper">
+                <input type="time" id="roomTimePicker" value="14:19" step="60" />
+                <button id="nowRoomTimeBtn" class="btn btn-sm btn-primary" title="Set to Current Time">Now</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Time Preset Pills -->
+          <div class="day-pills-bar" style="border-top: 1px solid var(--hairline); padding-top: 1rem; margin-top: 0.5rem;">
+            <span class="pills-label"><i class="fa-solid fa-bolt"></i> Quick Time Select:</span>
+            <div class="day-pills-group" id="roomTimePresetsGroup" style="flex-wrap: wrap;">
+              <button class="day-pill" data-time="08:30">08:30 AM</button>
+              <button class="day-pill" data-time="09:30">09:30 AM</button>
+              <button class="day-pill" data-time="10:30">10:30 AM</button>
+              <button class="day-pill" data-time="11:30">11:30 AM</button>
+              <button class="day-pill" data-time="12:30">12:30 PM</button>
+              <button class="day-pill" data-time="13:30">01:30 PM (Lunch)</button>
+              <button class="day-pill active" data-time="14:19">02:19 PM (Current)</button>
+              <button class="day-pill" data-time="15:30">03:30 PM</button>
+              <button class="day-pill" data-time="16:30">04:30 PM</button>
+              <button class="day-pill" data-time="17:30">05:30 PM</button>
+            </div>
+          </div>
+
+          <div class="mobile-only-action" style="margin-top: 1rem;">
+            <button id="mobileViewRoomBtn" class="btn btn-primary" style="width: 100%; height: 48px; border-radius: var(--radius-pill);" onclick="window.mobileRoomsOpen()">
+              <i class="fa-solid fa-door-open"></i> Check Room Schedule &rarr;
+            </button>
+          </div>
+        </div>
+
+        <div id="roomOccupancyContainer" class="room-schedule-view"></div>
+      </section>
+
+    </main>
+
+    <!-- Mobile Fixed Bottom Navigation Bar -->
+    <nav class="mobile-bottom-nav" id="mobileBottomNav">
+      <button class="mobile-nav-btn active" data-tab="tab-overview">
+        <i class="fa-solid fa-house"></i>
+        <span>Home</span>
+      </button>
+      <button class="mobile-nav-btn" data-tab="tab-timetable">
+        <i class="fa-solid fa-calendar-days"></i>
+        <span>Timetable</span>
+      </button>
+      <button class="mobile-nav-btn" data-tab="tab-bca3">
+        <i class="fa-solid fa-user-graduate"></i>
+        <span>3rd Year</span>
+      </button>
+      <button class="mobile-nav-btn" data-tab="tab-faculty">
+        <i class="fa-solid fa-chalkboard-user"></i>
+        <span>Faculty</span>
+      </button>
+      <button class="mobile-nav-btn" data-tab="tab-rooms">
+        <i class="fa-solid fa-door-open"></i>
+        <span>Rooms</span>
+      </button>
+    </nav>
+
+    <!-- Student Quick Detail Modal -->
+    <div class="modal-overlay" id="studentModal" aria-hidden="true">
+      <div class="modal-dialog">
+        <button class="modal-close-btn" id="closeModalBtn" title="Close"><i class="fa-solid fa-xmark"></i></button>
+        <div id="modalContent"></div>
+      </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+      <div class="container footer-inner">
+        <div class="footer-left">
+          <div class="footer-logo"><i class="fa-solid fa-graduation-cap"></i> GLA UNIVERSITY, MATHURA</div>
+          <p>Department of Computer Engineering & Applications &bull; Academic Session 2026-2027</p>
+        </div>
+        <div class="footer-right">
+          <span class="footer-tag">Academic Portal &bull; Session 2026-27</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Scripts -->
+  <script src="data_store.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

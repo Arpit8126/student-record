@@ -1,0 +1,27 @@
+# Large Data Sources & Raw Files (Excluded from Git / Vercel build)
+*.xlsx
+*.pdf
+*.md
+!README.md
+scripts/
+__pycache__/
+*.pyc
+
+# Explicit data files
+BCA and BCA-DS 3rd Year Research Project Group with Guide Odd Sem 2026-27.xlsx
+Schedule for Soft Skills Online Anywhere Exam (19 Sep, 17 Oct, 21 Oct, 05 Dec).pdf
+V3 BCA-all (CORE+DS+DM+AIML) TT wef 17.08.2026.xlsx
+DESIGN-coinbase.md
+
+# Environment configuration
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE & OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
