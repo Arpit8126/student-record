@@ -295,7 +295,14 @@
   function showApp() {
     if (DOM.loginView) DOM.loginView.classList.add('hidden');
     if (DOM.appView) DOM.appView.classList.remove('hidden');
+
+    // On mobile screens (<=768px), default to BCA 3rd Year Directory instead of Home overview
+    if (window.innerWidth <= 768 && (state.activeTab === 'tab-overview' || !state.activeTab)) {
+      state.activeTab = 'tab-bca3';
+    }
+
     renderAll();
+    switchTab(state.activeTab);
   }
 
   /**

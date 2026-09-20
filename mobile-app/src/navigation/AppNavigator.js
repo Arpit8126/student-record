@@ -6,10 +6,10 @@ import { useAuth } from '../context/AuthContext';
 import { useTheme } from '../context/ThemeContext';
 
 import LoginScreen from '../screens/LoginScreen';
-import OverviewScreen from '../screens/OverviewScreen';
 import TimetableScreen from '../screens/TimetableScreen';
 import BCA3HubScreen from '../screens/BCA3HubScreen';
 import FacultyScreen from '../screens/FacultyScreen';
+import UniversalDirScreen from '../screens/UniversalDirScreen';
 import RoomRadarScreen from '../screens/RoomRadarScreen';
 
 const Tab = createBottomTabNavigator();
@@ -37,12 +37,12 @@ function MainTabNavigator() {
       }}
     >
       <Tab.Screen
-        name="OverviewTab"
-        component={OverviewScreen}
+        name="BCA3Tab"
+        component={BCA3HubScreen}
         options={{
-          tabBarLabel: 'Home',
+          tabBarLabel: '3rd Year',
           tabBarIcon: ({ color, size }) => (
-            <Ionicons name="home" size={20} color={color} />
+            <FontAwesome5 name="user-graduate" size={17} color={color} />
           ),
         }}
       />
@@ -57,22 +57,22 @@ function MainTabNavigator() {
         }}
       />
       <Tab.Screen
-        name="BCA3Tab"
-        component={BCA3HubScreen}
-        options={{
-          tabBarLabel: '3rd Year',
-          tabBarIcon: ({ color, size }) => (
-            <FontAwesome5 name="user-graduate" size={17} color={color} />
-          ),
-        }}
-      />
-      <Tab.Screen
         name="FacultyTab"
         component={FacultyScreen}
         options={{
           tabBarLabel: 'Faculty',
           tabBarIcon: ({ color, size }) => (
             <FontAwesome5 name="chalkboard-teacher" size={17} color={color} />
+          ),
+        }}
+      />
+      <Tab.Screen
+        name="StudentsTab"
+        component={UniversalDirScreen}
+        options={{
+          tabBarLabel: 'Students',
+          tabBarIcon: ({ color, size }) => (
+            <Ionicons name="globe-outline" size={20} color={color} />
           ),
         }}
       />

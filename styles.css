@@ -2578,6 +2578,11 @@ body {
     display: none !important;
   }
 
+  /* Exclude Desktop Overview Hero on Mobile */
+  #tab-overview {
+    display: none !important;
+  }
+
   /* App Main Content Spacing on Mobile with Fixed Top and Bottom Bars */
   .app-main {
     padding-top: 54px !important;
