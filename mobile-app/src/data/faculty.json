@@ -86,14 +86,6 @@
           "type": "Theory / Lab"
         },
         {
-          "time": "03:00-04:00",
-          "class": "Sec 2A1 (Academic Lecture)",
-          "subjectName": "Sec 2A1 (Academic Lecture)",
-          "room": "233",
-          "section": "2A1",
-          "type": "Class / Lab"
-        },
-        {
           "time": "09:00-10:00",
           "class": "Sec 2A (Operating Systems)",
           "subjectName": "Sec 2A (Operating Systems)",
@@ -110,14 +102,6 @@
           "section": "2E",
           "batch": "2E2",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "11:00-12:00",
-          "class": "Sec 2E2 (Academic Lecture)",
-          "subjectName": "Sec 2E2 (Academic Lecture)",
-          "room": "232",
-          "section": "2E2",
-          "type": "Class / Lab"
         }
       ],
       "Tuesday": [
@@ -160,14 +144,6 @@
           "type": "Theory / Lab"
         },
         {
-          "time": "09:00-10:00",
-          "class": "Sec 2A2 (Academic Lecture)",
-          "subjectName": "Sec 2A2 (Academic Lecture)",
-          "room": "233",
-          "section": "2A2",
-          "type": "Class / Lab"
-        },
-        {
           "time": "11:00-12:00",
           "class": "Sec 2E (Operating Systems)",
           "subjectName": "Sec 2E (Operating Systems)",
@@ -195,22 +171,6 @@
           "section": "2A",
           "batch": "",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "10:00-11:00",
-          "class": "Sec 2C1 (Academic Lecture)",
-          "subjectName": "Sec 2C1 (Academic Lecture)",
-          "room": "226",
-          "section": "2C1",
-          "type": "Class / Lab"
-        },
-        {
-          "time": "11:00-12:00",
-          "class": "Sec 2C1 (Academic Lecture)",
-          "subjectName": "Sec 2C1 (Academic Lecture)",
-          "room": "226",
-          "section": "2C1",
-          "type": "Class / Lab"
         }
       ],
       "Friday": [
@@ -249,21 +209,15 @@
           "section": "2E",
           "batch": "2E1",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "11:00-12:00",
-          "class": "Sec 2E1 (Academic Lecture)",
-          "subjectName": "Sec 2E1 (Academic Lecture)",
-          "room": "232",
-          "section": "2E1",
-          "type": "Class / Lab"
         }
       ]
     },
     "freeSlots": {
       "Monday": [
         "08:00-09:00",
+        "11:00-12:00",
         "12:00-01:00",
+        "03:00-04:00",
         "04:00-05:00"
       ],
       "Tuesday": [
@@ -275,6 +229,7 @@
         "04:00-05:00"
       ],
       "Wednesday": [
+        "09:00-10:00",
         "10:00-11:00",
         "12:00-01:00",
         "02:00-03:00",
@@ -283,19 +238,22 @@
       ],
       "Thursday": [
         "08:00-09:00",
+        "10:00-11:00",
+        "11:00-12:00",
         "12:00-01:00",
         "02:00-03:00",
         "03:00-04:00",
         "04:00-05:00"
       ],
       "Friday": [
+        "11:00-12:00",
         "12:00-01:00",
         "02:00-03:00",
         "03:00-04:00",
         "04:00-05:00"
       ]
     },
-    "totalClasses": 20
+    "totalClasses": 14
   },
   {
     "id": "GLA106248",
@@ -306,14 +264,6 @@
     "cabin": "Faculty Block A-205",
     "schedule": {
       "Monday": [
-        {
-          "time": "01:00-02:00",
-          "class": "Sec 3D2 (Academic Lecture)",
-          "subjectName": "Sec 3D2 (Academic Lecture)",
-          "room": "532",
-          "section": "3D2",
-          "type": "Class / Lab"
-        },
         {
           "time": "04:00-05:00",
           "class": "Sec 3C [3C1] (Lab on Computer network)",
@@ -340,14 +290,6 @@
           "section": "3DS",
           "batch": "3DS2",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "05:00-06:00",
-          "class": "Sec 3C2 (Academic Lecture)",
-          "subjectName": "Sec 3C2 (Academic Lecture)",
-          "room": "525",
-          "section": "3C2",
-          "type": "Class / Lab"
         },
         {
           "time": "05:00-06:00",
@@ -395,14 +337,6 @@
           "section": "2B",
           "batch": "2B2",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "03:00-04:00",
-          "class": "Sec 2B2 (Academic Lecture)",
-          "subjectName": "Sec 2B2 (Academic Lecture)",
-          "room": "225",
-          "section": "2B2",
-          "type": "Class / Lab"
         },
         {
           "time": "11:00-12:00",
@@ -454,14 +388,6 @@
           "type": "Theory / Lab"
         },
         {
-          "time": "05:00-06:00",
-          "class": "Sec 3H2 (Academic Lecture)",
-          "subjectName": "Sec 3H2 (Academic Lecture)",
-          "room": "528",
-          "section": "3H2",
-          "type": "Class / Lab"
-        },
-        {
           "time": "10:00-11:00",
           "class": "Sec 2B [2B1] (Programming in Java Lab)",
           "subjectName": "Sec 2B (Programming in Java Lab)",
@@ -500,14 +426,6 @@
           "type": "Theory / Lab"
         },
         {
-          "time": "03:00-04:00",
-          "class": "Sec 2B2 (Academic Lecture)",
-          "subjectName": "Sec 2B2 (Academic Lecture)",
-          "room": "225",
-          "section": "2B2",
-          "type": "Class / Lab"
-        },
-        {
           "time": "11:00-12:00",
           "class": "Sec 3DS (Data communication and Computer network)",
           "subjectName": "Sec 3DS (Data communication and Computer network)",
@@ -531,6 +449,7 @@
         "09:00-10:00",
         "10:00-11:00",
         "12:00-01:00",
+        "03:00-04:00",
         "04:00-05:00"
       ],
       "Wednesday": [
@@ -554,10 +473,11 @@
         "09:00-10:00",
         "10:00-11:00",
         "12:00-01:00",
+        "03:00-04:00",
         "04:00-05:00"
       ]
     },
-    "totalClasses": 23
+    "totalClasses": 18
   },
   {
     "id": "GLA108254",
@@ -607,14 +527,6 @@
           "type": "Theory / Lab"
         },
         {
-          "time": "11:00-12:00",
-          "class": "Sec 3B1 (Academic Lecture)",
-          "subjectName": "Sec 3B1 (Academic Lecture)",
-          "room": "427",
-          "section": "3B1",
-          "type": "Class / Lab"
-        },
-        {
           "time": "12:00-01:00",
           "class": "Sec 3B (Data communication and Computer network)",
           "subjectName": "Sec 3B (Data communication and Computer network)",
@@ -635,14 +547,6 @@
           "type": "Theory / Lab"
         },
         {
-          "time": "04:00-05:00",
-          "class": "Sec MCA (Academic Lecture)",
-          "subjectName": "Sec MCA (Academic Lecture)",
-          "room": "Room Assigned",
-          "section": "MCA",
-          "type": "Class / Lab"
-        },
-        {
           "time": "11:00-12:00",
           "class": "Sec 3B (Data communication and Computer network)",
           "subjectName": "Sec 3B (Data communication and Computer network)",
@@ -653,14 +557,6 @@
         }
       ],
       "Thursday": [
-        {
-          "time": "04:00-05:00",
-          "class": "Sec MCA (Academic Lecture)",
-          "subjectName": "Sec MCA (Academic Lecture)",
-          "room": "Room Assigned",
-          "section": "MCA",
-          "type": "Class / Lab"
-        },
         {
           "time": "10:00-11:00",
           "class": "Sec 3E [3E1] (Lab on Computer network)",
@@ -680,14 +576,6 @@
           "type": "Theory / Lab"
         },
         {
-          "time": "11:00-12:00",
-          "class": "Sec 3E1 (Academic Lecture)",
-          "subjectName": "Sec 3E1 (Academic Lecture)",
-          "room": "529",
-          "section": "3E1",
-          "type": "Class / Lab"
-        },
-        {
           "time": "12:00-01:00",
           "class": "Sec 3B (Data communication and Computer network)",
           "subjectName": "Sec 3B (Data communication and Computer network)",
@@ -698,14 +586,6 @@
         }
       ],
       "Friday": [
-        {
-          "time": "04:00-05:00",
-          "class": "Sec MCA (Academic Lecture)",
-          "subjectName": "Sec MCA (Academic Lecture)",
-          "room": "Room Assigned",
-          "section": "MCA",
-          "type": "Class / Lab"
-        },
         {
           "time": "10:00-11:00",
           "class": "Sec 3B (Data communication and Computer network)",
@@ -757,6 +637,7 @@
       "Tuesday": [
         "08:00-09:00",
         "09:00-10:00",
+        "11:00-12:00",
         "03:00-04:00",
         "04:00-05:00"
       ],
@@ -765,22 +646,26 @@
         "09:00-10:00",
         "10:00-11:00",
         "12:00-01:00",
-        "02:00-03:00"
+        "02:00-03:00",
+        "04:00-05:00"
       ],
       "Thursday": [
         "08:00-09:00",
         "09:00-10:00",
+        "11:00-12:00",
         "02:00-03:00",
-        "03:00-04:00"
+        "03:00-04:00",
+        "04:00-05:00"
       ],
       "Friday": [
         "08:00-09:00",
         "09:00-10:00",
         "02:00-03:00",
-        "03:00-04:00"
+        "03:00-04:00",
+        "04:00-05:00"
       ]
     },
-    "totalClasses": 19
+    "totalClasses": 14
   },
   {
     "id": "GLA115127",
@@ -799,22 +684,6 @@
           "section": "2DS",
           "batch": "",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "10:00-11:00",
-          "class": "Sec 1AIML12 (Academic Lecture)",
-          "subjectName": "Sec 1AIML12 (Academic Lecture)",
-          "room": "124",
-          "section": "1AIML12",
-          "type": "Class / Lab"
-        },
-        {
-          "time": "11:00-12:00",
-          "class": "Sec 1AIML12 (Academic Lecture)",
-          "subjectName": "Sec 1AIML12 (Academic Lecture)",
-          "room": "124",
-          "section": "1AIML12",
-          "type": "Class / Lab"
         }
       ],
       "Tuesday": [
@@ -826,22 +695,6 @@
           "section": "1AIMLA",
           "batch": "",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "10:00-11:00",
-          "class": "Sec 1AIML12 (Academic Lecture)",
-          "subjectName": "Sec 1AIML12 (Academic Lecture)",
-          "room": "124",
-          "section": "1AIML12",
-          "type": "Class / Lab"
-        },
-        {
-          "time": "11:00-12:00",
-          "class": "Sec 1AIML12 (Academic Lecture)",
-          "subjectName": "Sec 1AIML12 (Academic Lecture)",
-          "room": "124",
-          "section": "1AIML12",
-          "type": "Class / Lab"
         }
       ],
       "Wednesday": [
@@ -856,11 +709,12 @@
         },
         {
           "time": "03:00-04:00",
-          "class": "Sec 2DS2 (Academic Lecture)",
-          "subjectName": "Sec 2DS2 (Academic Lecture)",
-          "room": "228",
-          "section": "2DS2",
-          "type": "Class / Lab"
+          "class": "Sec 2DS [2A2] (Predictive Modelling and Data Science-II Lab)",
+          "subjectName": "Sec 2DS (Predictive Modelling and Data Science-II Lab)",
+          "room": "326",
+          "section": "2DS",
+          "batch": "2A2",
+          "type": "Theory / Lab"
         },
         {
           "time": "10:00-11:00",
@@ -893,11 +747,12 @@
         },
         {
           "time": "03:00-04:00",
-          "class": "Sec 2DS1 (Academic Lecture)",
-          "subjectName": "Sec 2DS1 (Academic Lecture)",
-          "room": "228",
-          "section": "2DS1",
-          "type": "Class / Lab"
+          "class": "Sec 2DS [2A1] (Predictive Modelling and Data Science-II Lab)",
+          "subjectName": "Sec 2DS (Predictive Modelling and Data Science-II Lab)",
+          "room": "326",
+          "section": "2DS",
+          "batch": "2A1",
+          "type": "Theory / Lab"
         },
         {
           "time": "10:00-11:00",
@@ -907,14 +762,6 @@
           "section": "2DS",
           "batch": "",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "11:00-12:00",
-          "class": "Sec 2DS (Academic Lecture)",
-          "subjectName": "Sec 2DS (Academic Lecture)",
-          "room": "326",
-          "section": "2DS",
-          "type": "Class / Lab"
         }
       ],
       "Friday": [
@@ -928,24 +775,6 @@
           "type": "Theory / Lab"
         },
         {
-          "time": "08:00-09:00",
-          "class": "Sec 2DS (Predictive Modelling and Data Science-II)",
-          "subjectName": "Sec 2DS (Predictive Modelling and Data Science-II)",
-          "room": "TBA",
-          "section": "2DS",
-          "batch": "",
-          "type": "Theory / Lab"
-        },
-        {
-          "time": "10:00-11:00",
-          "class": "Sec 2DS (Predictive Modelling and Data Science-II)",
-          "subjectName": "Sec 2DS (Predictive Modelling and Data Science-II)",
-          "room": "326",
-          "section": "2DS",
-          "batch": "",
-          "type": "Theory / Lab"
-        },
-        {
           "time": "10:00-11:00",
           "class": "Sec 1AIMLA (Introduction to AI and Analytics)",
           "subjectName": "Sec 1AIMLA (Introduction to AI and Analytics)",
@@ -955,12 +784,13 @@
           "type": "Theory / Lab"
         },
         {
-          "time": "11:00-12:00",
-          "class": "Sec 2DS (Academic Lecture)",
-          "subjectName": "Sec 2DS (Academic Lecture)",
+          "time": "10:00-11:00",
+          "class": "Sec 2DS (Predictive Modelling and Data Science-II)",
+          "subjectName": "Sec 2DS (Predictive Modelling and Data Science-II)",
           "room": "326",
           "section": "2DS",
-          "type": "Class / Lab"
+          "batch": "",
+          "type": "Theory / Lab"
         },
         {
           "time": "12:00-01:00",
@@ -977,6 +807,8 @@
       "Monday": [
         "08:00-09:00",
         "09:00-10:00",
+        "10:00-11:00",
+        "11:00-12:00",
         "12:00-01:00",
         "02:00-03:00",
         "03:00-04:00",
@@ -985,6 +817,8 @@
       "Tuesday": [
         "08:00-09:00",
         "09:00-10:00",
+        "10:00-11:00",
+        "11:00-12:00",
         "12:00-01:00",
         "02:00-03:00",
         "04:00-05:00"
@@ -998,16 +832,269 @@
       "Thursday": [
         "08:00-09:00",
         "09:00-10:00",
+        "11:00-12:00",
         "12:00-01:00",
         "04:00-05:00"
       ],
       "Friday": [
+        "08:00-09:00",
         "09:00-10:00",
+        "11:00-12:00",
         "03:00-04:00",
         "04:00-05:00"
       ]
     },
-    "totalClasses": 20
+    "totalClasses": 13
+  },
+  {
+    "id": "GLA124195",
+    "name": "Mr. Paresh Sharma",
+    "phone": "9876543210",
+    "email": "paresh.sharma@gla.ac.in",
+    "designation": "Assistant Professor",
+    "cabin": "Faculty Block A-208",
+    "schedule": {
+      "Monday": [
+        {
+          "time": "02:00-03:00",
+          "class": "Sec 3A (Technical Skills-III  (Data structure))",
+          "subjectName": "Sec 3A (Technical Skills-III  (Data structure))",
+          "room": "426",
+          "section": "3A",
+          "batch": "",
+          "type": "Theory / Lab"
+        },
+        {
+          "time": "03:00-04:00",
+          "class": "Sec 3G (Technical Skills-III  (Data structure))",
+          "subjectName": "Sec 3G (Technical Skills-III  (Data structure))",
+          "room": "524",
+          "section": "3G",
+          "batch": "",
+          "type": "Theory / Lab"
+        },
+        {
+          "time": "10:00-11:00",
+          "class": "Sec 3DS (Technical Skills-III (Data structure))",
+          "subjectName": "Sec 3DS (Technical Skills-III (Data structure))",
+          "room": "327",
+          "section": "3DS",
+          "batch": "",
+          "type": "Theory / Lab"
+        },
+        {
+          "time": "11:00-12:00",
+          "class": "Sec 3E (Technical Skills-III  (Data structure))",
+          "subjectName": "Sec 3E (Technical Skills-III  (Data structure))",
+          "room": "529",
+          "section": "3E",
+          "batch": "",
+          "type": "Theory / Lab"
+        },
+        {
+          "time": "12:00-01:00",
+          "class": "Sec 3F (Technical Skills-III  (Data structure))",
+          "subjectName": "Sec 3F (Technical Skills-III  (Data structure))",
+          "room": "533",
+          "section": "3F",
+          "batch": "",
+          "type": "Theory / Lab"
+        }
+      ],
+      "Tuesday": [
+        {
+          "time": "03:00-04:00",
+          "class": "Sec 3G (Technical Skills-III  (Data structure))",
+          "subjectName": "Sec 3G (Technical Skills-III  (Data structure))",
+          "room": "524",
+          "section": "3G",
+          "batch": "",
+          "type": "Theory / Lab"
+        },
+        {
+          "time": "04:00-05:00",
+          "class": "Sec 3C (Technical Skills-III  (Data structure))",
+          "subjectName": "Sec 3C (Technical Skills-III  (Data structure))",
+          "room": "525",
+          "section": "3C",
+          "batch": "",
+          "type": "Theory / Lab"
+        },
+        {
+          "time": "10:00-11:00",
+          "class": "Sec 2DS (Basic Competitive Programming)",
+          "subjectName": "Sec 2DS (Basic Competitive Programming)",
+          "room": "326",
+          "section": "2DS",
+          "batch": "",
+          "type": "Theory / Lab"
+        },
+        {
+          "time": "11:00-12:00",
+          "class": "Sec 3E (Technical Skills-III  (Data structure))",
+          "subjectName": "Sec 3E (Technical Skills-III  (Data structure))",
+          "room": "529",
+          "section": "3E",
+          "batch": "",
+          "type": "Theory / Lab"
+        }
+      ],
+      "Wednesday": [
+        {
+          "time": "01:00-02:00",
+          "class": "Sec 2DS (Basic Competitive Programming)",
+          "subjectName": "Sec 2DS (Basic Competitive Programming)",
+          "room": "326",
+          "section": "2DS",
+          "batch": "",
+          "type": "Theory / Lab"
+        },
+        {
+          "time": "04:00-05:00",
+          "class": "Sec 3B (Technical Skills-III  (Data structure))",
+          "subjectName": "Sec 3B (Technical Skills-III  (Data structure))",
+          "room": "427",
+          "section": "3B",
+          "batch": "",
+          "type": "Theory / Lab"
+        },
+        {
+          "time": "10:00-11:00",
+          "class": "Sec 3D (Technical Skills-III  (Data structure))",
+          "subjectName": "Sec 3D (Technical Skills-III  (Data structure))",
+          "room": "532",
+          "section": "3D",
+          "batch": "",
+          "type": "Theory / Lab"
+        },
+        {
+          "time": "12:00-01:00",
+          "class": "Sec 3DS (Technical Skills-III (Data structure))",
+          "subjectName": "Sec 3DS (Technical Skills-III (Data structure))",
+          "room": "327",
+          "section": "3DS",
+          "batch": "",
+          "type": "Theory / Lab"
+        }
+      ],
+      "Thursday": [
+        {
+          "time": "03:00-04:00",
+          "class": "Sec 3A (Technical Skills-III  (Data structure))",
+          "subjectName": "Sec 3A (Technical Skills-III  (Data structure))",
+          "room": "426",
+          "section": "3A",
+          "batch": "",
+          "type": "Theory / Lab"
+        },
+        {
+          "time": "04:00-05:00",
+          "class": "Sec 3F (Technical Skills-III  (Data structure))",
+          "subjectName": "Sec 3F (Technical Skills-III  (Data structure))",
+          "room": "533",
+          "section": "3F",
+          "batch": "",
+          "type": "Theory / Lab"
+        },
+        {
+          "time": "10:00-11:00",
+          "class": "Sec 3C (Technical Skills-III  (Data structure))",
+          "subjectName": "Sec 3C (Technical Skills-III  (Data structure))",
+          "room": "525",
+          "section": "3C",
+          "batch": "",
+          "type": "Theory / Lab"
+        },
+        {
+          "time": "11:00-12:00",
+          "class": "Sec 2DS (Basic Competitive Programming)",
+          "subjectName": "Sec 2DS (Basic Competitive Programming)",
+          "room": "326",
+          "section": "2DS",
+          "batch": "",
+          "type": "Theory / Lab"
+        },
+        {
+          "time": "12:00-01:00",
+          "class": "Sec 3H (Technical Skills-III  (Data structure))",
+          "subjectName": "Sec 3H (Technical Skills-III  (Data structure))",
+          "room": "528",
+          "section": "3H",
+          "batch": "",
+          "type": "Theory / Lab"
+        }
+      ],
+      "Friday": [
+        {
+          "time": "02:00-03:00",
+          "class": "Sec 3D (Technical Skills-III  (Data structure))",
+          "subjectName": "Sec 3D (Technical Skills-III  (Data structure))",
+          "room": "532",
+          "section": "3D",
+          "batch": "",
+          "type": "Theory / Lab"
+        },
+        {
+          "time": "03:00-04:00",
+          "class": "Sec 3H (Technical Skills-III  (Data structure))",
+          "subjectName": "Sec 3H (Technical Skills-III  (Data structure))",
+          "room": "528",
+          "section": "3H",
+          "batch": "",
+          "type": "Theory / Lab"
+        },
+        {
+          "time": "10:00-11:00",
+          "class": "Sec 3B (Technical Skills-III  (Data structure))",
+          "subjectName": "Sec 3B (Technical Skills-III  (Data structure))",
+          "room": "427",
+          "section": "3B",
+          "batch": "",
+          "type": "Theory / Lab"
+        },
+        {
+          "time": "11:00-12:00",
+          "class": "Sec 2DS (Basic Competitive Programming)",
+          "subjectName": "Sec 2DS (Basic Competitive Programming)",
+          "room": "326",
+          "section": "2DS",
+          "batch": "",
+          "type": "Theory / Lab"
+        }
+      ]
+    },
+    "freeSlots": {
+      "Monday": [
+        "08:00-09:00",
+        "09:00-10:00",
+        "04:00-05:00"
+      ],
+      "Tuesday": [
+        "08:00-09:00",
+        "09:00-10:00",
+        "12:00-01:00",
+        "02:00-03:00"
+      ],
+      "Wednesday": [
+        "08:00-09:00",
+        "09:00-10:00",
+        "11:00-12:00",
+        "02:00-03:00",
+        "03:00-04:00"
+      ],
+      "Thursday": [
+        "08:00-09:00",
+        "09:00-10:00",
+        "02:00-03:00"
+      ],
+      "Friday": [
+        "08:00-09:00",
+        "09:00-10:00",
+        "12:00-01:00",
+        "04:00-05:00"
+      ]
+    },
+    "totalClasses": 22
   },
   {
     "id": "GLA114099",
@@ -1084,14 +1171,6 @@
           "type": "Theory / Lab"
         },
         {
-          "time": "09:00-10:00",
-          "class": "Sec 2C1 (Academic Lecture)",
-          "subjectName": "Sec 2C1 (Academic Lecture)",
-          "room": "226",
-          "section": "2C1",
-          "type": "Class / Lab"
-        },
-        {
           "time": "11:00-12:00",
           "class": "Sec 2C (Programming in Java)",
           "subjectName": "Sec 2C (Programming in Java)",
@@ -1110,14 +1189,6 @@
           "section": "2A",
           "batch": "2A1",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "09:00-10:00",
-          "class": "Sec 2A1 (Academic Lecture)",
-          "subjectName": "Sec 2A1 (Academic Lecture)",
-          "room": "233",
-          "section": "2A1",
-          "type": "Class / Lab"
         },
         {
           "time": "10:00-11:00",
@@ -1178,14 +1249,6 @@
           "type": "Theory / Lab"
         },
         {
-          "time": "03:00-04:00",
-          "class": "Sec 2A1 (Academic Lecture)",
-          "subjectName": "Sec 2A1 (Academic Lecture)",
-          "room": "233",
-          "section": "2A1",
-          "type": "Class / Lab"
-        },
-        {
           "time": "08:00-09:00",
           "class": "Sec 2A (Programming in Java)",
           "subjectName": "Sec 2A (Programming in Java)",
@@ -1211,14 +1274,6 @@
           "section": "2C",
           "batch": "",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "09:00-10:00",
-          "class": "Sec 2C1 (Academic Lecture)",
-          "subjectName": "Sec 2C1 (Academic Lecture)",
-          "room": "226",
-          "section": "2C1",
-          "type": "Class / Lab"
         }
       ]
     },
@@ -1232,12 +1287,14 @@
         "04:00-05:00"
       ],
       "Tuesday": [
+        "09:00-10:00",
         "10:00-11:00",
         "12:00-01:00",
         "02:00-03:00",
         "04:00-05:00"
       ],
       "Wednesday": [
+        "09:00-10:00",
         "11:00-12:00",
         "12:00-01:00",
         "02:00-03:00",
@@ -1253,13 +1310,15 @@
         "04:00-05:00"
       ],
       "Friday": [
+        "09:00-10:00",
         "10:00-11:00",
         "11:00-12:00",
         "12:00-01:00",
+        "03:00-04:00",
         "04:00-05:00"
       ]
     },
-    "totalClasses": 22
+    "totalClasses": 18
   },
   {
     "id": "GLA119314",
@@ -1296,25 +1355,9 @@
           "section": "1A",
           "batch": "1A2",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "11:00-12:00",
-          "class": "Sec 1A1 (Academic Lecture)",
-          "subjectName": "Sec 1A1 (Academic Lecture)",
-          "room": "124",
-          "section": "1A1",
-          "type": "Class / Lab"
         }
       ],
       "Tuesday": [
-        {
-          "time": "01:00-02:00",
-          "class": "Sec 1 E 1 (Academic Lecture)",
-          "subjectName": "Sec 1 E 1 (Academic Lecture)",
-          "room": "126",
-          "section": "1 E 1",
-          "type": "Class / Lab"
-        },
         {
           "time": "02:00-03:00",
           "class": "Sec 1A [1A1] (Software Lab Using Python-I)",
@@ -1332,14 +1375,6 @@
           "section": "1A",
           "batch": "1A2",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "03:00-04:00",
-          "class": "Sec 1A1 (Academic Lecture)",
-          "subjectName": "Sec 1A1 (Academic Lecture)",
-          "room": "124",
-          "section": "1A1",
-          "type": "Class / Lab"
         },
         {
           "time": "10:00-11:00",
@@ -1409,14 +1444,6 @@
           "type": "Theory / Lab"
         },
         {
-          "time": "03:00-04:00",
-          "class": "Sec 1 E 1 (Academic Lecture)",
-          "subjectName": "Sec 1 E 1 (Academic Lecture)",
-          "room": "126",
-          "section": "1 E 1",
-          "type": "Class / Lab"
-        },
-        {
           "time": "10:00-11:00",
           "class": "Sec 1A (Problem Solving using Computer-I)",
           "subjectName": "Sec 1A (Problem Solving using Computer-I)",
@@ -1469,6 +1496,7 @@
       "Monday": [
         "08:00-09:00",
         "09:00-10:00",
+        "11:00-12:00",
         "12:00-01:00",
         "03:00-04:00",
         "04:00-05:00"
@@ -1477,6 +1505,7 @@
         "08:00-09:00",
         "09:00-10:00",
         "11:00-12:00",
+        "03:00-04:00",
         "04:00-05:00"
       ],
       "Wednesday": [
@@ -1491,6 +1520,7 @@
         "08:00-09:00",
         "09:00-10:00",
         "11:00-12:00",
+        "03:00-04:00",
         "04:00-05:00"
       ],
       "Friday": [
@@ -1502,7 +1532,7 @@
         "04:00-05:00"
       ]
     },
-    "totalClasses": 21
+    "totalClasses": 17
   },
   {
     "id": "GLA119315",
@@ -1530,14 +1560,6 @@
           "section": "2E",
           "batch": "2E1",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "11:00-12:00",
-          "class": "Sec 2E1 (Academic Lecture)",
-          "subjectName": "Sec 2E1 (Academic Lecture)",
-          "room": "232",
-          "section": "2E1",
-          "type": "Class / Lab"
         }
       ],
       "Tuesday": [
@@ -1578,14 +1600,6 @@
           "type": "Theory / Lab"
         },
         {
-          "time": "03:00-04:00",
-          "class": "Sec 2E1 (Academic Lecture)",
-          "subjectName": "Sec 2E1 (Academic Lecture)",
-          "room": "232",
-          "section": "2E1",
-          "type": "Class / Lab"
-        },
-        {
           "time": "11:00-12:00",
           "class": "Sec 3H (Technical Skills-I  (Java & Oops concept))",
           "subjectName": "Sec 3H (Technical Skills-I  (Java & Oops concept))",
@@ -1642,14 +1656,6 @@
           "section": "2B",
           "batch": "2B1",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "11:00-12:00",
-          "class": "Sec 2B1 (Academic Lecture)",
-          "subjectName": "Sec 2B1 (Academic Lecture)",
-          "room": "225",
-          "section": "2B1",
-          "type": "Class / Lab"
         }
       ],
       "Friday": [
@@ -1670,14 +1676,6 @@
           "section": "2B",
           "batch": "2B2",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "03:00-04:00",
-          "class": "Sec 2B1 (Academic Lecture)",
-          "subjectName": "Sec 2B1 (Academic Lecture)",
-          "room": "225",
-          "section": "2B1",
-          "type": "Class / Lab"
         },
         {
           "time": "08:00-09:00",
@@ -1721,6 +1719,7 @@
       "Monday": [
         "08:00-09:00",
         "09:00-10:00",
+        "11:00-12:00",
         "12:00-01:00",
         "03:00-04:00",
         "04:00-05:00"
@@ -1730,6 +1729,7 @@
         "09:00-10:00",
         "10:00-11:00",
         "12:00-01:00",
+        "03:00-04:00",
         "04:00-05:00"
       ],
       "Wednesday": [
@@ -1743,6 +1743,7 @@
       "Thursday": [
         "08:00-09:00",
         "09:00-10:00",
+        "11:00-12:00",
         "12:00-01:00",
         "03:00-04:00",
         "04:00-05:00"
@@ -1751,10 +1752,11 @@
         "09:00-10:00",
         "11:00-12:00",
         "12:00-01:00",
+        "03:00-04:00",
         "04:00-05:00"
       ]
     },
-    "totalClasses": 22
+    "totalClasses": 18
   },
   {
     "id": "GLA119316",
@@ -1782,14 +1784,6 @@
           "section": "3C",
           "batch": "3C2",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "05:00-06:00",
-          "class": "Sec 3C1 (Academic Lecture)",
-          "subjectName": "Sec 3C1 (Academic Lecture)",
-          "room": "525",
-          "section": "3C1",
-          "type": "Class / Lab"
         },
         {
           "time": "10:00-11:00",
@@ -1828,30 +1822,6 @@
           "section": "3A",
           "batch": "3A2",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "05:00-06:00",
-          "class": "Sec 3A1 (Academic Lecture)",
-          "subjectName": "Sec 3A1 (Academic Lecture)",
-          "room": "426",
-          "section": "3A1",
-          "type": "Class / Lab"
-        },
-        {
-          "time": "10:00-11:00",
-          "class": "Sec 1DS (Academic Lecture)",
-          "subjectName": "Sec 1DS (Academic Lecture)",
-          "room": "121",
-          "section": "1DS",
-          "type": "Class / Lab"
-        },
-        {
-          "time": "11:00-12:00",
-          "class": "Sec 1DS (Academic Lecture)",
-          "subjectName": "Sec 1DS (Academic Lecture)",
-          "room": "121",
-          "section": "1DS",
-          "type": "Class / Lab"
         }
       ],
       "Wednesday": [
@@ -1884,14 +1854,6 @@
         }
       ],
       "Thursday": [
-        {
-          "time": "01:00-02:00",
-          "class": "Sec 3G2 (Academic Lecture)",
-          "subjectName": "Sec 3G2 (Academic Lecture)",
-          "room": "524",
-          "section": "3G2",
-          "type": "Class / Lab"
-        },
         {
           "time": "04:00-05:00",
           "class": "Sec 3G [3G1] (Lab on Computer network)",
@@ -1927,14 +1889,6 @@
           "section": "3C",
           "batch": "",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "12:00-01:00",
-          "class": "Sec 3G2 (Academic Lecture)",
-          "subjectName": "Sec 3G2 (Academic Lecture)",
-          "room": "524",
-          "section": "3G2",
-          "type": "Class / Lab"
         }
       ],
       "Friday": [
@@ -1969,6 +1923,8 @@
       "Tuesday": [
         "08:00-09:00",
         "09:00-10:00",
+        "10:00-11:00",
+        "11:00-12:00",
         "12:00-01:00",
         "02:00-03:00",
         "03:00-04:00"
@@ -1983,6 +1939,7 @@
       "Thursday": [
         "08:00-09:00",
         "09:00-10:00",
+        "12:00-01:00",
         "02:00-03:00",
         "03:00-04:00"
       ],
@@ -1996,7 +1953,7 @@
         "04:00-05:00"
       ]
     },
-    "totalClasses": 21
+    "totalClasses": 15
   },
   {
     "id": "GLA123254",
@@ -2026,14 +1983,6 @@
           "type": "Theory / Lab"
         },
         {
-          "time": "03:00-04:00",
-          "class": "Sec 1B1 (Academic Lecture)",
-          "subjectName": "Sec 1B1 (Academic Lecture)",
-          "room": "125",
-          "section": "1B1",
-          "type": "Class / Lab"
-        },
-        {
           "time": "10:00-11:00",
           "class": "Sec 1AIMLA [1AIML1] (Software Lab Using Python-I)",
           "subjectName": "Sec 1AIMLA (Software Lab Using Python-I)",
@@ -2041,14 +1990,6 @@
           "section": "1AIMLA",
           "batch": "1AIML1",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "11:00-12:00",
-          "class": "Sec 1AIMLA1 (Academic Lecture)",
-          "subjectName": "Sec 1AIMLA1 (Academic Lecture)",
-          "room": "124",
-          "section": "1AIMLA1",
-          "type": "Class / Lab"
         },
         {
           "time": "12:00-01:00",
@@ -2081,14 +2022,6 @@
         }
       ],
       "Wednesday": [
-        {
-          "time": "01:00-02:00",
-          "class": "Sec 1B1 (Academic Lecture)",
-          "subjectName": "Sec 1B1 (Academic Lecture)",
-          "room": "125",
-          "section": "1B1",
-          "type": "Class / Lab"
-        },
         {
           "time": "04:00-05:00",
           "class": "Sec 1B (Problem Solving using Computer-I)",
@@ -2193,14 +2126,6 @@
           "type": "Theory / Lab"
         },
         {
-          "time": "11:00-12:00",
-          "class": "Sec 1AIMLA1 (Academic Lecture)",
-          "subjectName": "Sec 1AIMLA1 (Academic Lecture)",
-          "room": "124",
-          "section": "1AIMLA1",
-          "type": "Class / Lab"
-        },
-        {
           "time": "12:00-01:00",
           "class": "Sec 1B (Problem Solving using Computer-I)",
           "subjectName": "Sec 1B (Problem Solving using Computer-I)",
@@ -2215,6 +2140,8 @@
       "Monday": [
         "08:00-09:00",
         "09:00-10:00",
+        "11:00-12:00",
+        "03:00-04:00",
         "04:00-05:00"
       ],
       "Tuesday": [
@@ -2243,11 +2170,12 @@
       "Friday": [
         "08:00-09:00",
         "09:00-10:00",
+        "11:00-12:00",
         "02:00-03:00",
         "04:00-05:00"
       ]
     },
-    "totalClasses": 22
+    "totalClasses": 18
   },
   {
     "id": "GLA125203",
@@ -2258,14 +2186,6 @@
     "cabin": "Faculty Block B-303",
     "schedule": {
       "Monday": [
-        {
-          "time": "01:00-02:00",
-          "class": "Sec 1D1 (Academic Lecture)",
-          "subjectName": "Sec 1D1 (Academic Lecture)",
-          "room": "124",
-          "section": "1D1",
-          "type": "Class / Lab"
-        },
         {
           "time": "03:00-04:00",
           "class": "Sec 1DMA (Problem Solving using Computer-I)",
@@ -2321,14 +2241,6 @@
           "section": "1DMA",
           "batch": "1DMA2",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "03:00-04:00",
-          "class": "Sec 1DMA1 (Academic Lecture)",
-          "subjectName": "Sec 1DMA1 (Academic Lecture)",
-          "room": "124",
-          "section": "1DMA1",
-          "type": "Class / Lab"
         },
         {
           "time": "11:00-12:00",
@@ -2389,14 +2301,6 @@
           "type": "Theory / Lab"
         },
         {
-          "time": "03:00-04:00",
-          "class": "Sec 1DMA1 (Academic Lecture)",
-          "subjectName": "Sec 1DMA1 (Academic Lecture)",
-          "room": "124",
-          "section": "1DMA1",
-          "type": "Class / Lab"
-        },
-        {
           "time": "10:00-11:00",
           "class": "Sec 1D [1D1] (Software Lab Using Python-I)",
           "subjectName": "Sec 1D (Software Lab Using Python-I)",
@@ -2413,14 +2317,6 @@
           "section": "1D",
           "batch": "1D2",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "11:00-12:00",
-          "class": "Sec 1D1 (Academic Lecture)",
-          "subjectName": "Sec 1D1 (Academic Lecture)",
-          "room": "124",
-          "section": "1D1",
-          "type": "Class / Lab"
         },
         {
           "time": "12:00-01:00",
@@ -2493,6 +2389,7 @@
         "09:00-10:00",
         "10:00-11:00",
         "12:00-01:00",
+        "03:00-04:00",
         "04:00-05:00"
       ],
       "Wednesday": [
@@ -2505,6 +2402,8 @@
       "Thursday": [
         "08:00-09:00",
         "09:00-10:00",
+        "11:00-12:00",
+        "03:00-04:00",
         "04:00-05:00"
       ],
       "Friday": [
@@ -2514,7 +2413,7 @@
         "04:00-05:00"
       ]
     },
-    "totalClasses": 24
+    "totalClasses": 20
   },
   {
     "id": "GLA123263",
@@ -2739,22 +2638,6 @@
           "type": "Theory / Lab"
         },
         {
-          "time": "10:00-11:00",
-          "class": "Sec 1A2 (Academic Lecture)",
-          "subjectName": "Sec 1A2 (Academic Lecture)",
-          "room": "124",
-          "section": "1A2",
-          "type": "Class / Lab"
-        },
-        {
-          "time": "11:00-12:00",
-          "class": "Sec 1A2 (Academic Lecture)",
-          "subjectName": "Sec 1A2 (Academic Lecture)",
-          "room": "124",
-          "section": "1A2",
-          "type": "Class / Lab"
-        },
-        {
           "time": "12:00-01:00",
           "class": "Sec 3B (Soft Computing)",
           "subjectName": "Sec 3B (Soft Computing)",
@@ -2765,22 +2648,6 @@
         }
       ],
       "Tuesday": [
-        {
-          "time": "02:00-03:00",
-          "class": "Sec 1A2 (Academic Lecture)",
-          "subjectName": "Sec 1A2 (Academic Lecture)",
-          "room": "124",
-          "section": "1A2",
-          "type": "Class / Lab"
-        },
-        {
-          "time": "03:00-04:00",
-          "class": "Sec 1A2 (Academic Lecture)",
-          "subjectName": "Sec 1A2 (Academic Lecture)",
-          "room": "124",
-          "section": "1A2",
-          "type": "Class / Lab"
-        },
         {
           "time": "10:00-11:00",
           "class": "Sec 3E (Soft Computing)",
@@ -2847,14 +2714,6 @@
           "section": "2DMA",
           "batch": "2DMA2",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "09:00-10:00",
-          "class": "Sec 2DMA2 (Academic Lecture)",
-          "subjectName": "Sec 2DMA2 (Academic Lecture)",
-          "room": "228",
-          "section": "2DMA2",
-          "type": "Class / Lab"
         },
         {
           "time": "10:00-11:00",
@@ -2945,6 +2804,8 @@
       "Monday": [
         "08:00-09:00",
         "09:00-10:00",
+        "10:00-11:00",
+        "11:00-12:00",
         "03:00-04:00",
         "04:00-05:00"
       ],
@@ -2952,6 +2813,8 @@
         "08:00-09:00",
         "09:00-10:00",
         "11:00-12:00",
+        "02:00-03:00",
+        "03:00-04:00",
         "04:00-05:00"
       ],
       "Wednesday": [
@@ -2963,6 +2826,7 @@
         "04:00-05:00"
       ],
       "Thursday": [
+        "09:00-10:00",
         "11:00-12:00",
         "02:00-03:00",
         "04:00-05:00"
@@ -2975,7 +2839,7 @@
         "03:00-04:00"
       ]
     },
-    "totalClasses": 23
+    "totalClasses": 18
   },
   {
     "id": "GLA123290",
@@ -2986,14 +2850,6 @@
     "cabin": "Faculty Block A-308",
     "schedule": {
       "Monday": [
-        {
-          "time": "01:00-02:00",
-          "class": "Sec 1D2 (Academic Lecture)",
-          "subjectName": "Sec 1D2 (Academic Lecture)",
-          "room": "124",
-          "section": "1D2",
-          "type": "Class / Lab"
-        },
         {
           "time": "10:00-11:00",
           "class": "Sec 2DMA (Basic Competitive Programming)",
@@ -3040,14 +2896,6 @@
           "section": "1DMA",
           "batch": "1DMA2",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "03:00-04:00",
-          "class": "Sec 1DMA2 (Academic Lecture)",
-          "subjectName": "Sec 1DMA2 (Academic Lecture)",
-          "room": "124",
-          "section": "1DMA2",
-          "type": "Class / Lab"
         },
         {
           "time": "10:00-11:00",
@@ -3117,14 +2965,6 @@
           "type": "Theory / Lab"
         },
         {
-          "time": "03:00-04:00",
-          "class": "Sec 1DMA2 (Academic Lecture)",
-          "subjectName": "Sec 1DMA2 (Academic Lecture)",
-          "room": "124",
-          "section": "1DMA2",
-          "type": "Class / Lab"
-        },
-        {
           "time": "10:00-11:00",
           "class": "Sec 1D [1D1] (Software Lab Using Python-I)",
           "subjectName": "Sec 1D (Software Lab Using Python-I)",
@@ -3141,14 +2981,6 @@
           "section": "1D",
           "batch": "1D2",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "11:00-12:00",
-          "class": "Sec 1D2 (Academic Lecture)",
-          "subjectName": "Sec 1D2 (Academic Lecture)",
-          "room": "124",
-          "section": "1D2",
-          "type": "Class / Lab"
         }
       ],
       "Friday": [
@@ -3157,15 +2989,6 @@
           "class": "Sec 2DS (Operating Systems)",
           "subjectName": "Sec 2DS (Operating Systems)",
           "room": "326",
-          "section": "2DS",
-          "batch": "",
-          "type": "Theory / Lab"
-        },
-        {
-          "time": "08:00-09:00",
-          "class": "Sec 2DS (Operating Systems)",
-          "subjectName": "Sec 2DS (Operating Systems)",
-          "room": "TBA",
           "section": "2DS",
           "batch": "",
           "type": "Theory / Lab"
@@ -3194,6 +3017,7 @@
         "08:00-09:00",
         "09:00-10:00",
         "12:00-01:00",
+        "03:00-04:00",
         "04:00-05:00"
       ],
       "Wednesday": [
@@ -3207,10 +3031,13 @@
       "Thursday": [
         "08:00-09:00",
         "09:00-10:00",
+        "11:00-12:00",
         "12:00-01:00",
+        "03:00-04:00",
         "04:00-05:00"
       ],
       "Friday": [
+        "08:00-09:00",
         "09:00-10:00",
         "11:00-12:00",
         "12:00-01:00",
@@ -3219,7 +3046,7 @@
         "04:00-05:00"
       ]
     },
-    "totalClasses": 21
+    "totalClasses": 16
   },
   {
     "id": "GLA123053",
@@ -3238,14 +3065,6 @@
           "section": "2F",
           "batch": "2F2",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "09:00-10:00",
-          "class": "Sec 2F2 (Academic Lecture)",
-          "subjectName": "Sec 2F2 (Academic Lecture)",
-          "room": "224",
-          "section": "2F2",
-          "type": "Class / Lab"
         },
         {
           "time": "10:00-11:00",
@@ -3275,14 +3094,6 @@
           "section": "2C",
           "batch": "2C2",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "09:00-10:00",
-          "class": "Sec 2C2 (Academic Lecture)",
-          "subjectName": "Sec 2C2 (Academic Lecture)",
-          "room": "226",
-          "section": "2C2",
-          "type": "Class / Lab"
         },
         {
           "time": "12:00-01:00",
@@ -3341,14 +3152,6 @@
           "section": "2C",
           "batch": "2C2",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "09:00-10:00",
-          "class": "Sec 2C2 (Academic Lecture)",
-          "subjectName": "Sec 2C2 (Academic Lecture)",
-          "room": "226",
-          "section": "2C2",
-          "type": "Class / Lab"
         },
         {
           "time": "10:00-11:00",
@@ -3407,14 +3210,6 @@
           "type": "Theory / Lab"
         },
         {
-          "time": "09:00-10:00",
-          "class": "Sec 2F2 (Academic Lecture)",
-          "subjectName": "Sec 2F2 (Academic Lecture)",
-          "room": "224",
-          "section": "2F2",
-          "type": "Class / Lab"
-        },
-        {
           "time": "10:00-11:00",
           "class": "Sec 3A (Soft Computing)",
           "subjectName": "Sec 3A (Soft Computing)",
@@ -3445,6 +3240,7 @@
     },
     "freeSlots": {
       "Monday": [
+        "09:00-10:00",
         "11:00-12:00",
         "12:00-01:00",
         "02:00-03:00",
@@ -3452,6 +3248,7 @@
         "04:00-05:00"
       ],
       "Tuesday": [
+        "09:00-10:00",
         "10:00-11:00",
         "11:00-12:00",
         "02:00-03:00",
@@ -3466,17 +3263,19 @@
         "04:00-05:00"
       ],
       "Thursday": [
+        "09:00-10:00",
         "11:00-12:00",
         "12:00-01:00",
         "03:00-04:00",
         "04:00-05:00"
       ],
       "Friday": [
+        "09:00-10:00",
         "12:00-01:00",
         "02:00-03:00"
       ]
     },
-    "totalClasses": 23
+    "totalClasses": 19
   },
   {
     "id": "GLA124174",
@@ -3526,14 +3325,6 @@
       ],
       "Tuesday": [
         {
-          "time": "01:00-02:00",
-          "class": "Sec 3F1 (Academic Lecture)",
-          "subjectName": "Sec 3F1 (Academic Lecture)",
-          "room": "533",
-          "section": "3F1",
-          "type": "Class / Lab"
-        },
-        {
           "time": "03:00-04:00",
           "class": "Sec 3F (Data communication and Computer network)",
           "subjectName": "Sec 3F (Data communication and Computer network)",
@@ -3568,14 +3359,6 @@
           "section": "3B",
           "batch": "3B2",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "11:00-12:00",
-          "class": "Sec 3B2 (Academic Lecture)",
-          "subjectName": "Sec 3B2 (Academic Lecture)",
-          "room": "427",
-          "section": "3B2",
-          "type": "Class / Lab"
         },
         {
           "time": "12:00-01:00",
@@ -3654,14 +3437,6 @@
           "type": "Theory / Lab"
         },
         {
-          "time": "05:00-06:00",
-          "class": "Sec 3H1 (Academic Lecture)",
-          "subjectName": "Sec 3H1 (Academic Lecture)",
-          "room": "528",
-          "section": "3H1",
-          "type": "Class / Lab"
-        },
-        {
           "time": "10:00-11:00",
           "class": "Sec 3E [3E1] (Lab on Computer network)",
           "subjectName": "Sec 3E (Lab on Computer network)",
@@ -3678,14 +3453,6 @@
           "section": "3E",
           "batch": "3E2",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "11:00-12:00",
-          "class": "Sec 3E2 (Academic Lecture)",
-          "subjectName": "Sec 3E2 (Academic Lecture)",
-          "room": "529",
-          "section": "3E2",
-          "type": "Class / Lab"
         }
       ],
       "Friday": [
@@ -3756,6 +3523,7 @@
       "Tuesday": [
         "08:00-09:00",
         "09:00-10:00",
+        "11:00-12:00",
         "02:00-03:00"
       ],
       "Wednesday": [
@@ -3768,6 +3536,7 @@
       "Thursday": [
         "08:00-09:00",
         "09:00-10:00",
+        "11:00-12:00",
         "12:00-01:00",
         "02:00-03:00",
         "03:00-04:00"
@@ -3779,7 +3548,7 @@
         "03:00-04:00"
       ]
     },
-    "totalClasses": 28
+    "totalClasses": 24
   },
   {
     "id": "GLA124175",
@@ -3836,14 +3605,6 @@
           "section": "2D",
           "batch": "2D1",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "09:00-10:00",
-          "class": "Sec 2D1 (Academic Lecture)",
-          "subjectName": "Sec 2D1 (Academic Lecture)",
-          "room": "228",
-          "section": "2D1",
-          "type": "Class / Lab"
         }
       ],
       "Wednesday": [
@@ -3855,14 +3616,6 @@
           "section": "2F",
           "batch": "2F1",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "03:00-04:00",
-          "class": "Sec 2F1 (Academic Lecture)",
-          "subjectName": "Sec 2F1 (Academic Lecture)",
-          "room": "224",
-          "section": "2F1",
-          "type": "Class / Lab"
         },
         {
           "time": "08:00-09:00",
@@ -3890,14 +3643,6 @@
           "section": "2D",
           "batch": "2D2",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "11:00-12:00",
-          "class": "Sec 2D1 (Academic Lecture)",
-          "subjectName": "Sec 2D1 (Academic Lecture)",
-          "room": "228",
-          "section": "2D1",
-          "type": "Class / Lab"
         }
       ],
       "Thursday": [
@@ -3994,14 +3739,6 @@
           "type": "Theory / Lab"
         },
         {
-          "time": "09:00-10:00",
-          "class": "Sec 2F1 (Academic Lecture)",
-          "subjectName": "Sec 2F1 (Academic Lecture)",
-          "room": "224",
-          "section": "2F1",
-          "type": "Class / Lab"
-        },
-        {
           "time": "10:00-11:00",
           "class": "Sec 3G (Technical Skills-II  (DBMS & SQL concept))",
           "subjectName": "Sec 3G (Technical Skills-II  (DBMS & SQL concept))",
@@ -4022,6 +3759,7 @@
         "04:00-05:00"
       ],
       "Tuesday": [
+        "09:00-10:00",
         "10:00-11:00",
         "11:00-12:00",
         "12:00-01:00",
@@ -4030,7 +3768,9 @@
       ],
       "Wednesday": [
         "09:00-10:00",
+        "11:00-12:00",
         "12:00-01:00",
+        "03:00-04:00",
         "04:00-05:00"
       ],
       "Thursday": [
@@ -4041,12 +3781,13 @@
         "04:00-05:00"
       ],
       "Friday": [
+        "09:00-10:00",
         "11:00-12:00",
         "12:00-01:00",
         "04:00-05:00"
       ]
     },
-    "totalClasses": 24
+    "totalClasses": 20
   },
   {
     "id": "GLA124196",
@@ -4092,14 +3833,6 @@
           "section": "1DS",
           "batch": "1DS1",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "11:00-12:00",
-          "class": "Sec 1DS2 (Academic Lecture)",
-          "subjectName": "Sec 1DS2 (Academic Lecture)",
-          "room": "124",
-          "section": "1DS2",
-          "type": "Class / Lab"
         }
       ],
       "Tuesday": [
@@ -4187,25 +3920,9 @@
           "section": "1C",
           "batch": "1C1",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "11:00-12:00",
-          "class": "Sec 1C2 (Academic Lecture)",
-          "subjectName": "Sec 1C2 (Academic Lecture)",
-          "room": "126",
-          "section": "1C2",
-          "type": "Class / Lab"
         }
       ],
       "Friday": [
-        {
-          "time": "01:00-02:00",
-          "class": "Sec 1C2 (Academic Lecture)",
-          "subjectName": "Sec 1C2 (Academic Lecture)",
-          "room": "126",
-          "section": "1C2",
-          "type": "Class / Lab"
-        },
         {
           "time": "04:00-05:00",
           "class": "Sec 3C (Advisor Time / Mentoring)",
@@ -4243,14 +3960,6 @@
           "type": "Theory / Lab"
         },
         {
-          "time": "11:00-12:00",
-          "class": "Sec 1DS2 (Academic Lecture)",
-          "subjectName": "Sec 1DS2 (Academic Lecture)",
-          "room": "124",
-          "section": "1DS2",
-          "type": "Class / Lab"
-        },
-        {
           "time": "12:00-01:00",
           "class": "Sec 1C [1C1] (Software Lab Using Python-I)",
           "subjectName": "Sec 1C (Software Lab Using Python-I)",
@@ -4274,6 +3983,7 @@
       "Monday": [
         "08:00-09:00",
         "09:00-10:00",
+        "11:00-12:00",
         "12:00-01:00",
         "02:00-03:00"
       ],
@@ -4294,6 +4004,7 @@
       "Thursday": [
         "08:00-09:00",
         "09:00-10:00",
+        "11:00-12:00",
         "12:00-01:00",
         "02:00-03:00",
         "04:00-05:00"
@@ -4301,11 +4012,12 @@
       "Friday": [
         "08:00-09:00",
         "09:00-10:00",
+        "11:00-12:00",
         "02:00-03:00",
         "03:00-04:00"
       ]
     },
-    "totalClasses": 23
+    "totalClasses": 19
   },
   {
     "id": "GLA123063",
@@ -4336,14 +4048,6 @@
         }
       ],
       "Tuesday": [
-        {
-          "time": "01:00-02:00",
-          "class": "Sec 1E2 (Academic Lecture)",
-          "subjectName": "Sec 1E2 (Academic Lecture)",
-          "room": "126",
-          "section": "1E2",
-          "type": "Class / Lab"
-        },
         {
           "time": "04:00-05:00",
           "class": "Sec 3D (Technical Skills-II  (DBMS & SQL concept))",
@@ -4419,22 +4123,6 @@
           "section": "1E",
           "batch": "1E2",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "03:00-04:00",
-          "class": "Sec 1E2 (Academic Lecture)",
-          "subjectName": "Sec 1E2 (Academic Lecture)",
-          "room": "126",
-          "section": "1E2",
-          "type": "Class / Lab"
-        },
-        {
-          "time": "04:00-05:00",
-          "class": "Sec 1E2 (Academic Lecture)",
-          "subjectName": "Sec 1E2 (Academic Lecture)",
-          "room": "126",
-          "section": "1E2",
-          "type": "Class / Lab"
         },
         {
           "time": "11:00-12:00",
@@ -4539,7 +4227,9 @@
       "Thursday": [
         "08:00-09:00",
         "09:00-10:00",
-        "10:00-11:00"
+        "10:00-11:00",
+        "03:00-04:00",
+        "04:00-05:00"
       ],
       "Friday": [
         "08:00-09:00",
@@ -4547,7 +4237,7 @@
         "02:00-03:00"
       ]
     },
-    "totalClasses": 21
+    "totalClasses": 18
   },
   {
     "id": "GLA125219",
@@ -4558,14 +4248,6 @@
     "cabin": "Faculty Block B-112",
     "schedule": {
       "Monday": [
-        {
-          "time": "01:00-02:00",
-          "class": "Sec 3D1 (Academic Lecture)",
-          "subjectName": "Sec 3D1 (Academic Lecture)",
-          "room": "532",
-          "section": "3D1",
-          "type": "Class / Lab"
-        },
         {
           "time": "04:00-05:00",
           "class": "Sec 3D (Data communication and Computer network)",
@@ -4583,25 +4265,9 @@
           "section": "3G",
           "batch": "",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "12:00-01:00",
-          "class": "Sec 3D1 (Academic Lecture)",
-          "subjectName": "Sec 3D1 (Academic Lecture)",
-          "room": "532",
-          "section": "3D1",
-          "type": "Class / Lab"
         }
       ],
       "Tuesday": [
-        {
-          "time": "01:00-02:00",
-          "class": "Sec 3F2 (Academic Lecture)",
-          "subjectName": "Sec 3F2 (Academic Lecture)",
-          "room": "533",
-          "section": "3F2",
-          "type": "Class / Lab"
-        },
         {
           "time": "04:00-05:00",
           "class": "Sec 3A [3A1] (Lab on Computer network)",
@@ -4619,14 +4285,6 @@
           "section": "3A",
           "batch": "3A2",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "05:00-06:00",
-          "class": "Sec 3A2 (Academic Lecture)",
-          "subjectName": "Sec 3A2 (Academic Lecture)",
-          "room": "426",
-          "section": "3A2",
-          "type": "Class / Lab"
         },
         {
           "time": "11:00-12:00",
@@ -4694,14 +4352,6 @@
           "section": "3G",
           "batch": "3G2",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "05:00-06:00",
-          "class": "Sec 3G1 (Academic Lecture)",
-          "subjectName": "Sec 3G1 (Academic Lecture)",
-          "room": "524",
-          "section": "3G1",
-          "type": "Class / Lab"
         },
         {
           "time": "10:00-11:00",
@@ -4784,6 +4434,7 @@
         "08:00-09:00",
         "09:00-10:00",
         "11:00-12:00",
+        "12:00-01:00",
         "02:00-03:00",
         "03:00-04:00"
       ],
@@ -4815,7 +4466,7 @@
         "11:00-12:00"
       ]
     },
-    "totalClasses": 24
+    "totalClasses": 19
   },
   {
     "id": "GLA124204",
@@ -4845,14 +4496,6 @@
           "type": "Theory / Lab"
         },
         {
-          "time": "09:00-10:00",
-          "class": "Sec 2F1 (Academic Lecture)",
-          "subjectName": "Sec 2F1 (Academic Lecture)",
-          "room": "224",
-          "section": "2F1",
-          "type": "Class / Lab"
-        },
-        {
           "time": "10:00-11:00",
           "class": "Sec 2B (Operating Systems)",
           "subjectName": "Sec 2B (Operating Systems)",
@@ -4871,14 +4514,6 @@
           "section": "2B",
           "batch": "2B1",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "03:00-04:00",
-          "class": "Sec 2B1 (Academic Lecture)",
-          "subjectName": "Sec 2B1 (Academic Lecture)",
-          "room": "225",
-          "section": "2B1",
-          "type": "Class / Lab"
         },
         {
           "time": "08:00-09:00",
@@ -4902,15 +4537,6 @@
       "Wednesday": [
         {
           "time": "02:00-03:00",
-          "class": "Sec 2DS [2A1] (Operating Systems Lab)",
-          "subjectName": "Sec 2DS (Operating Systems Lab)",
-          "room": "LAB 335",
-          "section": "2DS",
-          "batch": "2A1",
-          "type": "Theory / Lab"
-        },
-        {
-          "time": "02:00-03:00",
           "class": "Sec 2F [2F2] (Operating Systems Lab)",
           "subjectName": "Sec 2F (Operating Systems Lab)",
           "room": "LAB 336",
@@ -4919,12 +4545,22 @@
           "type": "Theory / Lab"
         },
         {
+          "time": "02:00-03:00",
+          "class": "Sec 2DS [2A1] (Operating Systems Lab)",
+          "subjectName": "Sec 2DS (Operating Systems Lab)",
+          "room": "LAB 335",
+          "section": "2DS",
+          "batch": "2A1",
+          "type": "Theory / Lab"
+        },
+        {
           "time": "03:00-04:00",
-          "class": "Sec 2F1 (Academic Lecture)",
-          "subjectName": "Sec 2F1 (Academic Lecture)",
-          "room": "224",
-          "section": "2F1",
-          "type": "Class / Lab"
+          "class": "Sec 2DS [2A1] (Operating Systems Lab)",
+          "subjectName": "Sec 2DS (Operating Systems Lab)",
+          "room": "LAB 335",
+          "section": "2DS",
+          "batch": "2A1",
+          "type": "Theory / Lab"
         },
         {
           "time": "10:00-11:00",
@@ -4948,11 +4584,12 @@
         },
         {
           "time": "03:00-04:00",
-          "class": "Sec 2DS1 (Academic Lecture)",
-          "subjectName": "Sec 2DS1 (Academic Lecture)",
-          "room": "228",
-          "section": "2DS1",
-          "type": "Class / Lab"
+          "class": "Sec 2DS [2A2] (Operating Systems Lab)",
+          "subjectName": "Sec 2DS (Operating Systems Lab)",
+          "room": "LAB 335",
+          "section": "2DS",
+          "batch": "2A2",
+          "type": "Theory / Lab"
         },
         {
           "time": "09:00-10:00",
@@ -4971,14 +4608,6 @@
           "section": "2B",
           "batch": "2B2",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "11:00-12:00",
-          "class": "Sec 2B2 (Academic Lecture)",
-          "subjectName": "Sec 2B2 (Academic Lecture)",
-          "room": "225",
-          "section": "2B2",
-          "type": "Class / Lab"
         }
       ],
       "Friday": [
@@ -5022,6 +4651,7 @@
     },
     "freeSlots": {
       "Monday": [
+        "09:00-10:00",
         "11:00-12:00",
         "12:00-01:00",
         "03:00-04:00",
@@ -5031,6 +4661,7 @@
         "09:00-10:00",
         "10:00-11:00",
         "12:00-01:00",
+        "03:00-04:00",
         "04:00-05:00"
       ],
       "Wednesday": [
@@ -5042,6 +4673,7 @@
       ],
       "Thursday": [
         "08:00-09:00",
+        "11:00-12:00",
         "12:00-01:00",
         "04:00-05:00"
       ],
@@ -5053,7 +4685,7 @@
         "04:00-05:00"
       ]
     },
-    "totalClasses": 21
+    "totalClasses": 18
   },
   {
     "id": "GLA124207",
@@ -5081,14 +4713,6 @@
           "section": "2DMB",
           "batch": "2DMB2",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "03:00-04:00",
-          "class": "Sec 2DMB1 (Academic Lecture)",
-          "subjectName": "Sec 2DMB1 (Academic Lecture)",
-          "room": "228",
-          "section": "2DMB1",
-          "type": "Class / Lab"
         },
         {
           "time": "08:00-09:00",
@@ -5127,14 +4751,6 @@
           "section": "2D",
           "batch": "2D2",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "09:00-10:00",
-          "class": "Sec 2D2 (Academic Lecture)",
-          "subjectName": "Sec 2D2 (Academic Lecture)",
-          "room": "228",
-          "section": "2D2",
-          "type": "Class / Lab"
         }
       ],
       "Wednesday": [
@@ -5149,11 +4765,12 @@
         },
         {
           "time": "03:00-04:00",
-          "class": "Sec 2DS2 (Academic Lecture)",
-          "subjectName": "Sec 2DS2 (Academic Lecture)",
-          "room": "228",
-          "section": "2DS2",
-          "type": "Class / Lab"
+          "class": "Sec 2DS [2A1] (Operating Systems Lab)",
+          "subjectName": "Sec 2DS (Operating Systems Lab)",
+          "room": "LAB 335",
+          "section": "2DS",
+          "batch": "2A1",
+          "type": "Theory / Lab"
         },
         {
           "time": "09:00-10:00",
@@ -5185,6 +4802,15 @@
           "type": "Theory / Lab"
         },
         {
+          "time": "03:00-04:00",
+          "class": "Sec 2DS [2A2] (Operating Systems Lab)",
+          "subjectName": "Sec 2DS (Operating Systems Lab)",
+          "room": "LAB 335",
+          "section": "2DS",
+          "batch": "2A2",
+          "type": "Theory / Lab"
+        },
+        {
           "time": "08:00-09:00",
           "class": "Sec 2DMA [2DMA1] (Operating Systems Lab)",
           "subjectName": "Sec 2DMA (Operating Systems Lab)",
@@ -5201,14 +4827,6 @@
           "section": "2DMA",
           "batch": "2DMA2",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "09:00-10:00",
-          "class": "Sec 2DMA1 (Academic Lecture)",
-          "subjectName": "Sec 2DMA1 (Academic Lecture)",
-          "room": "228",
-          "section": "2DMA1",
-          "type": "Class / Lab"
         },
         {
           "time": "10:00-11:00",
@@ -5229,14 +4847,6 @@
           "section": "2D",
           "batch": "2D1",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "03:00-04:00",
-          "class": "Sec 2D1 (Academic Lecture)",
-          "subjectName": "Sec 2D1 (Academic Lecture)",
-          "room": "228",
-          "section": "2D1",
-          "type": "Class / Lab"
         },
         {
           "time": "08:00-09:00",
@@ -5281,9 +4891,11 @@
         "10:00-11:00",
         "11:00-12:00",
         "12:00-01:00",
+        "03:00-04:00",
         "04:00-05:00"
       ],
       "Tuesday": [
+        "09:00-10:00",
         "10:00-11:00",
         "11:00-12:00",
         "12:00-01:00",
@@ -5297,18 +4909,19 @@
         "04:00-05:00"
       ],
       "Thursday": [
+        "09:00-10:00",
         "11:00-12:00",
         "12:00-01:00",
-        "03:00-04:00",
         "04:00-05:00"
       ],
       "Friday": [
         "10:00-11:00",
         "12:00-01:00",
+        "03:00-04:00",
         "04:00-05:00"
       ]
     },
-    "totalClasses": 23
+    "totalClasses": 20
   },
   {
     "id": "GLA125222",
@@ -5329,14 +4942,6 @@
           "type": "Theory / Lab"
         },
         {
-          "time": "03:00-04:00",
-          "class": "Sec 2A2 (Academic Lecture)",
-          "subjectName": "Sec 2A2 (Academic Lecture)",
-          "room": "233",
-          "section": "2A2",
-          "type": "Class / Lab"
-        },
-        {
           "time": "10:00-11:00",
           "class": "Sec 3H (Soft Computing)",
           "subjectName": "Sec 3H (Soft Computing)",
@@ -5386,14 +4991,6 @@
       ],
       "Wednesday": [
         {
-          "time": "01:00-02:00",
-          "class": "Sec 2A2 (Academic Lecture)",
-          "subjectName": "Sec 2A2 (Academic Lecture)",
-          "room": "233",
-          "section": "2A2",
-          "type": "Class / Lab"
-        },
-        {
           "time": "08:00-09:00",
           "class": "Sec 2A [2A1] (Programming in Java Lab)",
           "subjectName": "Sec 2A (Programming in Java Lab)",
@@ -5410,14 +5007,6 @@
           "section": "3F",
           "batch": "",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "12:00-01:00",
-          "class": "Sec 2A2 (Academic Lecture)",
-          "subjectName": "Sec 2A2 (Academic Lecture)",
-          "room": "233",
-          "section": "2A2",
-          "type": "Class / Lab"
         }
       ],
       "Thursday": [
@@ -5469,14 +5058,6 @@
           "type": "Theory / Lab"
         },
         {
-          "time": "03:00-04:00",
-          "class": "Sec 2A2 (Academic Lecture)",
-          "subjectName": "Sec 2A2 (Academic Lecture)",
-          "room": "233",
-          "section": "2A2",
-          "type": "Class / Lab"
-        },
-        {
           "time": "10:00-11:00",
           "class": "Sec 3F (Soft Computing)",
           "subjectName": "Sec 3F (Soft Computing)",
@@ -5519,6 +5100,7 @@
         "08:00-09:00",
         "09:00-10:00",
         "11:00-12:00",
+        "03:00-04:00",
         "04:00-05:00"
       ],
       "Tuesday": [
@@ -5531,6 +5113,7 @@
       "Wednesday": [
         "09:00-10:00",
         "11:00-12:00",
+        "12:00-01:00",
         "02:00-03:00",
         "03:00-04:00",
         "04:00-05:00"
@@ -5545,10 +5128,11 @@
       "Friday": [
         "08:00-09:00",
         "09:00-10:00",
+        "03:00-04:00",
         "04:00-05:00"
       ]
     },
-    "totalClasses": 21
+    "totalClasses": 17
   },
   {
     "id": "GLA121233",
@@ -5576,14 +5160,6 @@
           "section": "1B",
           "batch": "1B2",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "03:00-04:00",
-          "class": "Sec 1B2 (Academic Lecture)",
-          "subjectName": "Sec 1B2 (Academic Lecture)",
-          "room": "125",
-          "section": "1B2",
-          "type": "Class / Lab"
         },
         {
           "time": "10:00-11:00",
@@ -5640,25 +5216,9 @@
           "section": "1AIMLA",
           "batch": "1AIML2",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "11:00-12:00",
-          "class": "Sec 1AIML2 (Academic Lecture)",
-          "subjectName": "Sec 1AIML2 (Academic Lecture)",
-          "room": "124",
-          "section": "1AIML2",
-          "type": "Class / Lab"
         }
       ],
       "Wednesday": [
-        {
-          "time": "01:00-02:00",
-          "class": "Sec 1B2 (Academic Lecture)",
-          "subjectName": "Sec 1B2 (Academic Lecture)",
-          "room": "125",
-          "section": "1B2",
-          "type": "Class / Lab"
-        },
         {
           "time": "02:00-03:00",
           "class": "Sec 3E (Technical Skills-I  (Java & Oops concept))",
@@ -5745,14 +5305,6 @@
           "type": "Theory / Lab"
         },
         {
-          "time": "11:00-12:00",
-          "class": "Sec 1AIML2 (Academic Lecture)",
-          "subjectName": "Sec 1AIML2 (Academic Lecture)",
-          "room": "124",
-          "section": "1AIML2",
-          "type": "Class / Lab"
-        },
-        {
           "time": "12:00-01:00",
           "class": "Sec 3F (Technical Skills-I  (Java & Oops concept))",
           "subjectName": "Sec 3F (Technical Skills-I  (Java & Oops concept))",
@@ -5767,11 +5319,13 @@
       "Monday": [
         "08:00-09:00",
         "09:00-10:00",
+        "03:00-04:00",
         "04:00-05:00"
       ],
       "Tuesday": [
         "08:00-09:00",
         "09:00-10:00",
+        "11:00-12:00",
         "12:00-01:00",
         "03:00-04:00"
       ],
@@ -5793,11 +5347,12 @@
       "Friday": [
         "08:00-09:00",
         "09:00-10:00",
+        "11:00-12:00",
         "03:00-04:00",
         "04:00-05:00"
       ]
     },
-    "totalClasses": 22
+    "totalClasses": 18
   },
   {
     "id": "GLA126001",
@@ -5809,24 +5364,6 @@
     "schedule": {
       "Monday": [
         {
-          "time": "03:00-04:00",
-          "class": "Sec 2D (IoT & Robotics)",
-          "subjectName": "Sec 2D (IoT & Robotics)",
-          "room": "228",
-          "section": "2D",
-          "batch": "",
-          "type": "Theory / Lab"
-        },
-        {
-          "time": "08:00-09:00",
-          "class": "Sec 2DS (IoT & Robotics)",
-          "subjectName": "Sec 2DS (IoT & Robotics)",
-          "room": "326",
-          "section": "2DS",
-          "batch": "",
-          "type": "Theory / Lab"
-        },
-        {
           "time": "08:00-09:00",
           "class": "Sec 2B (Group Discussion & Pesonal Interview)",
           "subjectName": "Sec 2B (Group Discussion & Pesonal Interview)",
@@ -5834,77 +5371,15 @@
           "section": "2B",
           "batch": "",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "09:00-10:00",
-          "class": "Sec 2C (IoT & Robotics)",
-          "subjectName": "Sec 2C (IoT & Robotics)",
-          "room": "226",
-          "section": "2C",
-          "batch": "",
-          "type": "Theory / Lab"
-        },
-        {
-          "time": "11:00-12:00",
-          "class": "Sec 3C (Academic Lecture)",
-          "subjectName": "Sec 3C (Academic Lecture)",
-          "room": "525",
-          "section": "3C",
-          "type": "Class / Lab"
         }
       ],
       "Tuesday": [
-        {
-          "time": "01:00-02:00",
-          "class": "Sec 2B (IoT & Robotics)",
-          "subjectName": "Sec 2B (IoT & Robotics)",
-          "room": "225",
-          "section": "2B",
-          "batch": "",
-          "type": "Theory / Lab"
-        },
-        {
-          "time": "03:00-04:00",
-          "class": "Sec 2C (IoT & Robotics)",
-          "subjectName": "Sec 2C (IoT & Robotics)",
-          "room": "226",
-          "section": "2C",
-          "batch": "",
-          "type": "Theory / Lab"
-        },
-        {
-          "time": "08:00-09:00",
-          "class": "Sec 2A (IoT & Robotics)",
-          "subjectName": "Sec 2A (IoT & Robotics)",
-          "room": "233",
-          "section": "2A",
-          "batch": "",
-          "type": "Theory / Lab"
-        },
         {
           "time": "08:00-09:00",
           "class": "Sec 2E (Group Discussion & Pesonal Interview)",
           "subjectName": "Sec 2E (Group Discussion & Pesonal Interview)",
           "room": "232",
           "section": "2E",
-          "batch": "",
-          "type": "Theory / Lab"
-        },
-        {
-          "time": "09:00-10:00",
-          "class": "Sec 2DS (IoT & Robotics)",
-          "subjectName": "Sec 2DS (IoT & Robotics)",
-          "room": "326",
-          "section": "2DS",
-          "batch": "",
-          "type": "Theory / Lab"
-        },
-        {
-          "time": "10:00-11:00",
-          "class": "Sec 2D (IoT & Robotics)",
-          "subjectName": "Sec 2D (IoT & Robotics)",
-          "room": "228",
-          "section": "2D",
           "batch": "",
           "type": "Theory / Lab"
         },
@@ -5920,41 +5395,6 @@
       ],
       "Wednesday": [
         {
-          "time": "02:00-03:00",
-          "class": "Sec 2A (IoT & Robotics)",
-          "subjectName": "Sec 2A (IoT & Robotics)",
-          "room": "233",
-          "section": "2A",
-          "batch": "",
-          "type": "Theory / Lab"
-        },
-        {
-          "time": "03:00-04:00",
-          "class": "Sec 3A (Academic Lecture)",
-          "subjectName": "Sec 3A (Academic Lecture)",
-          "room": "426",
-          "section": "3A",
-          "type": "Class / Lab"
-        },
-        {
-          "time": "08:00-09:00",
-          "class": "Sec 2B (IoT & Robotics)",
-          "subjectName": "Sec 2B (IoT & Robotics)",
-          "room": "225",
-          "section": "2B",
-          "batch": "",
-          "type": "Theory / Lab"
-        },
-        {
-          "time": "09:00-10:00",
-          "class": "Sec 2DS (IoT & Robotics)",
-          "subjectName": "Sec 2DS (IoT & Robotics)",
-          "room": "326",
-          "section": "2DS",
-          "batch": "",
-          "type": "Theory / Lab"
-        },
-        {
           "time": "09:00-10:00",
           "class": "Sec 2C (Group Discussion & Pesonal Interview)",
           "subjectName": "Sec 2C (Group Discussion & Pesonal Interview)",
@@ -5962,99 +5402,44 @@
           "section": "2C",
           "batch": "",
           "type": "Theory / Lab"
-        },
-        {
-          "time": "10:00-11:00",
-          "class": "Sec 3G (Academic Lecture)",
-          "subjectName": "Sec 3G (Academic Lecture)",
-          "room": "524",
-          "section": "3G",
-          "type": "Class / Lab"
-        },
-        {
-          "time": "11:00-12:00",
-          "class": "Sec 3F (Academic Lecture)",
-          "subjectName": "Sec 3F (Academic Lecture)",
-          "room": "533",
-          "section": "3F",
-          "type": "Class / Lab"
         }
       ],
-      "Thursday": [
-        {
-          "time": "09:00-10:00",
-          "class": "Sec 2B (IoT & Robotics)",
-          "subjectName": "Sec 2B (IoT & Robotics)",
-          "room": "225",
-          "section": "2B",
-          "batch": "",
-          "type": "Theory / Lab"
-        },
-        {
-          "time": "10:00-11:00",
-          "class": "Sec 2C (IoT & Robotics)",
-          "subjectName": "Sec 2C (IoT & Robotics)",
-          "room": "226",
-          "section": "2C",
-          "batch": "",
-          "type": "Theory / Lab"
-        },
-        {
-          "time": "11:00-12:00",
-          "class": "Sec 2D (IoT & Robotics)",
-          "subjectName": "Sec 2D (IoT & Robotics)",
-          "room": "228",
-          "section": "2D",
-          "batch": "",
-          "type": "Theory / Lab"
-        },
-        {
-          "time": "12:00-01:00",
-          "class": "Sec 3E (Academic Lecture)",
-          "subjectName": "Sec 3E (Academic Lecture)",
-          "room": "529",
-          "section": "3E",
-          "type": "Class / Lab"
-        }
-      ],
-      "Friday": [
-        {
-          "time": "10:00-11:00",
-          "class": "Sec 2A (Academic Lecture)",
-          "subjectName": "Sec 2A (Academic Lecture)",
-          "room": "233",
-          "section": "2A",
-          "type": "Class / Lab"
-        },
-        {
-          "time": "11:00-12:00",
-          "class": "Sec 2A (IoT & Robotics)",
-          "subjectName": "Sec 2A (IoT & Robotics)",
-          "room": "233",
-          "section": "2A",
-          "batch": "",
-          "type": "Theory / Lab"
-        }
-      ]
+      "Thursday": [],
+      "Friday": []
     },
     "freeSlots": {
       "Monday": [
+        "09:00-10:00",
         "10:00-11:00",
+        "11:00-12:00",
         "12:00-01:00",
         "02:00-03:00",
+        "03:00-04:00",
         "04:00-05:00"
       ],
       "Tuesday": [
+        "09:00-10:00",
+        "10:00-11:00",
         "11:00-12:00",
         "02:00-03:00",
+        "03:00-04:00",
         "04:00-05:00"
       ],
       "Wednesday": [
+        "08:00-09:00",
+        "10:00-11:00",
+        "11:00-12:00",
         "12:00-01:00",
+        "02:00-03:00",
+        "03:00-04:00",
         "04:00-05:00"
       ],
       "Thursday": [
         "08:00-09:00",
+        "09:00-10:00",
+        "10:00-11:00",
+        "11:00-12:00",
+        "12:00-01:00",
         "02:00-03:00",
         "03:00-04:00",
         "04:00-05:00"
@@ -6062,12 +5447,14 @@
       "Friday": [
         "08:00-09:00",
         "09:00-10:00",
+        "10:00-11:00",
+        "11:00-12:00",
         "12:00-01:00",
         "02:00-03:00",
         "03:00-04:00",
         "04:00-05:00"
       ]
     },
-    "totalClasses": 25
+    "totalClasses": 4
   }
 ]

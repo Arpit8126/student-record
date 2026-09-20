@@ -392,7 +392,7 @@
   },
   "2DS": {
     "section": "2DS",
-    "sectionLabel": "2DS",
+    "sectionLabel": "Section: 2DS",
     "year": "2nd Year",
     "specialization": "Data Science",
     "semester": "III",
@@ -407,7 +407,6 @@
           "batch": "",
           "room": "326",
           "faculty": "Mr Priyansh Goyal",
-          "raw": "BCDO0004\n326",
           "section": "2DS"
         },
         {
@@ -417,7 +416,6 @@
           "batch": "",
           "room": "326",
           "faculty": "Dr Abdul Kayoom",
-          "raw": "BELA 0007       326",
           "section": "2DS"
         },
         {
@@ -427,7 +425,6 @@
           "batch": "",
           "room": "326",
           "faculty": "Dr. Preeti verma",
-          "raw": "BEDO 0003           326",
           "section": "2DS"
         },
         {
@@ -436,8 +433,7 @@
           "subjectName": "Predictive Modelling and Data Science-II",
           "batch": "",
           "room": "326",
-          "faculty": "Mr. DP Yadav",
-          "raw": "BCAC0106\n326",
+          "faculty": "Dr. Dhirendra Prasad Yadav",
           "section": "2DS"
         }
       ],
@@ -449,7 +445,6 @@
           "batch": "",
           "room": "326",
           "faculty": "Mr Priyansh Goyal",
-          "raw": "BCDO0004\n326",
           "section": "2DS"
         },
         {
@@ -459,7 +454,6 @@
           "batch": "",
           "room": "326",
           "faculty": "Mr Paresh Sharma",
-          "raw": "BTDE0010        326",
           "section": "2DS"
         },
         {
@@ -469,7 +463,6 @@
           "batch": "",
           "room": "326",
           "faculty": "Dr Anil Kumar",
-          "raw": "BCAC0022\n326",
           "section": "2DS"
         },
         {
@@ -479,7 +472,6 @@
           "batch": "",
           "room": "326",
           "faculty": "Mr. QUAZI ZIAUDDIN",
-          "raw": "PVRH0001\n326",
           "section": "2DS"
         },
         {
@@ -489,7 +481,6 @@
           "batch": "",
           "room": "326",
           "faculty": "Mr. Ayush Gupta",
-          "raw": "PQRH0001\n326",
           "section": "2DS"
         },
         {
@@ -499,7 +490,6 @@
           "batch": "",
           "room": "326",
           "faculty": "Dr. Preeti verma",
-          "raw": "BEDO 0003           326",
           "section": "2DS"
         }
       ],
@@ -511,7 +501,6 @@
           "batch": "",
           "room": "326",
           "faculty": "Mr Priyansh Goyal",
-          "raw": "BCDO0004\n326",
           "section": "2DS"
         },
         {
@@ -521,7 +510,6 @@
           "batch": "",
           "room": "326",
           "faculty": "Dr Abdul Kayoom",
-          "raw": "BELA 0007       326",
           "section": "2DS"
         },
         {
@@ -531,7 +519,6 @@
           "batch": "",
           "room": "326",
           "faculty": "Dr Anil Kumar",
-          "raw": "BCAC0022\n326",
           "section": "2DS"
         },
         {
@@ -541,7 +528,6 @@
           "batch": "",
           "room": "326",
           "faculty": "Mr Paresh Sharma",
-          "raw": "BTDE0010        326",
           "section": "2DS"
         },
         {
@@ -550,8 +536,7 @@
           "subjectName": "Predictive Modelling and Data Science-II Lab",
           "batch": "2A2",
           "room": "326",
-          "faculty": "A1:Mr. DP Yadav.A2: Mr. DP Yadav",
-          "raw": "BCAC0187/2A2/326",
+          "faculty": "Dr. Dhirendra Prasad Yadav",
           "section": "2DS"
         },
         {
@@ -560,8 +545,25 @@
           "subjectName": "Operating Systems Lab",
           "batch": "2A1",
           "room": "LAB 335",
-          "faculty": "A1: Ms Roshni Patoa , A2: Mr Ashish Kumar",
-          "raw": "BCAC0818/2A1/LAB 335",
+          "faculty": "Ms Roshni Patoa / Mr Ashish Kumar",
+          "section": "2DS"
+        },
+        {
+          "time": "03:00-04:00",
+          "subjectCode": "BCAC0187",
+          "subjectName": "Predictive Modelling and Data Science-II Lab",
+          "batch": "2A2",
+          "room": "326",
+          "faculty": "Dr. Dhirendra Prasad Yadav",
+          "section": "2DS"
+        },
+        {
+          "time": "03:00-04:00",
+          "subjectCode": "BCAC0818",
+          "subjectName": "Operating Systems Lab",
+          "batch": "2A1",
+          "room": "LAB 335",
+          "faculty": "Ms Roshni Patoa / Mr Ashish Kumar",
           "section": "2DS"
         }
       ],
@@ -572,8 +574,7 @@
           "subjectName": "Predictive Modelling and Data Science-II",
           "batch": "",
           "room": "326",
-          "faculty": "Mr. DP Yadav",
-          "raw": "BCAC0106\n326",
+          "faculty": "Dr. Dhirendra Prasad Yadav",
           "section": "2DS"
         },
         {
@@ -583,7 +584,6 @@
           "batch": "",
           "room": "326",
           "faculty": "Mr Paresh Sharma",
-          "raw": "BTDE0010        326",
           "section": "2DS"
         },
         {
@@ -593,7 +593,6 @@
           "batch": "",
           "room": "326",
           "faculty": "Dr Anil Kumar",
-          "raw": "BCAC0022\n326",
           "section": "2DS"
         },
         {
@@ -602,8 +601,7 @@
           "subjectName": "Predictive Modelling and Data Science-II Lab",
           "batch": "2A1",
           "room": "326",
-          "faculty": "A1:Mr. DP Yadav.A2: Mr. DP Yadav",
-          "raw": "BCAC0187/2A1/326",
+          "faculty": "Dr. Dhirendra Prasad Yadav",
           "section": "2DS"
         },
         {
@@ -612,8 +610,25 @@
           "subjectName": "Operating Systems Lab",
           "batch": "2A2",
           "room": "LAB 335",
-          "faculty": "A1: Ms Roshni Patoa , A2: Mr Ashish Kumar",
-          "raw": "BCAC0818/2A2/LAB 335",
+          "faculty": "Ms Roshni Patoa / Mr Ashish Kumar",
+          "section": "2DS"
+        },
+        {
+          "time": "03:00-04:00",
+          "subjectCode": "BCAC0187",
+          "subjectName": "Predictive Modelling and Data Science-II Lab",
+          "batch": "2A1",
+          "room": "326",
+          "faculty": "Dr. Dhirendra Prasad Yadav",
+          "section": "2DS"
+        },
+        {
+          "time": "03:00-04:00",
+          "subjectCode": "BCAC0818",
+          "subjectName": "Operating Systems Lab",
+          "batch": "2A2",
+          "room": "LAB 335",
+          "faculty": "Ms Roshni Patoa / Mr Ashish Kumar",
           "section": "2DS"
         }
       ],
@@ -621,11 +636,10 @@
         {
           "time": "08:00-09:00",
           "subjectCode": "PGDH0001",
-          "subjectName": "Group Discussion & Pesonal Interview",
+          "subjectName": "Group Discussion & Personal Interview",
           "batch": "",
           "room": "326",
-          "faculty": "Ms anjali mehra",
-          "raw": "PGDH0001\n326",
+          "faculty": "Ms Anjali Mehra",
           "section": "2DS"
         },
         {
@@ -635,7 +649,6 @@
           "batch": "",
           "room": "326",
           "faculty": "Mr. Ayush Gupta",
-          "raw": "PQRH0001\n326",
           "section": "2DS"
         },
         {
@@ -644,8 +657,7 @@
           "subjectName": "Predictive Modelling and Data Science-II",
           "batch": "",
           "room": "326",
-          "faculty": "Mr. DP Yadav",
-          "raw": "BCAC0106\n326",
+          "faculty": "Dr. Dhirendra Prasad Yadav",
           "section": "2DS"
         },
         {
@@ -655,7 +667,6 @@
           "batch": "",
           "room": "326",
           "faculty": "Mr Paresh Sharma",
-          "raw": "BTDE0010        326",
           "section": "2DS"
         },
         {
@@ -665,127 +676,6 @@
           "batch": "",
           "room": "326",
           "faculty": "Dr Anil Kumar",
-          "raw": "BCAC0022\n326",
-          "section": "2DS"
-        },
-        {
-          "time": "08:00-09:00",
-          "subjectCode": "CODE",
-          "subjectName": "Code",
-          "batch": "",
-          "room": "326",
-          "faculty": "Assigned Faculty",
-          "raw": "Code",
-          "section": "2DS"
-        },
-        {
-          "time": "09:00-10:00",
-          "subjectCode": "SUBJECTNAME",
-          "subjectName": "Subject Name",
-          "batch": "",
-          "room": "326",
-          "faculty": "Assigned Faculty",
-          "raw": "Subject Name",
-          "section": "2DS"
-        },
-        {
-          "time": "12:00-01:00",
-          "subjectCode": "LTP",
-          "subjectName": "L    T    P",
-          "batch": "",
-          "room": "326",
-          "faculty": "Assigned Faculty",
-          "raw": "L    T    P",
-          "section": "2DS"
-        },
-        {
-          "time": "01:00-02:00",
-          "subjectCode": "FACULTY",
-          "subjectName": "Faculty",
-          "batch": "",
-          "room": "326",
-          "faculty": "Assigned Faculty",
-          "raw": "Faculty",
-          "section": "2DS"
-        },
-        {
-          "time": "08:00-09:00",
-          "subjectCode": "BCAC0022",
-          "subjectName": "Operating Systems",
-          "batch": "",
-          "room": "326",
-          "faculty": "Dr Anil Kumar",
-          "raw": "BCAC0022",
-          "section": "2DS"
-        },
-        {
-          "time": "09:00-10:00",
-          "subjectCode": "OPERATINGSYSTEMS",
-          "subjectName": "Operating Systems",
-          "batch": "",
-          "room": "326",
-          "faculty": "Assigned Faculty",
-          "raw": "Operating Systems",
-          "section": "2DS"
-        },
-        {
-          "time": "12:00-01:00",
-          "subjectCode": "400",
-          "subjectName": "4   0    0",
-          "batch": "",
-          "room": "326",
-          "faculty": "Assigned Faculty",
-          "raw": "4   0    0",
-          "section": "2DS"
-        },
-        {
-          "time": "01:00-02:00",
-          "subjectCode": "DRANILKUMAR",
-          "subjectName": "Dr Anil Kumar",
-          "batch": "",
-          "room": "326",
-          "faculty": "Assigned Faculty",
-          "raw": "Dr Anil Kumar",
-          "section": "2DS"
-        },
-        {
-          "time": "08:00-09:00",
-          "subjectCode": "BCAC0106",
-          "subjectName": "Predictive Modelling and Data Science-II",
-          "batch": "",
-          "room": "326",
-          "faculty": "Mr. DP Yadav",
-          "raw": "BCAC0106",
-          "section": "2DS"
-        },
-        {
-          "time": "09:00-10:00",
-          "subjectCode": "PREDICTIVEMODELLINGANDDATASCIENCE-II",
-          "subjectName": "Predictive Modelling and Data Science-II",
-          "batch": "",
-          "room": "326",
-          "faculty": "Assigned Faculty",
-          "raw": "Predictive Modelling and Data Science-II",
-          "section": "2DS"
-        },
-        {
-          "time": "12:00-01:00",
-          "subjectCode": "200",
-          "subjectName": "2    0    0",
-          "batch": "",
-          "room": "326",
-          "faculty": "Assigned Faculty",
-          "raw": "2    0    0",
-          "section": "2DS"
-        },
-        {
-          "time": "01:00-02:00",
-          "subjectCode": "MR.DPYADAV",
-          "subjectName": "Mr. DP Yadav",
-          "batch": "",
-          "room": "326",
-          "faculty": "Assigned Faculty",
-          "raw": "Mr. DP Yadav",
           "section": "2DS"
         }
       ]

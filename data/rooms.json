@@ -545,25 +545,29 @@
         "time": "08:00-09:00",
         "section": "2DS",
         "subject": "IoT & Robotics",
-        "faculty": "Mr Priyansh Goyal"
+        "faculty": "Mr Priyansh Goyal",
+        "batch": ""
       },
       {
         "time": "10:00-11:00",
         "section": "2DS",
         "subject": "Technical Writing",
-        "faculty": "Dr Abdul Kayoom"
+        "faculty": "Dr Abdul Kayoom",
+        "batch": ""
       },
       {
         "time": "11:00-12:00",
         "section": "2DS",
         "subject": "Social Responsibility and Community Engagement",
-        "faculty": "Dr. Preeti verma"
+        "faculty": "Dr. Preeti verma",
+        "batch": ""
       },
       {
         "time": "01:00-02:00",
         "section": "2DS",
         "subject": "Predictive Modelling and Data Science-II",
-        "faculty": "Mr. DP Yadav"
+        "faculty": "Dr. Dhirendra Prasad Yadav",
+        "batch": ""
       }
     ],
     "Tuesday": [
@@ -571,37 +575,43 @@
         "time": "09:00-10:00",
         "section": "2DS",
         "subject": "IoT & Robotics",
-        "faculty": "Mr Priyansh Goyal"
+        "faculty": "Mr Priyansh Goyal",
+        "batch": ""
       },
       {
         "time": "10:00-11:00",
         "section": "2DS",
         "subject": "Basic Competitive Programming",
-        "faculty": "Mr Paresh Sharma"
+        "faculty": "Mr Paresh Sharma",
+        "batch": ""
       },
       {
         "time": "11:00-12:00",
         "section": "2DS",
         "subject": "Operating Systems",
-        "faculty": "Dr Anil Kumar"
+        "faculty": "Dr Anil Kumar",
+        "batch": ""
       },
       {
         "time": "01:00-02:00",
         "section": "2DS",
         "subject": "Verbal Ability",
-        "faculty": "Mr. QUAZI ZIAUDDIN"
+        "faculty": "Mr. QUAZI ZIAUDDIN",
+        "batch": ""
       },
       {
         "time": "02:00-03:00",
         "section": "2DS",
         "subject": "Quantitative Aptitude",
-        "faculty": "Mr. Ayush Gupta"
+        "faculty": "Mr. Ayush Gupta",
+        "batch": ""
       },
       {
         "time": "03:00-04:00",
         "section": "2DS",
         "subject": "Social Responsibility and Community Engagement",
-        "faculty": "Dr. Preeti verma"
+        "faculty": "Dr. Preeti verma",
+        "batch": ""
       }
     ],
     "Wednesday": [
@@ -609,31 +619,43 @@
         "time": "09:00-10:00",
         "section": "2DS",
         "subject": "IoT & Robotics",
-        "faculty": "Mr Priyansh Goyal"
+        "faculty": "Mr Priyansh Goyal",
+        "batch": ""
       },
       {
         "time": "10:00-11:00",
         "section": "2DS",
         "subject": "Technical Writing",
-        "faculty": "Dr Abdul Kayoom"
+        "faculty": "Dr Abdul Kayoom",
+        "batch": ""
       },
       {
         "time": "11:00-12:00",
         "section": "2DS",
         "subject": "Operating Systems",
-        "faculty": "Dr Anil Kumar"
+        "faculty": "Dr Anil Kumar",
+        "batch": ""
       },
       {
         "time": "01:00-02:00",
         "section": "2DS",
         "subject": "Basic Competitive Programming",
-        "faculty": "Mr Paresh Sharma"
+        "faculty": "Mr Paresh Sharma",
+        "batch": ""
       },
       {
         "time": "02:00-03:00",
         "section": "2DS",
         "subject": "Predictive Modelling and Data Science-II Lab",
-        "faculty": "A1:Mr. DP Yadav.A2: Mr. DP Yadav"
+        "faculty": "Dr. Dhirendra Prasad Yadav",
+        "batch": "2A2"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "2DS",
+        "subject": "Predictive Modelling and Data Science-II Lab",
+        "faculty": "Dr. Dhirendra Prasad Yadav",
+        "batch": "2A2"
       }
     ],
     "Thursday": [
@@ -641,57 +663,73 @@
         "time": "10:00-11:00",
         "section": "2DS",
         "subject": "Predictive Modelling and Data Science-II",
-        "faculty": "Mr. DP Yadav"
+        "faculty": "Dr. Dhirendra Prasad Yadav",
+        "batch": ""
       },
       {
         "time": "11:00-12:00",
         "section": "2DS",
         "subject": "Basic Competitive Programming",
-        "faculty": "Mr Paresh Sharma"
+        "faculty": "Mr Paresh Sharma",
+        "batch": ""
       },
       {
         "time": "01:00-02:00",
         "section": "2DS",
         "subject": "Operating Systems",
-        "faculty": "Dr Anil Kumar"
+        "faculty": "Dr Anil Kumar",
+        "batch": ""
       },
       {
         "time": "02:00-03:00",
         "section": "2DS",
         "subject": "Predictive Modelling and Data Science-II Lab",
-        "faculty": "A1:Mr. DP Yadav.A2: Mr. DP Yadav"
+        "faculty": "Dr. Dhirendra Prasad Yadav",
+        "batch": "2A1"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "2DS",
+        "subject": "Predictive Modelling and Data Science-II Lab",
+        "faculty": "Dr. Dhirendra Prasad Yadav",
+        "batch": "2A1"
       }
     ],
     "Friday": [
       {
         "time": "08:00-09:00",
         "section": "2DS",
-        "subject": "Group Discussion & Pesonal Interview",
-        "faculty": "Ms anjali mehra"
+        "subject": "Group Discussion & Personal Interview",
+        "faculty": "Ms Anjali Mehra",
+        "batch": ""
       },
       {
         "time": "09:00-10:00",
         "section": "2DS",
         "subject": "Quantitative Aptitude",
-        "faculty": "Mr. Ayush Gupta"
+        "faculty": "Mr. Ayush Gupta",
+        "batch": ""
       },
       {
         "time": "10:00-11:00",
         "section": "2DS",
         "subject": "Predictive Modelling and Data Science-II",
-        "faculty": "Mr. DP Yadav"
+        "faculty": "Dr. Dhirendra Prasad Yadav",
+        "batch": ""
       },
       {
         "time": "11:00-12:00",
         "section": "2DS",
         "subject": "Basic Competitive Programming",
-        "faculty": "Mr Paresh Sharma"
+        "faculty": "Mr Paresh Sharma",
+        "batch": ""
       },
       {
         "time": "01:00-02:00",
         "section": "2DS",
         "subject": "Operating Systems",
-        "faculty": "Dr Anil Kumar"
+        "faculty": "Dr Anil Kumar",
+        "batch": ""
       }
     ]
   },
@@ -729,16 +767,18 @@
         "time": "02:00-03:00",
         "section": "2DS",
         "subject": "Operating Systems Lab",
-        "faculty": "A1: Ms Roshni Patoa , A2: Mr Ashish Kumar"
+        "faculty": "Ms Roshni Patoa / Mr Ashish Kumar",
+        "batch": "2A1"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "2DS",
+        "subject": "Operating Systems Lab",
+        "faculty": "Ms Roshni Patoa / Mr Ashish Kumar",
+        "batch": "2A1"
       }
     ],
     "Thursday": [
-      {
-        "time": "02:00-03:00",
-        "section": "2DS",
-        "subject": "Operating Systems Lab",
-        "faculty": "A1: Ms Roshni Patoa , A2: Mr Ashish Kumar"
-      },
       {
         "time": "10:00-11:00",
         "section": "1C",
@@ -750,6 +790,20 @@
         "section": "2C",
         "subject": "Programming in Java Lab",
         "faculty": "C1: Dr. Mayank Agrawal , C2: Mr. Jayati Krishna Goswami"
+      },
+      {
+        "time": "02:00-03:00",
+        "section": "2DS",
+        "subject": "Operating Systems Lab",
+        "faculty": "Ms Roshni Patoa / Mr Ashish Kumar",
+        "batch": "2A2"
+      },
+      {
+        "time": "03:00-04:00",
+        "section": "2DS",
+        "subject": "Operating Systems Lab",
+        "faculty": "Ms Roshni Patoa / Mr Ashish Kumar",
+        "batch": "2A2"
       }
     ],
     "Friday": [
