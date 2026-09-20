@@ -94,7 +94,8 @@ body {
 .mobile-only-action,
 .mobile-filter-btn,
 .mobile-filter-header,
-#applyBcaFiltersBtn {
+#applyBcaFiltersBtn,
+.mobile-tt-wizard {
   display: none !important;
 }
 
@@ -3191,27 +3192,524 @@ body {
   }
 
   /* Mobile Drilldown State Rules: Hide Hero Banners When Drilled Down */
-  .mobile-tt-schedule-state .section-hero,
   .mobile-faculty-show-details .section-hero,
   .mobile-rooms-details-state .section-hero {
     display: none !important;
   }
 
-  /* Mobile Timetable State Rules */
-  .mobile-tt-selector-state .timetable-controls-card {
-    display: block !important;
-  }
-  .mobile-tt-selector-state #ttHeaderCard,
-  .mobile-tt-selector-state #ttScheduleContainer {
+  /* Mobile Timetable Wizard Rules (Only active on mobile <= 768px) */
+  .timetable-controls-card {
     display: none !important;
+  }
+  #ttHeaderCard {
+    display: none !important;
+  }
+  #ttScheduleContainer {
+    display: none !important;
+  }
+  .mobile-tt-wizard {
+    display: flex !important;
+    flex-direction: column;
+    gap: 0.85rem;
+    width: 100%;
+    margin-bottom: 1.5rem;
   }
 
-  .mobile-tt-schedule-state .timetable-controls-card {
-    display: none !important;
+  /* Mobile Wizard Top Navigation Bar */
+  .mobile-wizard-top-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.4rem;
+    flex-wrap: wrap;
+    margin-bottom: 0.15rem;
   }
-  .mobile-tt-schedule-state #ttHeaderCard,
-  .mobile-tt-schedule-state #ttScheduleContainer {
-    display: block !important;
+
+  .mobile-wizard-btn-group {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    flex-wrap: wrap;
+  }
+
+  .mobile-wizard-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.45rem 0.75rem;
+    font-size: 0.78rem;
+    font-weight: 700;
+    border-radius: var(--radius-pill);
+    border: 1px solid var(--hairline);
+    background: var(--surface-card);
+    color: var(--ink);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    text-decoration: none;
+    box-shadow: var(--shadow-subtle);
+  }
+
+  .mobile-wizard-btn:active {
+    transform: scale(0.96);
+    background: var(--surface-strong);
+  }
+
+  .mobile-wizard-btn.btn-back-prev {
+    background: #eff6ff;
+    color: var(--primary);
+    border-color: #bfdbfe;
+  }
+
+  [data-theme="dark"] .mobile-wizard-btn.btn-back-prev {
+    background: rgba(0, 82, 255, 0.18);
+    color: #93c5fd;
+    border-color: rgba(0, 82, 255, 0.4);
+  }
+
+  .mobile-wizard-btn.btn-back-sec,
+  .mobile-wizard-btn.btn-back-year {
+    background: var(--surface-card);
+    color: var(--body);
+  }
+
+  .mobile-wizard-crumb-badge {
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 0.3rem 0.6rem;
+    border-radius: var(--radius-pill);
+    background: var(--surface-strong);
+    color: var(--body-strong);
+    white-space: nowrap;
+    margin-left: auto;
+  }
+
+  /* Mobile Wizard Main Cards */
+  .mobile-wizard-card {
+    background: var(--surface-card);
+    border: 1px solid var(--hairline);
+    border-radius: var(--radius-xl);
+    padding: 1.15rem;
+    box-shadow: var(--shadow-subtle);
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+  }
+
+  .mobile-wizard-prompt {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    margin-bottom: 0.2rem;
+  }
+
+  .mobile-wizard-prompt h3 {
+    font-family: var(--font-title);
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: var(--ink);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0;
+  }
+
+  .mobile-wizard-prompt p {
+    font-size: 0.8rem;
+    color: var(--muted);
+    margin: 0;
+  }
+
+  /* Step 1: Academic Year Cards */
+  .mobile-year-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .mobile-year-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 1.1rem;
+    background: var(--surface-soft);
+    border: 1.5px solid var(--hairline);
+    border-radius: var(--radius-lg);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    text-align: left;
+    width: 100%;
+  }
+
+  .mobile-year-card:active {
+    border-color: var(--primary);
+    background: var(--surface-card);
+    transform: scale(0.985);
+  }
+
+  .mobile-year-left {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+  }
+
+  .mobile-year-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: var(--radius-md);
+    background: linear-gradient(135deg, #0052ff 0%, #003ecc 100%);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.15rem;
+    flex-shrink: 0;
+    box-shadow: 0 4px 12px rgba(0, 82, 255, 0.25);
+  }
+
+  .mobile-year-info h4 {
+    font-family: var(--font-title);
+    font-size: 0.98rem;
+    font-weight: 800;
+    color: var(--ink);
+    margin: 0;
+  }
+
+  .mobile-year-specs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem;
+    margin-top: 0.3rem;
+  }
+
+  .mobile-spec-tag {
+    font-size: 0.68rem;
+    font-weight: 600;
+    padding: 0.15rem 0.45rem;
+    border-radius: var(--radius-pill);
+    background: var(--surface-strong);
+    color: var(--body);
+  }
+
+  .mobile-year-right {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .mobile-year-count-badge {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--primary);
+    background: #eff6ff;
+    padding: 0.25rem 0.55rem;
+    border-radius: var(--radius-pill);
+    white-space: nowrap;
+  }
+
+  [data-theme="dark"] .mobile-year-count-badge {
+    background: rgba(0, 82, 255, 0.2);
+    color: #93c5fd;
+  }
+
+  .mobile-year-right i {
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+
+  /* Step 2: Section Grid */
+  .mobile-sec-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.65rem;
+  }
+
+  .mobile-sec-card {
+    padding: 0.85rem;
+    background: var(--surface-soft);
+    border: 1.5px solid var(--hairline);
+    border-radius: var(--radius-lg);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    text-align: left;
+    width: 100%;
+  }
+
+  .mobile-sec-card:active {
+    border-color: var(--primary);
+    background: var(--surface-card);
+    transform: scale(0.98);
+  }
+
+  .mobile-sec-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.3rem;
+  }
+
+  .mobile-sec-badge {
+    font-family: var(--font-title);
+    font-size: 0.95rem;
+    font-weight: 800;
+    color: var(--ink);
+  }
+
+  .mobile-sec-spec-badge {
+    font-size: 0.68rem;
+    font-weight: 700;
+    padding: 0.15rem 0.45rem;
+    border-radius: var(--radius-xs);
+    white-space: nowrap;
+  }
+
+  .spec-badge-core { background: #e0f2fe; color: #0369a1; }
+  .spec-badge-ds { background: #fef3c7; color: #b45309; }
+  .spec-badge-aiml { background: #ede9fe; color: #6d28d9; }
+  .spec-badge-dm { background: #dcfce7; color: #15803d; }
+
+  [data-theme="dark"] .spec-badge-core { background: rgba(14, 165, 233, 0.2); color: #7dd3fc; }
+  [data-theme="dark"] .spec-badge-ds { background: rgba(245, 158, 11, 0.2); color: #fcd34d; }
+  [data-theme="dark"] .spec-badge-aiml { background: rgba(139, 92, 246, 0.2); color: #c4b5fd; }
+  [data-theme="dark"] .spec-badge-dm { background: rgba(34, 197, 94, 0.2); color: #86efac; }
+
+  .mobile-sec-advisor {
+    font-size: 0.72rem;
+    color: var(--muted);
+    margin-top: 0.15rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  /* Step 3: Date & Day Selection (Mutual Exclusivity) */
+  .mobile-selected-sec-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.75rem 0.9rem;
+    background: var(--surface-strong);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--hairline);
+  }
+
+  .mobile-sec-banner-left {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+
+  .mobile-sec-banner-left .sec-chip {
+    background: var(--primary);
+    color: #fff;
+    font-family: var(--font-title);
+    font-size: 0.85rem;
+    font-weight: 800;
+    padding: 0.3rem 0.6rem;
+    border-radius: var(--radius-md);
+  }
+
+  .mobile-sec-banner-left .sec-desc {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--ink);
+  }
+
+  .mobile-selection-modes {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+  }
+
+  .mobile-mode-card {
+    border: 1.5px solid var(--hairline);
+    border-radius: var(--radius-lg);
+    padding: 0.85rem;
+    background: var(--surface-soft);
+    transition: all var(--transition-fast);
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+
+  .mobile-mode-card.active {
+    border-color: var(--primary);
+    background: #f0f7ff;
+    box-shadow: 0 0 0 1px var(--primary);
+  }
+
+  [data-theme="dark"] .mobile-mode-card.active {
+    background: rgba(0, 82, 255, 0.1);
+    border-color: var(--primary);
+  }
+
+  .mobile-mode-header {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--ink);
+    cursor: pointer;
+  }
+
+  .mobile-mode-radio {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    border: 2px solid var(--muted-soft);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: all var(--transition-fast);
+  }
+
+  .mobile-mode-card.active .mobile-mode-radio {
+    border-color: var(--primary);
+    background: var(--primary);
+  }
+
+  .mobile-mode-radio::after {
+    content: '';
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #fff;
+    display: none;
+  }
+
+  .mobile-mode-card.active .mobile-mode-radio::after {
+    display: block;
+  }
+
+  .mobile-day-pills-row {
+    display: flex;
+    gap: 0.35rem;
+    flex-wrap: wrap;
+  }
+
+  .mobile-day-btn {
+    flex: 1 1 calc(33.33% - 0.35rem);
+    padding: 0.45rem 0.3rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-align: center;
+    border-radius: var(--radius-pill);
+    border: 1px solid var(--hairline);
+    background: var(--surface-card);
+    color: var(--ink);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+  }
+
+  .mobile-day-btn.active {
+    background: var(--primary) !important;
+    color: #fff !important;
+    border-color: var(--primary) !important;
+    font-weight: 700;
+  }
+
+  .mobile-all-days-btn {
+    width: 100%;
+    padding: 0.65rem 0.85rem;
+    border-radius: var(--radius-pill);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-align: center;
+    border: 1px solid var(--hairline);
+    background: var(--surface-card);
+    color: var(--ink);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+  }
+
+  .mobile-all-days-btn.active {
+    background: var(--primary) !important;
+    color: #fff !important;
+    border-color: var(--primary) !important;
+  }
+
+  .mobile-submit-tt-btn {
+    width: 100%;
+    height: 48px;
+    border-radius: var(--radius-pill);
+    background: linear-gradient(135deg, #0052ff 0%, #003ecc 100%);
+    color: #fff;
+    font-family: var(--font-title);
+    font-size: 0.95rem;
+    font-weight: 800;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 16px rgba(0, 82, 255, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    transition: all var(--transition-fast);
+    margin-top: 0.35rem;
+  }
+
+  .mobile-submit-tt-btn:active {
+    transform: scale(0.98);
+    box-shadow: 0 2px 8px rgba(0, 82, 255, 0.2);
+  }
+
+  /* Step 4: Schedule Container on Mobile */
+  .mobile-schedule-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+  }
+
+  .mobile-schedule-banner {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    padding: 0.9rem 1rem;
+    background: var(--surface-card);
+    border: 1px solid var(--hairline);
+    border-radius: var(--radius-lg);
+  }
+
+  .mobile-schedule-banner-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+  }
+
+  .mobile-schedule-banner-title {
+    font-family: var(--font-title);
+    font-size: 1rem;
+    font-weight: 800;
+    color: var(--ink);
+  }
+
+  .mobile-schedule-banner-active-day {
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.25rem 0.55rem;
+    border-radius: var(--radius-pill);
+    background: #eff6ff;
+    color: var(--primary);
+  }
+
+  [data-theme="dark"] .mobile-schedule-banner-active-day {
+    background: rgba(0, 82, 255, 0.2);
+    color: #93c5fd;
+  }
+
+  .mobile-schedule-banner-advisor {
+    font-size: 0.78rem;
+    color: var(--body);
   }
 
   /* Mobile Faculty State Rules */

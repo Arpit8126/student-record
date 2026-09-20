@@ -47,6 +47,16 @@
       selectedDate: ''
     },
 
+    // Mobile Timetable Wizard State (Mobile Only)
+    mobileTt: {
+      step: 1, // 1: Year selection, 2: Section selection, 3: Date/Day picker, 4: Timetable view
+      selectedYear: '1st Year',
+      selectedSection: null,
+      selectionMode: 'day', // 'date' | 'day' | 'all'
+      selectedDay: 'Monday',
+      selectedDate: ''
+    },
+
     // Faculty State
     facultyState: {
       searchTerm: '',
@@ -130,6 +140,7 @@
     ttActiveDayName: document.getElementById('ttActiveDayName'),
     mobileTtCurrentSec: document.getElementById('mobileTtCurrentSec'),
     ttScheduleContainer: document.getElementById('ttScheduleContainer'),
+    mobileTtWizard: document.getElementById('mobileTtWizard'),
     printTtBtn: document.getElementById('printTtBtn'),
 
     // Faculty Elements
@@ -339,10 +350,13 @@
     if (['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'].includes(currentDayName)) {
       state.tt.selectedDay = currentDayName;
       state.roomState.selectedDay = currentDayName;
+      state.mobileTt.selectedDay = currentDayName;
     } else {
       state.tt.selectedDay = 'Monday';
       state.roomState.selectedDay = 'Monday';
+      state.mobileTt.selectedDay = 'Monday';
     }
+    state.mobileTt.selectedDate = todayDateStr;
 
     // Time picker initial value
     if (DOM.roomTimePicker) {
@@ -841,17 +855,8 @@
     if (tabId === 'tab-bca3') {
       renderBCAResults();
     } else if (tabId === 'tab-timetable') {
-      if (ttPane) {
-        if (isMobile) {
-          // If a section is explicitly selected, show schedule, otherwise show selector
-          if (state.tt.selectedSection && state.tt.selectedSection !== 'ALL') {
-            ttPane.className = 'tab-pane active mobile-tt-schedule-state';
-          } else {
-            ttPane.className = 'tab-pane active mobile-tt-selector-state';
-          }
-        }
-      }
       renderTimetable();
+      renderMobileTtWizard();
     } else if (tabId === 'tab-faculty') {
       if (facPane && isMobile) {
         facPane.className = 'tab-pane active mobile-faculty-show-list';
@@ -1200,6 +1205,7 @@
   // TAB 2: CLASS TIMETABLE LOGIC
   // ==========================================================
   function renderTimetable() {
+    renderMobileTtWizard();
     if (!DOM.ttScheduleContainer) return;
     const secKey = state.tt.selectedSection;
     const targetDay = state.tt.selectedDay;
@@ -1410,6 +1416,402 @@
     state.tt.selectedSection = secCode;
     if (DOM.ttSectionSelect) DOM.ttSectionSelect.value = secCode;
     renderTimetable();
+    smoothScrollToNav(true);
+  };
+
+  // ==========================================================
+  // MOBILE TIMETABLE STEP-BY-STEP WIZARD (MOBILE VIEW ONLY)
+  // ==========================================================
+  function renderMobileTtWizard() {
+    if (!DOM.mobileTtWizard) return;
+    const step = state.mobileTt.step || 1;
+
+    if (step === 1) {
+      renderMobileTtStep1();
+    } else if (step === 2) {
+      renderMobileTtStep2();
+    } else if (step === 3) {
+      renderMobileTtStep3();
+    } else if (step === 4) {
+      renderMobileTtStep4();
+    }
+  }
+
+  function renderMobileTtStep1() {
+    if (!DOM.mobileTtWizard) return;
+    const allSecs = Object.values(state.timetables || {});
+    const yearData = [
+      {
+        year: '1st Year',
+        sem: 'Sem I',
+        specs: ['Core BCA', 'Data Science', 'Digital Marketing', 'AI & Machine Learning'],
+        icon: 'fa-graduation-cap'
+      },
+      {
+        year: '2nd Year',
+        sem: 'Sem III',
+        specs: ['Core BCA', 'Data Science', 'Digital Marketing'],
+        icon: 'fa-book-open'
+      },
+      {
+        year: '3rd Year',
+        sem: 'Sem V',
+        specs: ['Core BCA', 'Data Science'],
+        icon: 'fa-user-graduate'
+      }
+    ];
+
+    DOM.mobileTtWizard.innerHTML = `
+      <div class="mobile-wizard-card">
+        <div class="mobile-wizard-top-nav">
+          <span class="mobile-wizard-step-pill"><i class="fa-solid fa-list-ol"></i> Step 1 of 4</span>
+          <span class="mobile-wizard-crumb-badge">Academic Year</span>
+        </div>
+
+        <div class="mobile-wizard-prompt">
+          <h3><i class="fa-solid fa-graduation-cap" style="color: var(--primary);"></i> Select Academic Year</h3>
+          <p>Choose your academic year to view sections and daily routines.</p>
+        </div>
+
+        <div class="mobile-year-list">
+          ${yearData.map(yd => {
+            const count = allSecs.filter(s => s.year === yd.year).length;
+            return `
+              <button class="mobile-year-card" onclick="window.selectMobileTtYear('${yd.year}')">
+                <div class="mobile-year-left">
+                  <div class="mobile-year-icon">
+                    <i class="fa-solid ${yd.icon}"></i>
+                  </div>
+                  <div class="mobile-year-info">
+                    <h4>${escapeHtml(yd.year)} <span style="font-weight: 500; font-size: 0.8rem; color: var(--muted);">(${yd.sem})</span></h4>
+                    <div class="mobile-year-specs">
+                      ${yd.specs.map(sp => `<span class="mobile-spec-tag">${escapeHtml(sp)}</span>`).join('')}
+                    </div>
+                  </div>
+                </div>
+                <div class="mobile-year-right">
+                  <span class="mobile-year-count-badge">${count} Sections</span>
+                  <i class="fa-solid fa-chevron-right"></i>
+                </div>
+              </button>
+            `;
+          }).join('')}
+        </div>
+      </div>
+    `;
+  }
+
+  function renderMobileTtStep2() {
+    if (!DOM.mobileTtWizard) return;
+    const year = state.mobileTt.selectedYear || '1st Year';
+    const allSecs = Object.values(state.timetables || {}).filter(s => s.year === year);
+
+    // Sort sections: Core BCA, DS, AIML, DM
+    const specOrder = { 'Core BCA': 1, 'Data Science': 2, 'AI & Machine Learning': 3, 'Digital Marketing': 4 };
+    allSecs.sort((a, b) => {
+      const spA = specOrder[a.specialization] || 99;
+      const spB = specOrder[b.specialization] || 99;
+      if (spA !== spB) return spA - spB;
+      return (a.section || '').localeCompare(b.section || '');
+    });
+
+    const getSpecClass = (spec) => {
+      if (spec === 'Data Science') return 'spec-badge-ds';
+      if (spec === 'AI & Machine Learning') return 'spec-badge-aiml';
+      if (spec === 'Digital Marketing') return 'spec-badge-dm';
+      return 'spec-badge-core';
+    };
+
+    DOM.mobileTtWizard.innerHTML = `
+      <div class="mobile-wizard-card">
+        <div class="mobile-wizard-top-nav">
+          <div class="mobile-wizard-btn-group">
+            <button class="mobile-wizard-btn btn-back-prev" onclick="window.setMobileTtStep(1)">
+              <i class="fa-solid fa-arrow-left"></i> Back to Previous
+            </button>
+          </div>
+          <span class="mobile-wizard-crumb-badge"><i class="fa-solid fa-graduation-cap"></i> ${escapeHtml(year)}</span>
+        </div>
+
+        <div class="mobile-wizard-prompt">
+          <h3><i class="fa-solid fa-users-rectangle" style="color: var(--primary);"></i> Select Class Section</h3>
+          <p>Showing ${allSecs.length} available sections for ${escapeHtml(year)}. Tap a section to continue.</p>
+        </div>
+
+        <div class="mobile-sec-grid">
+          ${allSecs.map(sec => {
+            const specClass = getSpecClass(sec.specialization);
+            const specShort = sec.specialization === 'AI & Machine Learning' ? 'AI & ML' : (sec.specialization === 'Data Science' ? 'Data Sci' : (sec.specialization === 'Digital Marketing' ? 'Digi Mkt' : 'Core'));
+            return `
+              <button class="mobile-sec-card" onclick="window.selectMobileTtSection('${escapeHtml(sec.section)}')">
+                <div class="mobile-sec-top">
+                  <span class="mobile-sec-badge">Sec ${escapeHtml(sec.sectionLabel || sec.section)}</span>
+                  <span class="mobile-sec-spec-badge ${specClass}">${escapeHtml(specShort)}</span>
+                </div>
+                <div class="mobile-sec-advisor">
+                  <i class="fa-solid fa-user-tie"></i> ${escapeHtml(sec.advisor || 'Assigned')}
+                </div>
+              </button>
+            `;
+          }).join('')}
+        </div>
+      </div>
+    `;
+  }
+
+  function renderMobileTtStep3() {
+    if (!DOM.mobileTtWizard) return;
+    const secKey = state.mobileTt.selectedSection;
+    const secData = state.timetables[secKey];
+    if (!secData) {
+      window.setMobileTtStep(2);
+      return;
+    }
+
+    const mode = state.mobileTt.selectionMode || 'day';
+    const selectedDay = state.mobileTt.selectedDay || 'Monday';
+    const selectedDate = state.mobileTt.selectedDate || '';
+
+    DOM.mobileTtWizard.innerHTML = `
+      <div class="mobile-wizard-card">
+        <div class="mobile-wizard-top-nav">
+          <div class="mobile-wizard-btn-group">
+            <button class="mobile-wizard-btn btn-back-prev" onclick="window.setMobileTtStep(2)">
+              <i class="fa-solid fa-arrow-left"></i> Back to Previous
+            </button>
+            <button class="mobile-wizard-btn btn-back-year" onclick="window.setMobileTtStep(1)">
+              <i class="fa-solid fa-graduation-cap"></i> Year Selection
+            </button>
+          </div>
+          <span class="mobile-wizard-crumb-badge">Step 3 of 4</span>
+        </div>
+
+        <div class="mobile-selected-sec-banner">
+          <div class="mobile-sec-banner-left">
+            <span class="sec-chip">Sec ${escapeHtml(secData.sectionLabel || secData.section)}</span>
+            <div>
+              <div class="sec-desc">${escapeHtml(secData.year)} &bull; ${escapeHtml(secData.specialization)}</div>
+              <div style="font-size: 0.72rem; color: var(--muted);"><i class="fa-solid fa-user-tie"></i> ${escapeHtml(secData.advisor || 'Advisor Assigned')}</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mobile-wizard-prompt">
+          <h3><i class="fa-solid fa-calendar-check" style="color: var(--primary);"></i> Choose Day or Date</h3>
+          <p>Select either by Date, by Day of Week, or Show for All Days (only 1 allowed).</p>
+        </div>
+
+        <div class="mobile-selection-modes">
+          <!-- Option A: Date / Calendar Picker -->
+          <div class="mobile-mode-card ${mode === 'date' ? 'active' : ''}" onclick="window.activateMobileMode('date')">
+            <div class="mobile-mode-header">
+              <div class="mobile-mode-radio"></div>
+              <span><i class="fa-solid fa-calendar-day" style="color: #0284c7;"></i> Pick by Calendar Date</span>
+            </div>
+            <div class="date-picker-wrapper" style="margin-top: 0.2rem;" onclick="event.stopPropagation()">
+              <input type="date" id="mobileWizardDatePicker" value="${escapeHtml(selectedDate)}" onchange="window.handleMobileTtDateChange(this.value)" style="flex: 1;" />
+              <button class="btn btn-sm btn-secondary" onclick="window.setMobileTtToday()">Today</button>
+            </div>
+            ${mode === 'date' ? `<div style="font-size: 0.75rem; color: var(--primary); font-weight: 600;"><i class="fa-solid fa-circle-check"></i> Date set: ${escapeHtml(selectedDate)} (${escapeHtml(selectedDay)})</div>` : ''}
+          </div>
+
+          <!-- Option B: Select Day of Week -->
+          <div class="mobile-mode-card ${mode === 'day' ? 'active' : ''}" onclick="window.activateMobileMode('day')">
+            <div class="mobile-mode-header">
+              <div class="mobile-mode-radio"></div>
+              <span><i class="fa-solid fa-calendar-days" style="color: #7c3aed;"></i> Pick by Day (Mon &ndash; Fri)</span>
+            </div>
+            <div class="mobile-day-pills-row" onclick="event.stopPropagation()">
+              ${['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'].map(d => `
+                <button class="mobile-day-btn ${mode === 'day' && selectedDay === d ? 'active' : ''}" onclick="window.setMobileTtDay('${d}')">
+                  ${d.slice(0, 3)}
+                </button>
+              `).join('')}
+            </div>
+            ${mode === 'day' ? `<div style="font-size: 0.75rem; color: var(--primary); font-weight: 600;"><i class="fa-solid fa-circle-check"></i> Day selected: ${escapeHtml(selectedDay)}</div>` : ''}
+          </div>
+
+          <!-- Option C: Show for all days from Monday to Friday -->
+          <div class="mobile-mode-card ${mode === 'all' ? 'active' : ''}" onclick="window.setMobileTtAllDays()">
+            <div class="mobile-mode-header">
+              <div class="mobile-mode-radio"></div>
+              <span><i class="fa-solid fa-layer-group" style="color: #059669;"></i> Show for All Days</span>
+            </div>
+            <button class="mobile-all-days-btn ${mode === 'all' ? 'active' : ''}" onclick="event.stopPropagation(); window.setMobileTtAllDays();">
+              <i class="fa-solid fa-calendar-week"></i> Show for all days from Monday to Friday
+            </button>
+          </div>
+        </div>
+
+        <button class="mobile-submit-tt-btn" onclick="window.submitMobileTt()">
+          <i class="fa-solid fa-calendar-check"></i> Show Time Table &rarr;
+        </button>
+      </div>
+    `;
+  }
+
+  function renderMobileTtStep4() {
+    if (!DOM.mobileTtWizard) return;
+    const secKey = state.mobileTt.selectedSection;
+    const secData = state.timetables[secKey];
+    if (!secData) {
+      window.setMobileTtStep(2);
+      return;
+    }
+
+    const mode = state.mobileTt.selectionMode || 'day';
+    const targetDay = state.mobileTt.selectedDay || 'Monday';
+    const daysToRender = mode === 'all' ? ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'] : [targetDay];
+    const displayLabel = mode === 'all' ? 'Full Week (Mon - Fri)' : (mode === 'date' ? `${targetDay} (${state.mobileTt.selectedDate})` : `${targetDay}`);
+
+    DOM.mobileTtWizard.innerHTML = `
+      <div class="mobile-schedule-wrapper">
+        <!-- Top Navigation Bar with 3 Buttons -->
+        <div class="mobile-wizard-card" style="padding: 0.75rem 0.85rem; margin-bottom: 0;">
+          <div class="mobile-wizard-top-nav" style="margin: 0;">
+            <div class="mobile-wizard-btn-group">
+              <button class="mobile-wizard-btn btn-back-prev" onclick="window.setMobileTtStep(3)">
+                <i class="fa-solid fa-arrow-left"></i> Back to Previous
+              </button>
+              <button class="mobile-wizard-btn btn-back-sec" onclick="window.setMobileTtStep(2)">
+                <i class="fa-solid fa-users-rectangle"></i> Section Selection
+              </button>
+              <button class="mobile-wizard-btn btn-back-year" onclick="window.setMobileTtStep(1)">
+                <i class="fa-solid fa-graduation-cap"></i> Year Selection
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section Metadata Banner -->
+        <div class="mobile-schedule-banner">
+          <div class="mobile-schedule-banner-top">
+            <span class="mobile-schedule-banner-title">Section ${escapeHtml(secData.sectionLabel || secData.section)}</span>
+            <span class="mobile-schedule-banner-active-day"><i class="fa-solid fa-calendar-day"></i> ${escapeHtml(displayLabel)}</span>
+          </div>
+          <div class="mobile-schedule-banner-advisor">
+            <strong>${escapeHtml(secData.year)}</strong> &bull; ${escapeHtml(secData.specialization)} (${escapeHtml(secData.semester)})
+          </div>
+          <div style="font-size: 0.75rem; color: var(--muted);">
+            <i class="fa-solid fa-user-tie"></i> Class Advisor: <strong>${escapeHtml(secData.advisor || 'Not Assigned')}</strong>
+          </div>
+        </div>
+
+        <!-- Class Slots Content -->
+        <div style="display: flex; flex-direction: column; gap: 0.85rem;">
+          ${daysToRender.map(day => {
+            const slots = secData.schedule[day] || [];
+            return `
+              <div class="day-schedule-block" style="background: var(--surface-card); border: 1px solid var(--hairline); border-radius: var(--radius-lg); padding: 0.95rem;">
+                <div class="day-schedule-title" style="display: flex; align-items: center; gap: 0.5rem; font-weight: 700; color: var(--ink); font-size: 0.95rem; margin-bottom: 0.65rem;">
+                  <i class="fa-solid fa-calendar-day" style="color: var(--primary);"></i>
+                  <span>${day} Routine</span>
+                  <span class="badge" style="margin-left: auto; background: var(--surface-strong); color: var(--body); font-size: 0.72rem;">${slots.length} Lectures/Labs</span>
+                </div>
+
+                ${slots.length === 0 ? `
+                  <div class="no-classes-card" style="padding: 1.25rem; text-align: center; color: var(--muted); font-size: 0.82rem;">
+                    <p><i class="fa-solid fa-mug-hot"></i> No scheduled classes on ${day}. Free day or self-study period.</p>
+                  </div>
+                ` : `
+                  <div class="slots-grid">
+                    ${slots.map(slot => `
+                      <div class="slot-card">
+                        <div class="slot-time-badge">
+                          <i class="fa-regular fa-clock"></i> ${escapeHtml(slot.time)}
+                        </div>
+                        <div class="slot-subject-title">
+                          ${escapeHtml(slot.subjectName)}
+                        </div>
+                        <div class="slot-meta-row">
+                          <div class="room-tag">
+                            <i class="fa-solid fa-door-open"></i> Room: <strong>${escapeHtml(slot.room)}</strong>
+                          </div>
+                          <div class="faculty-tag">
+                            <i class="fa-solid fa-chalkboard-user"></i> Faculty: <strong>${escapeHtml(slot.faculty)}</strong>
+                          </div>
+                        </div>
+                      </div>
+                    `).join('')}
+                  </div>
+                `}
+              </div>
+            `;
+          }).join('')}
+        </div>
+      </div>
+    `;
+  }
+
+  // Mobile Wizard Window Action Handlers
+  window.setMobileTtStep = function (stepNum) {
+    state.mobileTt.step = stepNum;
+    renderMobileTtWizard();
+    smoothScrollToNav(true);
+  };
+
+  window.selectMobileTtYear = function (year) {
+    state.mobileTt.selectedYear = year;
+    state.mobileTt.step = 2;
+    renderMobileTtWizard();
+    smoothScrollToNav(true);
+  };
+
+  window.selectMobileTtSection = function (secCode) {
+    state.mobileTt.selectedSection = secCode;
+    state.mobileTt.step = 3;
+    renderMobileTtWizard();
+    smoothScrollToNav(true);
+  };
+
+  window.activateMobileMode = function (mode) {
+    state.mobileTt.selectionMode = mode;
+    renderMobileTtWizard();
+  };
+
+  window.setMobileTtDay = function (day) {
+    state.mobileTt.selectionMode = 'day';
+    state.mobileTt.selectedDay = day;
+    renderMobileTtWizard();
+  };
+
+  window.handleMobileTtDateChange = function (dateStr) {
+    if (!dateStr) return;
+    state.mobileTt.selectedDate = dateStr;
+    state.mobileTt.selectionMode = 'date';
+    const parts = dateStr.split('-');
+    const pickedDate = new Date(parts[0], parts[1] - 1, parts[2]);
+    const days = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+    const dayName = days[pickedDate.getDay()];
+    if (['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'].includes(dayName)) {
+      state.mobileTt.selectedDay = dayName;
+      showToast(`Calendar: ${dayName} selected`, 'info');
+    } else {
+      state.mobileTt.selectedDay = 'Monday';
+      showToast(`${dayName} is a University Weekend / Off-day`, 'warning');
+    }
+    renderMobileTtWizard();
+  };
+
+  window.setMobileTtToday = function () {
+    const today = new Date();
+    const yyyy = today.getFullYear();
+    const mm = String(today.getMonth() + 1).padStart(2, '0');
+    const dd = String(today.getDate()).padStart(2, '0');
+    const dateStr = `${yyyy}-${mm}-${dd}`;
+    window.handleMobileTtDateChange(dateStr);
+    showToast('Set to today', 'info');
+  };
+
+  window.setMobileTtAllDays = function () {
+    state.mobileTt.selectionMode = 'all';
+    renderMobileTtWizard();
+    showToast('Full week (Mon - Fri) selected', 'info');
+  };
+
+  window.submitMobileTt = function () {
+    state.mobileTt.step = 4;
+    renderMobileTtWizard();
     smoothScrollToNav(true);
   };
 
